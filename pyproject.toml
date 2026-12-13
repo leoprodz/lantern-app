@@ -1,0 +1,29 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "lantern"
+version = "0.0.1"
+description = "A cabinet of curiosities for any whole corpus."
+requires-python = ">=3.11"
+dependencies = [
+    "certifi>=2026.11.20",
+    "fastapi>=0.168.0",
+    "pyyaml>=6.0.4",
+    "uvicorn>=0.56.0",
+]
+
+[project.scripts]
+lantern = "lantern.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/lantern"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+markers = ["live: hits the network or the real SubQ API"]
+
+[dependency-groups]
+dev = ["pytest"]

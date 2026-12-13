@@ -1,0 +1,11 @@
+# Public reading editions
+
+Project Gutenberg eBooks, accessed December 12, 2026. Texts retain paragraph order. The builder strips Gutenberg wrappers and normalizes whitespace. Each number links to the edition used. The public reader supplies the surrounding paragraphs and a link back to the source. These are selected volumes, not complete author bibliographies.
+
+- Arthur Conan Doyle, [A Study in Scarlet](https://www.gutenberg.org/ebooks/244), [The Sign of the Four](https://www.gutenberg.org/ebooks/2097), [Adventures](https://www.gutenberg.org/ebooks/1661), [Memoirs](https://www.gutenberg.org/ebooks/834), [The Hound of the Baskervilles](https://www.gutenberg.org/ebooks/2852), [The Return](https://www.gutenberg.org/ebooks/108).
+- Charles Darwin and editors, [Voyage](https://www.gutenberg.org/ebooks/944), [Coral Reefs](https://www.gutenberg.org/ebooks/2690), [Origin, first edition](https://www.gutenberg.org/ebooks/1228), [Climbing Plants](https://www.gutenberg.org/ebooks/2485), [Descent](https://www.gutenberg.org/ebooks/2300), [Origin, sixth edition](https://www.gutenberg.org/ebooks/2009), [Insectivorous Plants](https://www.gutenberg.org/ebooks/5765), [Forms of Flowers](https://www.gutenberg.org/ebooks/3807), [Autobiography](https://www.gutenberg.org/ebooks/2010), [Life and Letters I](https://www.gutenberg.org/ebooks/2087). Distinct editions and overlapping passages should not be counted as independent corroboration.
+- [The Federalist Papers](https://www.gutenberg.org/ebooks/18) and [King James Bible](https://www.gutenberg.org/ebooks/10).
+
+The shared opening question is an editorial prompt. Savant proposed the subsequent questions, interpretations and rival readings for model-labelled routes. The excerpt identifiers are checked against each selected edition. Editorial comparisons are marked separately. The visual design and illustrations were generated with Juice. No historical portrait is presented as documentary evidence.
+
+The public app runs lantern.explore, separate from the old development server. The backend receives its key via Railway runtime variables. The browser never receives the key. The staging script excludes the session archive, machine-specific documents, credentials and raw inference logs. Do not enable unrestricted local-path or network import on a public server.

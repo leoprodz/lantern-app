@@ -1,0 +1,9 @@
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.env
+.lantern/
+_data/
+library/*.txt
+results/emb/

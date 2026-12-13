@@ -1,0 +1,228 @@
+{
+  "versions": {
+    "holmes": "b1d252e07d592e7a962e431c1934f86d46bd90aa8d08611f47c51c2f8cebab30",
+    "federalist": "fa113a0d0a5e00f1cc48f7e39c7820bd41e1611a4745c0db94675abd9ca33134",
+    "bible": "3e2e70afa8a44ae73db1bda7b94bc703a27b64b17119caea84f7503f2e08a6ae"
+  },
+  "items": [
+    {
+      "kind": "parallel",
+      "question": "Why would a killer write a German word on a wall?",
+      "idea": "Holmes thinks the killer planted a word to send detectives chasing secret societies. Hamilton warns that an ambitious politician can hide behind a show of concern for ordinary people. Each trick depends on what the audience already believes.",
+      "challenge": "A hound made to look supernatural takes the trick further. If the victim dies of fright, the deception itself can kill. It has moved from covering up a crime to causing one.",
+      "next": "Who gains power when people are afraid?",
+      "id": "f7440ed62b385f1d",
+      "worlds": [
+        "holmes",
+        "federalist"
+      ],
+      "tokens": 878137,
+      "sources": [
+        {
+          "unit_id": "244.248",
+          "world": "holmes",
+          "label": "A Study in Scarlet · ¶249",
+          "quote": "It was simply a ruse to divert inquiry into a wrong channel."
+        },
+        {
+          "unit_id": "federalist:p0013",
+          "world": "federalist",
+          "label": "Paragraph 13",
+          "quote": "a dangerous ambition more often lurks behind the specious mask of zeal"
+        },
+        {
+          "unit_id": "2852.1466",
+          "world": "holmes",
+          "label": "The Hound of the Baskervilles · ¶1467",
+          "quote": "It was a cunning device, for, apart from the chance of driving your victim to his death"
+        }
+      ],
+      "related": [
+        "61be34ff027013d2",
+        "e1db1795163daab2"
+      ],
+      "routing": "snap",
+      "edited": true
+    },
+    {
+      "kind": "reversal",
+      "question": "Would you give everyone the same language to get a city built?",
+      "idea": "At Babel, people with one language can plan a city together. Madison worries about that same ease of agreement when a majority wants to hurt a minority. He wants enough competing interests to make it harder.",
+      "challenge": "At Pentecost, people understand one another while hearing different languages. Shared understanding and sameness come apart. Could a city keep its differences and still agree on what to build?",
+      "next": "When does agreement become dangerous to someone left out of the room?",
+      "id": "092a9117e7a78b66",
+      "worlds": [
+        "bible",
+        "federalist"
+      ],
+      "tokens": 1527644,
+      "sources": [
+        {
+          "unit_id": "bible:gen:11:4",
+          "world": "bible",
+          "label": "Genesis 11:4",
+          "quote": "let us build us a city and a tower"
+        },
+        {
+          "unit_id": "federalist:p0237",
+          "world": "federalist",
+          "label": "Paragraph 237",
+          "quote": "Extend the sphere, and you take in a greater variety of parties and interests"
+        },
+        {
+          "unit_id": "bible:act:2:6",
+          "world": "bible",
+          "label": "Acts 2:6",
+          "quote": "every man heard them speak in his own language"
+        }
+      ],
+      "related": [
+        "f7440ed62b385f1d",
+        "61be34ff027013d2"
+      ],
+      "routing": "snap",
+      "edited": true
+    },
+    {
+      "kind": "parallel",
+      "question": "If Moses needs help, why would a country want just one president?",
+      "idea": "Jethro sees people waiting all day for Moses to settle disputes. More judges could shorten the line. But Hamilton sees a danger in sharing executive power. When a decision goes wrong, each leader can blame someone else.",
+      "challenge": "Moses wishes everyone could prophesy. Sharing the right to speak, dividing up cases and sharing the final decision are three different ways to distribute power.",
+      "next": "When does a second opinion make a decision better, and when does it hide who made it?",
+      "id": "e1db1795163daab2",
+      "worlds": [
+        "bible",
+        "federalist"
+      ],
+      "tokens": 1527644,
+      "sources": [
+        {
+          "unit_id": "bible:exo:18:18",
+          "world": "bible",
+          "label": "Exodus 18:18",
+          "quote": "for this thing is too heavy for thee; thou art not able to perform it thyself alone."
+        },
+        {
+          "unit_id": "federalist:p1321",
+          "world": "federalist",
+          "label": "Paragraph 1321",
+          "quote": "it tends to conceal faults and destroy responsibility"
+        },
+        {
+          "unit_id": "bible:num:11:29",
+          "world": "bible",
+          "label": "Numbers 11:29",
+          "quote": "would God that all the LORD’s people were prophets"
+        }
+      ],
+      "related": [
+        "f7440ed62b385f1d",
+        "61be34ff027013d2"
+      ],
+      "routing": "snap",
+      "edited": true
+    },
+    {
+      "kind": "parallel",
+      "question": "What does a king need your son for?",
+      "idea": "Samuel warns families that a king will put their sons to work for his chariots. Hamilton describes a shift behind the scenes. In wartime, whoever commands gains ground over whoever makes the laws.",
+      "challenge": "An older rule tells a king not to accumulate horses. The texts disagree about what to expect and what to permit. A written limit alone tells us little about who can enforce it.",
+      "next": "Who can make a ruler obey a rule written for him?",
+      "id": "ad515274b209b787",
+      "worlds": [
+        "bible",
+        "federalist"
+      ],
+      "tokens": 1527644,
+      "sources": [
+        {
+          "unit_id": "bible:1sa:8:11",
+          "world": "bible",
+          "label": "1 Samuel 8:11",
+          "quote": "He will take your sons, and appoint them for himself, for his chariots"
+        },
+        {
+          "unit_id": "federalist:p0176",
+          "world": "federalist",
+          "label": "Paragraph 176",
+          "quote": "It is of the nature of war to increase the executive at the expense of the legislative authority."
+        },
+        {
+          "unit_id": "bible:deu:17:16",
+          "world": "bible",
+          "label": "Deuteronomy 17:16",
+          "quote": "But he shall not multiply horses to himself"
+        }
+      ],
+      "related": [
+        "f7440ed62b385f1d",
+        "61be34ff027013d2"
+      ],
+      "routing": "snap",
+      "edited": true
+    },
+    {
+      "kind": "parallel",
+      "question": "Would you trust a familiar voice or a familiar pair of hands?",
+      "idea": "A gold filling tells Pycroft that two supposed brothers are the same man. Isaac hears Jacob but feels the hands of Esau. Pycroft spots a detail the impostor forgot. Isaac checks the very detail Jacob prepared to fake.",
+      "challenge": "When Isaac finally names the deception, he has already given away the blessing. How much is a reliable test worth if you only run it after the decision?",
+      "next": "What makes a piece of evidence easy to plant?",
+      "id": "61be34ff027013d2",
+      "worlds": [
+        "holmes",
+        "bible"
+      ],
+      "tokens": 193186,
+      "sources": [
+        {
+          "unit_id": "834.639",
+          "world": "holmes",
+          "label": "The Memoirs · ¶640",
+          "quote": "his second tooth upon the left-hand side had been very badly stuffed with gold"
+        },
+        {
+          "unit_id": "bible:gen:27:22",
+          "world": "bible",
+          "label": "Genesis 27:22",
+          "quote": "The voice is Jacob’s voice, but the hands are the hands of Esau"
+        },
+        {
+          "unit_id": "bible:gen:27:35",
+          "world": "bible",
+          "label": "Genesis 27:35",
+          "quote": "Thy brother came with subtilty, and hath taken away thy blessing"
+        }
+      ],
+      "related": [
+        "f7440ed62b385f1d",
+        "092a9117e7a78b66"
+      ],
+      "routing": "snap",
+      "edited": true,
+      "sections": [
+        [
+          "The Memoirs"
+        ],
+        [
+          "GEN"
+        ]
+      ]
+    }
+  ],
+  "entries": {
+    "early/0": "61be34ff027013d2",
+    "early/1": "61be34ff027013d2",
+    "early/2": "f7440ed62b385f1d",
+    "holmes/0": "f7440ed62b385f1d",
+    "holmes/1": "f7440ed62b385f1d",
+    "holmes/2": "f7440ed62b385f1d",
+    "federalist/0": "f7440ed62b385f1d",
+    "federalist/1": "ad515274b209b787",
+    "federalist/2": "e1db1795163daab2",
+    "echo/0": "61be34ff027013d2",
+    "bible/0": "ad515274b209b787",
+    "bible/1": "61be34ff027013d2",
+    "marks/0": "61be34ff027013d2",
+    "silence/0": "61be34ff027013d2"
+  }
+}

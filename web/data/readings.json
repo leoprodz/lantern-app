@@ -1,0 +1,291 @@
+{
+  "early": {
+    "routes": [
+      {
+        "question": "What can a great observer fail to see?",
+        "idea": "Holmes misses what his method filters out: he dismisses the solar system as irrelevant and Mary Morstan as unobserved, so his blindness is selective rather than total.",
+        "a": "244.90",
+        "b": "2097.93",
+        "challenge": "Rival: he is not blind to her; he later calls her charming and says emotion, not ignorance, opposes reason.",
+        "c": "2097.780",
+        "next": "Where does Holmes's selective ignorance become a clue someone else can exploit?"
+      },
+      {
+        "question": "What does a dog know that a detective doesn't?",
+        "idea": "The dog registers material difference without theory: the terrier is unmoved by the harmless pill and killed by its double, while Toby follows creosote to a barrel; Holmes must interpret what the animal merely undergoes.",
+        "a": "244.474",
+        "b": "2097.385",
+        "challenge": "Rival: the dog is not a witness but a blind instrument; Toby's scent leads to the wrong barrel and Holmes says he acted according to his lights.",
+        "c": "2097.389",
+        "next": "When does an animal's testimony correct a theory rather than merely confirm it?"
+      },
+      {
+        "question": "What makes the detective and the avenger indistinguishable?",
+        "idea": "Holmes's quarry mirrors him: Hope and Small build a chain from past wrong to present act and call it justice, so detection and vengeance share a method but differ over who may cut the chain.",
+        "a": "244.783",
+        "b": "2097.671",
+        "challenge": "Rival: Holmes separates detection from vengeance; he tells Small that justice may originally have been on his side.",
+        "c": "2097.672",
+        "next": "When does Holmes's sympathy for a criminal become a threat to his judgment?"
+      }
+    ],
+    "tokens": 118340,
+    "version": "b1d252e07d592e7a962e431c1934f86d46bd90aa8d08611f47c51c2f8cebab30",
+    "model": "subq-savant-1.4",
+    "sections": [
+      "A Study in Scarlet",
+      "The Sign of the Four"
+    ]
+  },
+  "holmes": {
+    "routes": [
+      {
+        "question": "What can a great observer fail to see?",
+        "idea": "Holmes misses the returned gaze: Irene Adler has watched him watching her, and his own 'Norbury' rebuke marks the same lesson. Observation fails when the observed object observes back.",
+        "a": "1661.250",
+        "b": "834.523",
+        "challenge": "His blind spot may be social, not perceptual: he refuses to notice Miss Morstan's beauty at all, flatly saying 'I did not observe'.",
+        "c": "2097.93",
+        "next": "If watching is reciprocal, who has been observing Holmes while he watches everyone else?"
+      },
+      {
+        "question": "Why is a bizarre crime easier to solve than a plain one?",
+        "idea": "Strangeness is a gift: the outré crime forces staging, and staging leaves legible traces, while a featureless crime gives the reasoner nothing to seize.",
+        "a": "244.477",
+        "b": "2852.1481",
+        "challenge": "Yet the same trifles may convict an innocent man: Holmes warns that shifted slightly, circumstantial evidence points 'in an equally uncompromising manner' elsewhere.",
+        "c": "1661.643",
+        "next": "If oddity is an advantage to the detective, why do criminals keep making their crimes stranger?"
+      },
+      {
+        "question": "When does a detective become a judge?",
+        "idea": "Holmes keeps solving crimes and then refusing the arrest, weighing souls and scandals against statute: he frees Ryder, and stages an acquittal for Crocker.",
+        "a": "1661.1453",
+        "b": "108.2309",
+        "challenge": "But mercy can be vanity: in the Baskerville case he admits using Sir Henry as bait and calls it 'a reproach to my management'.",
+        "c": "2852.1489",
+        "next": "If Holmes can acquit a murderer, what distinguishes his verdict from the criminal's own?"
+      }
+    ],
+    "tokens": 634162,
+    "version": "b1d252e07d592e7a962e431c1934f86d46bd90aa8d08611f47c51c2f8cebab30",
+    "model": "subq-savant-1.4",
+    "sections": [
+      "A Study in Scarlet",
+      "The Sign of the Four",
+      "The Adventures",
+      "The Memoirs",
+      "The Hound of the Baskervilles",
+      "The Return"
+    ]
+  },
+  "federalist": {
+    "routes": [
+      {
+        "question": "What can a great observer fail to see?",
+        "idea": "Montesquieu is cited against a large Union and against mixed departments; yet the same oracle, read whole, defends confederacy and partial control.",
+        "a": "federalist:p0195",
+        "b": "federalist:p0925",
+        "challenge": "He still set small-republic standards far below these States, so the fault may be selective citation rather than his observation.",
+        "c": "federalist:p0196",
+        "next": "Which Montesquieu is the real oracle: the small republic or the confederate republic?"
+      },
+      {
+        "question": "Does the search for safety make a free people less free?",
+        "idea": "Hamilton gives the Union unconfined authority over defense because emergencies are infinite; Hamilton also admits the love of liberty yields to safety, so the same logic can arm the government against the liberties it protects.",
+        "a": "federalist:p0518",
+        "b": "federalist:p0175",
+        "challenge": "Power need only match its objects, and rival State governments give the people a scale to throw; safety need not become despotism.",
+        "c": "federalist:p0613",
+        "next": "When does necessity stop being an argument and become a pretext?"
+      },
+      {
+        "question": "Why trust the weakest department with the strongest judgment?",
+        "idea": "Hamilton makes the judiciary weakest because it has judgment only; that same weakness lets it stand between the people and their representatives without commanding either.",
+        "a": "federalist:p1465",
+        "b": "federalist:p1470",
+        "challenge": "Once judges can void statutes, their judgment may become will; weakness no longer excuses them.",
+        "c": "federalist:p1474",
+        "next": "What makes a judge's will distinguishable from the Constitution's meaning?"
+      }
+    ],
+    "tokens": 244045,
+    "version": "fa113a0d0a5e00f1cc48f7e39c7820bd41e1611a4745c0db94675abd9ca33134",
+    "model": "subq-savant-1.4",
+    "sections": [
+      "body"
+    ]
+  },
+  "darwin": {
+    "model": "Editorial",
+    "version": "91643098688a8ff50fcf665b656d94463021ac3ece66dcc71db87c172800f1aa",
+    "routes": [
+      {
+        "question": "What can a great observer fail to see?",
+        "idea": "Darwin trusted his memory least when the facts went against him. He wrote those observations down at once. In Origin he even describes an organ that would defeat his theory if someone could demonstrate it.",
+        "a": "2087.228",
+        "b": "1228.321",
+        "c": "2087.257",
+        "challenge": "Recording objections could protect a theory from bias. It could not protect everything Darwin valued. He describes losing his taste for poetry and music as he spent more time generalizing from facts.",
+        "next": "Who did for Holmes what a notebook did for Darwin?"
+      }
+    ],
+    "sections": [
+      "The Voyage of the Beagle",
+      "Coral Reefs",
+      "On the Origin of Species",
+      "Climbing Plants",
+      "The Descent of Man",
+      "Origin, sixth edition",
+      "Insectivorous Plants",
+      "Forms of Flowers",
+      "Autobiography",
+      "Life and Letters I"
+    ]
+  },
+  "echo": {
+    "model": "Editorial",
+    "routes": [
+      {
+        "question": "Who reminds a great observer that he was wrong?",
+        "idea": "Holmes gives Watson one word to whisper when he gets too confident. Darwin gives himself a rule for recording unwelcome facts before they slip away. Each puts a reminder outside his own memory.",
+        "a": "834.523",
+        "aWorld": "holmes",
+        "b": "2087.228",
+        "bWorld": "darwin",
+        "c": "2097.780",
+        "cWorld": "holmes",
+        "challenge": "The analogy has limits. A notebook records facts. Watson can disagree with Holmes about what should matter in the first place, as their conversation about Mary shows.",
+        "next": "Would a reminder work if you could choose which objections to keep?"
+      }
+    ]
+  },
+  "bible": {
+    "model": "Editorial",
+    "version": "3e2e70afa8a44ae73db1bda7b94bc703a27b64b17119caea84f7503f2e08a6ae",
+    "routes": [
+      {
+        "question": "Who is the audience for a good deed?",
+        "idea": "Matthew asks readers both to let people see their good works and to give in secret. The tension turns on who gets the credit. A public action can direct attention away from its author.",
+        "a": "bible:mat:5:16",
+        "b": "bible:mat:6:1",
+        "c": "bible:mat:6:3",
+        "challenge": "The image of hiding a gift even from your own left hand makes a stronger demand than simply giving credit to someone else.",
+        "next": "What happens to generosity when a platform counts every reaction?"
+      },
+      {
+        "question": "Why call Judas a friend?",
+        "idea": "In John, Jesus tells his disciples what makes them his friends. In Matthew, a man steps forward to betray him with a kiss. Jesus addresses him as “Friend.” Does that word still carry the same promise?",
+        "a": "bible:jhn:15:14",
+        "b": "bible:mat:26:50",
+        "c": "bible:mat:20:13",
+        "challenge": "Listen to a landowner answering a complaint about wages. He too says “Friend.” The English address can introduce a rebuke. It might tell us little about intimacy.",
+        "next": "What changes when Jesus calls the disciples friends instead of servants?"
+      }
+    ],
+    "sections": [
+      "GEN",
+      "EXO",
+      "LEV",
+      "NUM",
+      "DEU",
+      "JOS",
+      "JDG",
+      "RUT",
+      "1SA",
+      "2SA",
+      "1KI",
+      "2KI",
+      "1CH",
+      "2CH",
+      "EZR",
+      "NEH",
+      "EST",
+      "JOB",
+      "PSA",
+      "PRO",
+      "ECC",
+      "SNG",
+      "ISA",
+      "JER",
+      "LAM",
+      "EZK",
+      "DAN",
+      "HOS",
+      "JOL",
+      "AMO",
+      "OBA",
+      "JON",
+      "MIC",
+      "NAM",
+      "HAB",
+      "ZEP",
+      "HAG",
+      "ZEC",
+      "MAL",
+      "MAT",
+      "MRK",
+      "LUK",
+      "JHN",
+      "ACT",
+      "ROM",
+      "1CO",
+      "2CO",
+      "GAL",
+      "EPH",
+      "PHP",
+      "COL",
+      "1TH",
+      "2TH",
+      "1TI",
+      "2TI",
+      "TIT",
+      "PHM",
+      "HEB",
+      "JAS",
+      "1PE",
+      "2PE",
+      "1JN",
+      "2JN",
+      "3JN",
+      "JUD",
+      "REV"
+    ]
+  },
+  "marks": {
+    "model": "Savant 1.4 · edited",
+    "tokens": 3304595,
+    "routes": [
+      {
+        "question": "Could striped sticks give a lamb stripes?",
+        "idea": "Jacob peels stripes into branches and puts them by the drinking trough. His flocks bear speckled and striped young. Centuries later, Darwin hears of a mother who blamed a child’s birthmark on a blot of ink. When did she make the connection?",
+        "a": "bible:gen:30:39",
+        "aWorld": "bible",
+        "b": "2087.1095",
+        "bWorld": "darwin",
+        "c": "bible:gen:30:41",
+        "cWorld": "bible",
+        "challenge": "Jacob puts the rods out for stronger animals and withholds them from weaker ones. Two things change at once. What could the stripes alone explain?",
+        "next": "What would you have to write down before the birth to test the story?"
+      }
+    ]
+  },
+  "silence": {
+    "model": "Savant 1.4 · edited",
+    "tokens": 878139,
+    "routes": [
+      {
+        "question": "When is silence evidence?",
+        "idea": "A dog fails to bark. A constitution says nothing about civil juries. Holmes takes the silence as a clue that the visitor was familiar. Hamilton argues that silence leaves lawmakers a choice. What did you expect to hear?",
+        "a": "834.224",
+        "aWorld": "holmes",
+        "b": "federalist:p1580",
+        "bWorld": "federalist",
+        "c": "federalist:p1632",
+        "cWorld": "federalist",
+        "challenge": "Holmes can test a prediction about a dog. Hamilton is arguing about authority. In another essay he even warns that spelling out a prohibition might suggest a power that was never granted.",
+        "next": "When would spelling out a rule create a power that silence would have withheld?"
+      }
+    ]
+  }
+}

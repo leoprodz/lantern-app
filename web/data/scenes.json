@@ -1,0 +1,1774 @@
+{
+  "books": {
+    "plato": {
+      "digest": "34a9e53b00a1ec5331824de13df6b6e431e85baa6d2c2793807d91927555dfea",
+      "cards": {
+        "The Republic": {
+          "unit": "1497.4053",
+          "theme": "power",
+          "ask": "Who should pay for a leader's friends?"
+        },
+        "Apology": {
+          "unit": "1656.81",
+          "theme": "proof",
+          "ask": "A man says the sun is a stone. How could you test that?"
+        },
+        "Crito": {
+          "unit": "1657.34",
+          "theme": "rules",
+          "ask": "A ship is due. How would you spend your last day?"
+        },
+        "Symposium": {
+          "unit": "1600.162",
+          "theme": "trust",
+          "ask": "At a feast, who should get to speak first?"
+        }
+      }
+    },
+    "aristotle": {
+      "digest": "9dd54b53e311ef21a5610db1267f133c3d713d9fa5fc4909799aa8d3db1a9a98",
+      "cards": {
+        "The Nicomachean ethics of Aristotle": {
+          "unit": "8438.1118",
+          "theme": "trust",
+          "ask": "Two friends want the big piece. Who gets it?"
+        },
+        "Politics: A Treatise on Government": {
+          "unit": "6762.730",
+          "theme": "rules",
+          "ask": "What if no one could own land?"
+        },
+        "The Poetics of Aristotle": {
+          "unit": "1974.38",
+          "theme": "rules",
+          "ask": "Why do we like plays that make us cry?"
+        }
+      }
+    },
+    "confucius": {
+      "digest": "5d678963efd41000b368fbae71942c4399002c95126b6b105170d3aa1ee7b2b2",
+      "cards": {
+        "The Analects": {
+          "unit": "3330.28",
+          "theme": "power",
+          "ask": "A man puts on a show fit for a king. Who might get mad?"
+        }
+      }
+    },
+    "laozi": {
+      "digest": "c362e1a321a265ac41b65a74f6a6943a7304b61dbe45f0eedce901c891145ddb",
+      "cards": {
+        "Tao Te Ching": {
+          "unit": "216.255",
+          "theme": "risk",
+          "ask": "Why do people ignore clear danger?"
+        }
+      }
+    },
+    "zhuangzi": {
+      "digest": "b85b6063e32c1b7530f5a4326a72648d5ff11af7653094b2fbbc2585a3cbc6fb",
+      "cards": {
+        "Chuang Tzu": {
+          "unit": "59709.3375",
+          "theme": "power",
+          "ask": "When is it right to remove a king?"
+        }
+      }
+    },
+    "marcus": {
+      "digest": "abb3acf6fb8b5ea67b725a95fee8c760f8d9e0a1f91f981f2ce27b515a1b34bd",
+      "cards": {
+        "Meditations": {
+          "unit": "2680.257",
+          "theme": "choice",
+          "ask": "Can you choose how much bad news hurts?"
+        }
+      }
+    },
+    "avicenna": {
+      "digest": "792684b11f4b452b1338f3c5e1530811f93c0749d1067b3233dfcffade2ec0ed",
+      "cards": {
+        "A Compendium on the Soul": {
+          "unit": "58186.129",
+          "theme": "nature",
+          "ask": "A plant grows but feels no pain. Is it like us?"
+        }
+      }
+    },
+    "descartes": {
+      "digest": "dca61b336ca32be900272b07ccfe22b40ea32601e541cef1e69eb49b3ba7ae23",
+      "cards": {
+        "Discourse on the Method": {
+          "unit": "59.32",
+          "theme": "proof",
+          "ask": "Does a hard task get easier if you split it up?"
+        }
+      }
+    },
+    "spinoza": {
+      "digest": "03542a2dad0a449df822e896bb847536603550dcb6c0240217c2ddaaaafba78b",
+      "cards": {
+        "Ethics · Part 1": {
+          "unit": "919.50",
+          "theme": "proof",
+          "ask": "What if all things were made of the same stuff?"
+        },
+        "Ethics · Part 2": {
+          "unit": "920.35",
+          "theme": "proof",
+          "ask": "How do you know the world is like what you see?"
+        },
+        "Ethics · Part 3": {
+          "unit": "948.234",
+          "theme": "trust",
+          "ask": "If you have no doubts, does that make you right?"
+        },
+        "Ethics · Part 4": {
+          "unit": "971.235",
+          "theme": "choice",
+          "ask": "Can it take more guts to walk away than to fight?"
+        },
+        "Ethics · Part 5": {
+          "unit": "975.104",
+          "theme": "love",
+          "ask": "Is it wise to love yourself?"
+        }
+      }
+    },
+    "hume": {
+      "digest": "56760155365864127357622f5d51adde485c2af1eb37b8872d5943269e5f7eb6",
+      "cards": {
+        "An Enquiry Concerning Human Understanding": {
+          "unit": "9662.276",
+          "theme": "proof",
+          "ask": "Who gets to say if a strange event was magic?"
+        }
+      }
+    },
+    "kant": {
+      "digest": "66d1f63276dcd1fb95ece4fbb4dce2196ac09e5e24c1469bdb6968a6d1460709",
+      "cards": {
+        "Critique of Pure Reason": {
+          "unit": "4280.1158",
+          "theme": "proof",
+          "ask": "Can we prove that God is real?"
+        }
+      }
+    },
+    "nietzsche": {
+      "digest": "07e731f7ab2ea65b1bc6919c053d765501fe695c64841943fe62c196761e14fe",
+      "cards": {
+        "Beyond Good and Evil": {
+          "unit": "4363.228",
+          "theme": "trust",
+          "ask": "Can trust come back after a lie?"
+        }
+      }
+    },
+    "bible": {
+      "digest": "7e7a198f40c828730e609685c566f7ceba089d9fefbe2178672cecb52b573b64",
+      "cards": {
+        "GEN": {
+          "unit": "bible:gen:42:36",
+          "theme": "loss",
+          "ask": "A dad fears he may lose one more son. Should he let him go?"
+        },
+        "EXO": {
+          "unit": "bible:exo:19:16",
+          "theme": "power",
+          "ask": "Why can one loud sound scare a whole crowd?"
+        },
+        "LEV": {
+          "unit": "bible:lev:22:10",
+          "theme": "rules",
+          "ask": "Who gets a seat at a holy meal?"
+        },
+        "NUM": {
+          "unit": "bible:num:27:9",
+          "theme": "rules",
+          "ask": "Who gets the land when a dad dies?"
+        },
+        "DEU": {
+          "unit": "bible:deu:14:8",
+          "theme": "rules",
+          "ask": "Why do some foods count as unclean?"
+        },
+        "JOS": {
+          "unit": "bible:jos:11:6",
+          "theme": "risk",
+          "ask": "Why would a leader burn the carts his side just won?"
+        },
+        "JDG": {
+          "unit": "bible:jdg:16:17",
+          "theme": "trust",
+          "ask": "Would you tell a friend the one thing that makes you weak?"
+        },
+        "RUT": {
+          "unit": "bible:rut:4:8",
+          "theme": "proof",
+          "ask": "Why take off a shoe to seal a deal?"
+        },
+        "1SA": {
+          "unit": "bible:1sa:14:44",
+          "theme": "power",
+          "ask": "When should a king break his word?"
+        },
+        "2SA": {
+          "unit": "bible:2sa:6:11",
+          "theme": "hope",
+          "ask": "Can a guest bring good fortune?"
+        },
+        "1KI": {
+          "unit": "bible:1ki:9:15",
+          "theme": "power",
+          "ask": "Who should pay to build a wall for a king?"
+        },
+        "2KI": {
+          "unit": "bible:2ki:6:10",
+          "theme": "risk",
+          "ask": "When should a leader listen to a warning?"
+        },
+        "1CH": {
+          "unit": "bible:1ch:21:24",
+          "theme": "care",
+          "ask": "Should people give God what costs nothing?"
+        },
+        "2CH": {
+          "unit": "bible:2ch:9:4",
+          "theme": "power",
+          "ask": "Can a rich host make a guest feel small?"
+        },
+        "EZR": {
+          "unit": "bible:ezr:6:21",
+          "theme": "change",
+          "ask": "What makes a fresh start feel holy?"
+        },
+        "NEH": {
+          "unit": "bible:neh:4:14",
+          "theme": "risk",
+          "ask": "When should fear not stop a fight?"
+        },
+        "EST": {
+          "unit": "bible:est:6:4",
+          "theme": "power",
+          "ask": "What can go wrong when you plan to get even?"
+        },
+        "JOB": {
+          "unit": "bible:job:10:9",
+          "theme": "hope",
+          "ask": "What does it mean to return to dust?"
+        },
+        "PSA": {
+          "unit": "bible:psa:109:5",
+          "theme": "love",
+          "ask": "Why do people repay love with hate?"
+        },
+        "PRO": {
+          "unit": "bible:pro:26:27",
+          "theme": "risk",
+          "ask": "A man falls in the hole he dug. Who is to blame?"
+        },
+        "ECC": {
+          "unit": "bible:ecc:5:12",
+          "theme": "loss",
+          "ask": "Why can too much money steal sleep?"
+        },
+        "SNG": {
+          "unit": "bible:sng:2:9",
+          "theme": "love",
+          "ask": "Why peek through a window when you could knock?"
+        },
+        "ISA": {
+          "unit": "bible:isa:38:2",
+          "theme": "hope",
+          "ask": "When should a leader pray alone?"
+        },
+        "JER": {
+          "unit": "bible:jer:31:29",
+          "theme": "rules",
+          "ask": "Should children pay for parents' mistakes?"
+        },
+        "LAM": {
+          "unit": "bible:lam:3:21",
+          "theme": "hope",
+          "ask": "Which memory gives you hope on a bad day?"
+        },
+        "EZK": {
+          "unit": "bible:ezk:29:3",
+          "theme": "power",
+          "ask": "Can a king own a river?"
+        },
+        "DAN": {
+          "unit": "bible:dan:7:10",
+          "theme": "proof",
+          "ask": "What should a fair judge read first?"
+        },
+        "HOS": {
+          "unit": "bible:hos:11:1",
+          "theme": "love",
+          "ask": "What does it mean to be called home?"
+        },
+        "JOL": {
+          "unit": "bible:jol:3:10",
+          "theme": "change",
+          "ask": "Why turn a farm tool into a sword?"
+        },
+        "AMO": {
+          "unit": "bible:amo:8:6",
+          "theme": "power",
+          "ask": "How can a pair of shoes cost someone their freedom?"
+        },
+        "OBA": {
+          "unit": "bible:oba:1:5",
+          "theme": "risk",
+          "ask": "Why do robbers stop when they have enough?"
+        },
+        "JON": {
+          "unit": "bible:jon:4:4",
+          "theme": "care",
+          "ask": "When is anger fair to keep?"
+        },
+        "MIC": {
+          "unit": "bible:mic:4:4",
+          "theme": "hope",
+          "ask": "What makes a home feel safe?"
+        },
+        "NAM": {
+          "unit": "bible:nam:3:12",
+          "theme": "risk",
+          "ask": "Why can a strong wall fall so fast?"
+        },
+        "HAB": {
+          "unit": "bible:hab:3:5",
+          "theme": "risk",
+          "ask": "What else spreads when a town gets sick?"
+        },
+        "ZEP": {
+          "unit": "bible:zep:3:12",
+          "theme": "trust",
+          "ask": "Can trust grow in hard times?"
+        },
+        "HAG": {
+          "unit": "bible:hag:2:17",
+          "theme": "change",
+          "ask": "Why do people ignore clear warnings?"
+        },
+        "ZEC": {
+          "unit": "bible:zec:11:7",
+          "theme": "care",
+          "ask": "Why give a stick a name?"
+        },
+        "MAL": {
+          "unit": "bible:mal:3:10",
+          "theme": "proof",
+          "ask": "Would you give away food on a promise of more?"
+        },
+        "MAT": {
+          "unit": "bible:mat:8:23",
+          "theme": "trust",
+          "ask": "When is it hard to follow a leader?"
+        },
+        "MRK": {
+          "unit": "bible:mrk:12:43",
+          "theme": "care",
+          "ask": "A poor woman gives two coins. Is that a big gift?"
+        },
+        "LUK": {
+          "unit": "bible:luk:5:27",
+          "theme": "change",
+          "ask": "Would you give a tax man a fresh start?"
+        },
+        "JHN": {
+          "unit": "bible:jhn:11:24",
+          "theme": "hope",
+          "ask": "What keeps hope alive after loss?"
+        },
+        "ACT": {
+          "unit": "bible:act:12:8",
+          "theme": "trust",
+          "ask": "Would you follow a stranger who woke you up?"
+        },
+        "ROM": {
+          "unit": "bible:rom:7:23",
+          "theme": "choice",
+          "ask": "Which inner voice should win?"
+        },
+        "1CO": {
+          "unit": "bible:1co:14:8",
+          "theme": "choice",
+          "ask": "What makes a warning clear?"
+        },
+        "2CO": {
+          "unit": "bible:2co:8:14",
+          "theme": "care",
+          "ask": "If you have more than you need, must you share?"
+        },
+        "GAL": {
+          "unit": "bible:gal:5:5",
+          "theme": "hope",
+          "ask": "Why wait for something unseen?"
+        },
+        "EPH": {
+          "unit": "bible:eph:6:1",
+          "theme": "change",
+          "ask": "Can a song change how you feel?"
+        },
+        "PHP": {
+          "unit": "bible:php:4:7",
+          "theme": "trust",
+          "ask": "Who is safe to copy?"
+        },
+        "COL": {
+          "unit": "bible:col:3:19",
+          "theme": "love",
+          "ask": "What makes love stay kind?"
+        },
+        "1TH": {
+          "unit": "bible:1th:2:8",
+          "theme": "care",
+          "ask": "What do true friends owe each other?"
+        },
+        "2TH": {
+          "unit": "bible:2th:3:11",
+          "theme": "rules",
+          "ask": "When is it right to walk away from a friend?"
+        },
+        "1TI": {
+          "unit": "bible:1ti:5:18",
+          "theme": "rules",
+          "ask": "What is fair pay for work?"
+        },
+        "2TI": {
+          "unit": "bible:2ti:3:16",
+          "theme": "trust",
+          "ask": "What makes someone lose kindness?"
+        },
+        "TIT": {
+          "unit": "bible:tit:2:11",
+          "theme": "hope",
+          "ask": "Can grace reach us all?"
+        },
+        "PHM": {
+          "unit": "bible:phm:1:19",
+          "theme": "care",
+          "ask": "Who should pay another person's debt?"
+        },
+        "HEB": {
+          "unit": "bible:heb:11:14",
+          "theme": "hope",
+          "ask": "Is home a place you can still be looking for?"
+        },
+        "JAS": {
+          "unit": "bible:jas:2:19",
+          "theme": "proof",
+          "ask": "Does belief need more than fear?"
+        },
+        "1PE": {
+          "unit": "bible:1pe:3:10",
+          "theme": "choice",
+          "ask": "When is silence wiser than speaking?"
+        },
+        "2PE": {
+          "unit": "bible:2pe:2:5",
+          "theme": "rules",
+          "ask": "What makes you take a flood warning to heart?"
+        },
+        "1JN": {
+          "unit": "bible:1jn:5:5",
+          "theme": "trust",
+          "ask": "Can faith help one person face the whole world?"
+        },
+        "2JN": {
+          "unit": "bible:2jn:1:11",
+          "theme": "trust",
+          "ask": "Would you let a guest in if you thought they taught lies?"
+        },
+        "3JN": {
+          "unit": "bible:3jn:1:6",
+          "theme": "care",
+          "ask": "What would help you feel at home on a long trip?"
+        },
+        "JUD": {
+          "unit": "bible:jud:1:6",
+          "theme": "rules",
+          "ask": "Should you be punished for leaving home?"
+        },
+        "REV": {
+          "unit": "bible:rev:5:4",
+          "theme": "hope",
+          "ask": "Who can be trusted to open a sealed book?"
+        }
+      }
+    },
+    "quran": {
+      "digest": "3b9f8ad74786af74060cdd8856a99a1e4ddd86784e2beb47220d3cd140ca236a",
+      "cards": {
+        "The Qur’an · Rodwell translation": {
+          "unit": "2800.6080",
+          "theme": "choice",
+          "ask": "Why is it so hard to bow to someone else?"
+        }
+      }
+    },
+    "upanishads": {
+      "digest": "60b0b7f3d529e3b6611d584a7d68e5641904926579d1c90ebf45eff6806a6dc9",
+      "cards": {
+        "The Upanishads · selections": {
+          "unit": "3283.373",
+          "theme": "change",
+          "ask": "How would you live if you could never die?"
+        }
+      }
+    },
+    "gita": {
+      "digest": "9749b27d1cb28544a6de8f1a9ca05e8a7d2cf32d288fcb6cdab73b72e9c49477",
+      "cards": {
+        "Bhagavad Gita": {
+          "unit": "2388.91",
+          "theme": "nature",
+          "ask": "Is your mind part of who you are?"
+        }
+      }
+    },
+    "dhammapada": {
+      "digest": "4a4ca2ba78c77a9dca359f85eefb53dc84950a2944a730f13e6f49a06a9cc3da",
+      "cards": {
+        "Dhammapada": {
+          "unit": "2017.380",
+          "theme": "care",
+          "ask": "Can hate grow like weeds in a field?"
+        }
+      }
+    },
+    "hebraic": {
+      "digest": "28e4124ccc7edf6c9f4318bccfc4513c24db8c62de0bc66d7948e9af3b022838",
+      "cards": {
+        "Hebraic Literature · selections": {
+          "unit": "14368.913",
+          "theme": "love",
+          "ask": "Can seeing someone each day make love grow?"
+        }
+      }
+    },
+    "egypt": {
+      "digest": "89528edcf91a161b38995e88a0ed3eea386882034f6458be95b799aa6f9a1f10",
+      "cards": {
+        "The Egyptian Book of the Dead": {
+          "unit": "69566.2979",
+          "theme": "hope",
+          "ask": "Where does a person's light come from?"
+        }
+      }
+    },
+    "augustine": {
+      "digest": "562e07ea96bcd98d02dae23a8f8473d64b9f78593f35d607b07190e25f0f88a3",
+      "cards": {
+        "Confessions": {
+          "unit": "3296.217",
+          "theme": "change",
+          "ask": "What makes a proud man bow his head?"
+        }
+      }
+    },
+    "aquinas": {
+      "digest": "8b5f0e03d274acf1d51f3d5367aa472079cfcb97188e96489d60b9c900077c4a",
+      "cards": {
+        "Summa Theologica · Part I": {
+          "unit": "17611.6632",
+          "theme": "nature",
+          "ask": "What if your body never grew old?"
+        }
+      }
+    },
+    "rumi": {
+      "digest": "e492f67e889d6021ae83d2bb2e569e848159331f100afbcc7bec172b3d612537",
+      "cards": {
+        "The Mesnevi · Book I": {
+          "unit": "61724.1097",
+          "theme": "power",
+          "ask": "Can a king rule well if he sees things wrong?"
+        }
+      }
+    },
+    "kabir": {
+      "digest": "3d459d073b0fffb766f33742ced511e34eed7037d9134ac59eced6f402795bc8",
+      "cards": {
+        "Songs of Kabir": {
+          "unit": "6519.166",
+          "theme": "love",
+          "ask": "Can you still be wrong when you know a lot?"
+        }
+      }
+    },
+    "gilgamesh": {
+      "digest": "d8fd5acd3a30f2b04733a892eeaa9455a9cd8e33c020c15dd09d2c006b59af1f",
+      "cards": {
+        "Gilgamesh · Old Babylonian fragments and study": {
+          "unit": "11000.409",
+          "theme": "proof",
+          "ask": "Can writing down a name help it live on?"
+        }
+      }
+    },
+    "homer": {
+      "digest": "058bd6f736c946205abb04707201bae1f9c08e9635f7f6a440ac1403d2257716",
+      "cards": {
+        "The Iliad": {
+          "unit": "6130.1645",
+          "theme": "loss",
+          "ask": "Why can losing a prize hurt so much?"
+        },
+        "The Odyssey": {
+          "unit": "1727.261",
+          "theme": "care",
+          "ask": "Would you jump in to save a man at sea?"
+        }
+      }
+    },
+    "virgil": {
+      "digest": "f0cea3f14f1946be64c217f5291ead0c3717c3a70080502e45dece1f3c57acab",
+      "cards": {
+        "The Aeneid": {
+          "unit": "228.440",
+          "theme": "hope",
+          "ask": "What makes an army lose hope?"
+        }
+      }
+    },
+    "ramayana": {
+      "digest": "7e7286efbd502329851095ebd5e54f0bed42da50f5c958ce0725bdceabc560ca",
+      "cards": {
+        "The Ramayana": {
+          "unit": "24869.4439",
+          "theme": "risk",
+          "ask": "The guards fall asleep. Would you run?"
+        }
+      }
+    },
+    "popol": {
+      "digest": "afa74a4a59ecdd5931f1d78ed1fe29fa447ba78335c6aade1ab681460999257d",
+      "cards": {
+        "Popol Vuh · summary and study": {
+          "unit": "56550.49",
+          "theme": "power",
+          "ask": "Can tiny wasps defeat a whole army?"
+        }
+      }
+    },
+    "kalevala": {
+      "digest": "12a4cd48b321a18115533d0492c6d57cc30565a6ed7b2d0aa3c563310d83c750",
+      "cards": {
+        "Kalevala": {
+          "unit": "5186.1382",
+          "theme": "power",
+          "ask": "Should one person keep a gift that could feed many?"
+        }
+      }
+    },
+    "beowulf": {
+      "digest": "0f53c7e577a9d59928021e29ab6cfa432710d25e3dd44e4aa17c02ae3a9a5121",
+      "cards": {
+        "Beowulf": {
+          "unit": "16328.214",
+          "theme": "loss",
+          "ask": "Why send a dead king to sea?"
+        }
+      }
+    },
+    "nibelung": {
+      "digest": "1c67a605b216c0f208ea2dc7d10e952a8f0ff705151ad0d6c29ed38dd1415d03",
+      "cards": {
+        "The Nibelungenlied": {
+          "unit": "1151.334",
+          "theme": "love",
+          "ask": "Would you help a king just because he begged?"
+        }
+      }
+    },
+    "nights": {
+      "digest": "983c525ddd18525861b62868f85aea99d40abaee0b10f7e86f2135615a2e004f",
+      "cards": {
+        "Arabian Nights · selections": {
+          "unit": "128.1358",
+          "theme": "trust",
+          "ask": "Your home is gone. Who would you believe?"
+        }
+      }
+    },
+    "africa": {
+      "digest": "0fffefa7d215ac577b1233175ec8507bbe2f7acae3c27867b176652d9dc199ed",
+      "cards": {
+        "West African Folk-Tales": {
+          "unit": "66923.126",
+          "theme": "rules",
+          "ask": "Who owns a field if no road leads to it?"
+        }
+      }
+    },
+    "aesop": {
+      "digest": "e6d6f69e1a2590e57d87a6b17aa3696e4cbb9c3f264264527fdc4cea2b4c6bd5",
+      "cards": {
+        "Three Hundred Fables": {
+          "unit": "21.552",
+          "theme": "care",
+          "ask": "A boy is about to drown. Why stop to scold him?"
+        }
+      }
+    },
+    "zitkala": {
+      "digest": "0bac347a0f6ea6fbe3922ba10250f75fbdbf6611fc8c07326310b9334c0f76b6",
+      "cards": {
+        "Old Indian Legends": {
+          "unit": "338.269",
+          "theme": "care",
+          "ask": "Would you follow a ghost to find food for your kids?"
+        },
+        "American Indian Stories": {
+          "unit": "10376.131",
+          "theme": "hope",
+          "ask": "Can you still hope when your family says no?"
+        }
+      }
+    },
+    "hammurabi": {
+      "digest": "0ae58d49ca9b766fe32aaeadbc45ff0ddfc5a01476c710a3dce194b5ed04bd57",
+      "cards": {
+        "Code of Hammurabi": {
+          "unit": "17150.266",
+          "theme": "rules",
+          "ask": "Who sets the price for a day's work on a farm?"
+        }
+      }
+    },
+    "magna": {
+      "digest": "7e580905f31b9ac2b7ad5376d8a2bac73747c76a5a57aee1f42883a1e4481f0d",
+      "cards": {
+        "Magna Carta · versions": {
+          "unit": "10000.40",
+          "theme": "power",
+          "ask": "Can a king take wood from your land?"
+        }
+      }
+    },
+    "sunzi": {
+      "digest": "1db560b33f7b9dfb120ab3b7eef1e10483e0aab36f07281ad7f3b725ab25d6b4",
+      "cards": {
+        "The Art of War": {
+          "unit": "132.688",
+          "theme": "risk",
+          "ask": "Why hurry through a dangerous marsh?"
+        }
+      }
+    },
+    "machiavelli": {
+      "digest": "f94a3f824154bb2fe9517443a659c4184f067f36616fb337fc62bbefbb3d6d08",
+      "cards": {
+        "The Prince": {
+          "unit": "1232.56",
+          "theme": "power",
+          "ask": "Would you trust a new king more than the old one's son?"
+        }
+      }
+    },
+    "hobbes": {
+      "digest": "1b836abddac1df29c874f4eb31edc5a6dea02bf8da891e279fbc151dac70350b",
+      "cards": {
+        "Leviathan": {
+          "unit": "3207.748",
+          "theme": "power",
+          "ask": "Why fight just to earn respect?"
+        }
+      }
+    },
+    "locke": {
+      "digest": "003187235da6fdcee896b139b3944af8bc3881bd4aad3518d90128a53341be73",
+      "cards": {
+        "Second Treatise of Government": {
+          "unit": "7370.194",
+          "theme": "rules",
+          "ask": "Would you give up some say to keep your land safe?"
+        }
+      }
+    },
+    "rousseau": {
+      "digest": "7feee1e51eae211984ba7cd69b80eac5fa8bb79a2c34e4f72e23dda4976b8618",
+      "cards": {
+        "The Social Contract & Discourses": {
+          "unit": "46333.664",
+          "theme": "rules",
+          "ask": "Can a law make people good?"
+        }
+      }
+    },
+    "federalist": {
+      "digest": "37f44952fb5ce9035dba98370caba601c42bd7d6491b58dc9fcd65d5bf77338e",
+      "cards": {
+        "body": {
+          "unit": "federalist:p0929",
+          "theme": "power",
+          "ask": "Should one group get to pick all the judges?"
+        }
+      }
+    },
+    "paine": {
+      "digest": "17e40627be105b8ec6f590a7acc1b0fb0fa70e553097615af3abae4d297fd3cc",
+      "cards": {
+        "Common Sense": {
+          "unit": "147.86",
+          "theme": "power",
+          "ask": "If a friend keeps you safe, what do you owe them?"
+        }
+      }
+    },
+    "mill": {
+      "digest": "b544e39f31a68ddb52688b622b884f05a46d8c1933f1c6e5ca6e8f9946fba431",
+      "cards": {
+        "On Liberty": {
+          "unit": "34901.58",
+          "theme": "power",
+          "ask": "When should a law tell you how to live?"
+        }
+      }
+    },
+    "tocqueville": {
+      "digest": "735e0d032bc781e3448b67082338b94957c580a91e31aebeb900f919af045ce5",
+      "cards": {
+        "Democracy in America · Vol. I": {
+          "unit": "815.401",
+          "theme": "power",
+          "ask": "Should a leader face the same court as you?"
+        }
+      }
+    },
+    "gandhi": {
+      "digest": "aff62c576e2d1470c78eb5475e188f1c6866116c6f30e35421d1bb17a7edfecb",
+      "cards": {
+        "Indian Home Rule": {
+          "unit": "40461.393",
+          "theme": "hope",
+          "ask": "Can a country win without fighting?"
+        }
+      }
+    },
+    "smith": {
+      "digest": "266ae9ffff54421c23c8fa14a4351bf5deccef369cfe9f3f6ef41a702dfb2a13",
+      "cards": {
+        "The Wealth of Nations": {
+          "unit": "3300.927",
+          "theme": "change",
+          "ask": "Can you start a shop with no money?"
+        }
+      }
+    },
+    "ricardo": {
+      "digest": "e43a98729801a631a4dd3bce640dc82c3a7da299d9dcb6082cb49e35b92df75f",
+      "cards": {
+        "Principles of Political Economy and Taxation": {
+          "unit": "33310.195",
+          "theme": "risk",
+          "ask": "Would you save your coins or buy food now?"
+        }
+      }
+    },
+    "marx": {
+      "digest": "ad5f8bae749b98187f05a56970f3adb60518fb25bc9c44d81eb19efc5c93d8de",
+      "cards": {
+        "The Communist Manifesto": {
+          "unit": "61.71",
+          "theme": "change",
+          "ask": "Who should own what people make?"
+        }
+      }
+    },
+    "veblen": {
+      "digest": "7550bb5d62377cdbaf924f0ef2775a661199ec295240b5852dc7fa97c04e3a42",
+      "cards": {
+        "The Theory of the Leisure Class": {
+          "unit": "833.215",
+          "theme": "choice",
+          "ask": "Why do people pay more for rare books?"
+        }
+      }
+    },
+    "malthus": {
+      "digest": "b6ca30f916c845190ce4da7b23f3f5eb9963911e78017c91260325a1d777595e",
+      "cards": {
+        "An Essay on the Principle of Population": {
+          "unit": "4239.161",
+          "theme": "loss",
+          "ask": "What happens to a town after years of sickness?"
+        }
+      }
+    },
+    "wollstonecraft": {
+      "digest": "e3fdca7cf7b6d2c45feed020199acead208b88233cf89d7e770b4170abde3c9b",
+      "cards": {
+        "A Vindication of the Rights of Woman": {
+          "unit": "3420.726",
+          "theme": "rules",
+          "ask": "Can you be free if few people play fair?"
+        }
+      }
+    },
+    "dubois": {
+      "digest": "b65ad03933cd9135ac62a88bf2a3175c4eefd75f441cb7d95770d27d7afa461c",
+      "cards": {
+        "The Souls of Black Folk": {
+          "unit": "408.468",
+          "theme": "power",
+          "ask": "When would you fight back to be free?"
+        }
+      }
+    },
+    "douglass": {
+      "digest": "1b97d39526627b3b37861e7aee7ef82351c3823c11c73cd52d9d6844dd959fb2",
+      "cards": {
+        "Narrative of the Life of Frederick Douglass": {
+          "unit": "23.81",
+          "theme": "loss",
+          "ask": "Why do people ignore a murder?"
+        }
+      }
+    },
+    "equiano": {
+      "digest": "0d0ffc4a1f49a9cbcafd64631181820c0cba33ba8caa4fab6011212c3add0c36",
+      "cards": {
+        "The Interesting Narrative": {
+          "unit": "15399.487",
+          "theme": "trust",
+          "ask": "Why can a small wedding mean so much?"
+        }
+      }
+    },
+    "wells": {
+      "digest": "0cef62aed2f3c7ce5ac4dbf8f6ad202452cc81ba2eaf5648478871d6b2073309",
+      "cards": {
+        "Southern Horrors": {
+          "unit": "14975.65",
+          "theme": "rules",
+          "ask": "Why does one death count more than the next?"
+        }
+      }
+    },
+    "truth": {
+      "digest": "2f260de577a8587516ae5226e8fae4e8dc6ebbe7eea26cf0f6b9294d0606677c",
+      "cards": {
+        "Narrative of Sojourner Truth": {
+          "unit": "1674.151",
+          "theme": "hope",
+          "ask": "What does it mean to go free near the end of your life?"
+        }
+      }
+    },
+    "darwin": {
+      "digest": "043ec7363efe7efb078cee2455c466f2d523a7c558a6974225b60dc93c73120a",
+      "cards": {
+        "The Voyage of the Beagle": {
+          "unit": "944.606",
+          "theme": "rules",
+          "ask": "Should a stranger get to dig for gold in your yard?"
+        },
+        "Coral Reefs": {
+          "unit": "2690.436",
+          "theme": "nature",
+          "ask": "Why does one island have a reef and the next one not?"
+        },
+        "On the Origin of Species": {
+          "unit": "1228.1162",
+          "theme": "nature",
+          "ask": "Can one poison harm both plants and animals?"
+        },
+        "Climbing Plants": {
+          "unit": "2485.71",
+          "theme": "nature",
+          "ask": "What slows a vine as it climbs?"
+        },
+        "The Descent of Man": {
+          "unit": "2300.3399",
+          "theme": "nature",
+          "ask": "Why do male and female birds look different?"
+        },
+        "Origin, sixth edition": {
+          "unit": "2009.1335",
+          "theme": "proof",
+          "ask": "Can you tell if a cat can hear by the color of its eyes?"
+        },
+        "Insectivorous Plants": {
+          "unit": "5765.452",
+          "theme": "nature",
+          "ask": "How does a plant know when to grab a bug?"
+        },
+        "Forms of Flowers": {
+          "unit": "3807.1080",
+          "theme": "nature",
+          "ask": "Why would one plant grow two kinds of flowers?"
+        },
+        "Autobiography": {
+          "unit": "2010.103",
+          "theme": "proof",
+          "ask": "What if your hero seems just like you at breakfast?"
+        },
+        "Life and Letters I": {
+          "unit": "2087.1042",
+          "theme": "proof",
+          "ask": "Can a dull book still be worth reading?"
+        }
+      }
+    },
+    "galileo": {
+      "digest": "03f35e9aa31b49766046b7b59622860807787c1d0362a4ca3706122420432f54",
+      "cards": {
+        "The Sidereal Messenger": {
+          "unit": "46036.181",
+          "theme": "proof",
+          "ask": "How can we tell where moons will go next?"
+        }
+      }
+    },
+    "newton": {
+      "digest": "ad6cee918032cfa608eb5a83900cde8b4d760364877fcf5d221c8b1a29985983",
+      "cards": {
+        "Opticks": {
+          "unit": "33504.362",
+          "theme": "nature",
+          "ask": "Why does a raindrop split light into colors?"
+        }
+      }
+    },
+    "faraday": {
+      "digest": "3fbe304f621fa82f1a6ccb2f42cb46f290894a97f0327fec3f4e82ed513d106a",
+      "cards": {
+        "Experimental Researches in Electricity · Vol. I": {
+          "unit": "14986.458",
+          "theme": "risk",
+          "ask": "Why does a spark make a frog's leg jump?"
+        }
+      }
+    },
+    "maxwell": {
+      "digest": "bd0a3862db4849add7c45ef995285723aea3bad0e889cde608228cd7630f6bdd",
+      "cards": {
+        "Five Papers": {
+          "unit": "4908.84",
+          "theme": "proof",
+          "ask": "Can a ring of moving water last for good?"
+        }
+      }
+    },
+    "lavoisier": {
+      "digest": "61b3b04f117f3e5f9ee876b1be7b43c2ab78f1b4bd94ee6dfedce5f87d8baec1",
+      "cards": {
+        "Elements of Chemistry": {
+          "unit": "30775.650",
+          "theme": "change",
+          "ask": "Why give a new name to the same thing?"
+        }
+      }
+    },
+    "poincare": {
+      "digest": "deda6ea43da6205a663739ec9e322deafd15aa94f3ad79b9a75f712e7422ba90",
+      "cards": {
+        "The Foundations of Science": {
+          "unit": "39713.2211",
+          "theme": "trust",
+          "ask": "Can you ever truly share how you feel?"
+        }
+      }
+    },
+    "hippocrates": {
+      "digest": "71f54b6e2dc3ba40a274e76cb7bafa67024ce49d42bd79262c77772e980912dd",
+      "cards": {
+        "Works of Hippocrates · Vol. I": {
+          "unit": "72583.469",
+          "theme": "change",
+          "ask": "Can one thing turn into something else?"
+        }
+      }
+    },
+    "nightingale": {
+      "digest": "85c635f2154b7748af84d6c6fa4d5373fc850af1db91d75aa9e9a58140342cf6",
+      "cards": {
+        "Notes on Nursing": {
+          "unit": "12439.629",
+          "theme": "proof",
+          "ask": "Can a dozen people all get the same fact wrong?"
+        }
+      }
+    },
+    "james": {
+      "digest": "28c8ac4513d4f7378d34edce2c7936da3c5c9bbc45364ad2e06248c17249c99c",
+      "cards": {
+        "The Principles of Psychology, Volume 1 (of 2)": {
+          "unit": "57628.2005",
+          "theme": "proof",
+          "ask": "What makes a word easy to recall?"
+        },
+        "The Principles of Psychology, Volume 2 (of 2)": {
+          "unit": "57634.2277",
+          "theme": "proof",
+          "ask": "Are we born knowing what to do?"
+        }
+      }
+    },
+    "freud": {
+      "digest": "53f023de221d054dafa2ba9c3993d8df09b3582b8ed1e7fd0079f3d744cca3d0",
+      "cards": {
+        "The Interpretation of Dreams": {
+          "unit": "66048.1186",
+          "theme": "proof",
+          "ask": "Can a scary dream still be a wish?"
+        }
+      }
+    },
+    "leonardo": {
+      "digest": "7afb44eea4fc11bdc0407b16270c61fcd0a0e111b570c7263de633dbc1d0757f",
+      "cards": {
+        "The Notebooks of Leonardo Da Vinci — Volume 1": {
+          "unit": "4998.1528",
+          "theme": "choice",
+          "ask": "How can a still picture show a man in motion?"
+        },
+        "The Notebooks of Leonardo Da Vinci — Volume 2": {
+          "unit": "4999.1544",
+          "theme": "nature",
+          "ask": "Why do valleys sink faster than mountains rise?"
+        }
+      }
+    },
+    "herodotus": {
+      "digest": "5f24ce74a8bd973a85b56fea56e94de88fa4f076e6e3e6c40504e7a9897fe1d7",
+      "cards": {
+        "The History of Herodotus — Volume 1": {
+          "unit": "2707.578",
+          "theme": "nature",
+          "ask": "What makes an eel holy to some people?"
+        },
+        "The History of Herodotus — Volume 2": {
+          "unit": "2456.84",
+          "theme": "power",
+          "ask": "What happens when a cruel king falls?"
+        }
+      }
+    },
+    "thucydides": {
+      "digest": "7b67799aa90d488cf2bd909eb565f5a934a2bdb2774073c74de62e8d3d714804",
+      "cards": {
+        "History of the Peloponnesian War": {
+          "unit": "7142.614",
+          "theme": "power",
+          "ask": "Would you pay strangers to fight for your town?"
+        }
+      }
+    },
+    "blackhawk": {
+      "digest": "a5565e7e9d743eee5cc38518a1faa8ee173e16f9dda6c52d92e643053cdbd724",
+      "cards": {
+        "Autobiography of Black Hawk": {
+          "unit": "7097.118",
+          "theme": "power",
+          "ask": "What is a medal worth if you lose it?"
+        }
+      }
+    },
+    "sarmiento": {
+      "digest": "27c01b7cdafbc0bffd3e60a4c4cfc11af7d12af377ee674c73c6183b7f2d15f3",
+      "cards": {
+        "Facundo": {
+          "unit": "33267.511",
+          "theme": "risk",
+          "ask": "When is a brave leap worth the risk?"
+        }
+      }
+    },
+    "montaigne": {
+      "digest": "0c45513ac09845665847db2d86a4aa42030014950cca5aef1505318acdb2a567",
+      "cards": {
+        "Essays": {
+          "unit": "3600.4092",
+          "theme": "choice",
+          "ask": "Can thinking shape a person's soul?"
+        }
+      }
+    },
+    "thoreau": {
+      "digest": "c88f29e28977eaa637a92400ee38157c54442f742bcb7271efa37013035a6b63",
+      "cards": {
+        "Walden & Civil Disobedience": {
+          "unit": "205.342",
+          "theme": "nature",
+          "ask": "What does a lake show us about ourselves?"
+        }
+      }
+    },
+    "shonagon": {
+      "digest": "f8f5c087a7a8162cd31635c7c0476548d4547255e1afc8e1e0c6b700c454d8ef",
+      "cards": {
+        "The Pillow Book · selections": {
+          "unit": "76016.233",
+          "theme": "care",
+          "ask": "What makes a small moment worth noticing?"
+        }
+      }
+    },
+    "shakespeare": {
+      "digest": "369a9e832c7c371bea70c530d6c5e50e0e9b6884f1493124c165a2c8c5145438",
+      "cards": {
+        "The Sonnets": {
+          "unit": "100.229",
+          "theme": "love",
+          "ask": "Can you write a love poem that tells the whole truth?"
+        },
+        "All’s Well That Ends Well": {
+          "unit": "100.1152",
+          "theme": "trust",
+          "ask": "Would you trust a letter that warns you about a friend?"
+        },
+        "The Tragedy Of Antony And Cleopatra": {
+          "unit": "100.2242",
+          "theme": "risk",
+          "ask": "Is burning ships brave or foolish?"
+        },
+        "As You Like It": {
+          "unit": "100.3365",
+          "theme": "love",
+          "ask": "Can brothers learn to love each other?"
+        },
+        "The Comedy Of Errors": {
+          "unit": "100.4111",
+          "theme": "change",
+          "ask": "Why draw time as a bald man?"
+        },
+        "The Tragedy Of Coriolanus": {
+          "unit": "100.4943",
+          "theme": "power",
+          "ask": "Can two foes look up to each other?"
+        },
+        "Cymbeline": {
+          "unit": "100.7004",
+          "theme": "loss",
+          "ask": "Why might a sad man smile at the thought of death?"
+        },
+        "The Tragedy Of Hamlet, Prince Of Denmark": {
+          "unit": "100.8348",
+          "theme": "loss",
+          "ask": "Why do some bodies last longer?"
+        },
+        "The First Part Of King Henry The Fourth": {
+          "unit": "100.9137",
+          "theme": "choice",
+          "ask": "Would you fight over a bit of land as thin as a hair?"
+        },
+        "The Second Part Of King Henry The Fourth": {
+          "unit": "100.10384",
+          "theme": "proof",
+          "ask": "Can a river warn us that a king will die?"
+        },
+        "The Life Of King Henry The Fifth": {
+          "unit": "100.11214",
+          "theme": "power",
+          "ask": "If a king can buy his way out, who pays for the war?"
+        },
+        "The First Part Of Henry The Sixth": {
+          "unit": "100.12123",
+          "theme": "care",
+          "ask": "When does worry make things worse?"
+        },
+        "The Second Part Of King Henry The Sixth": {
+          "unit": "100.13288",
+          "theme": "loss",
+          "ask": "What can grief make a queen do?"
+        },
+        "The Third Part Of King Henry The Sixth": {
+          "unit": "100.14335",
+          "theme": "power",
+          "ask": "Can two people share power and still get along?"
+        },
+        "King Henry The Eighth": {
+          "unit": "100.15326",
+          "theme": "trust",
+          "ask": "Why do night secrets feel wilder?"
+        },
+        "The Life And Death Of King John": {
+          "unit": "100.15880",
+          "theme": "risk",
+          "ask": "Can a prison ever keep someone safe?"
+        },
+        "The Tragedy Of Julius Caesar": {
+          "unit": "100.16956",
+          "theme": "power",
+          "ask": "Can a vote make a cruel act right?"
+        },
+        "The Tragedy Of King Lear": {
+          "unit": "100.17502",
+          "theme": "change",
+          "ask": "If a king loses his crown, who is he?"
+        },
+        "Love’s Labour’s Lost": {
+          "unit": "100.19293",
+          "theme": "power",
+          "ask": "Why tell a tale of a baby brave enough to fight a snake?"
+        },
+        "The Tragedy Of Macbeth": {
+          "unit": "100.20158",
+          "theme": "trust",
+          "ask": "When can it hurt to hide how you feel?"
+        },
+        "Measure For Measure": {
+          "unit": "100.21571",
+          "theme": "rules",
+          "ask": "Can a judge be kind and still be fair?"
+        },
+        "The Merchant Of Venice": {
+          "unit": "100.22230",
+          "theme": "love",
+          "ask": "Is it fair to test the one you love in secret?"
+        },
+        "The Merry Wives Of Windsor": {
+          "unit": "100.23272",
+          "theme": "care",
+          "ask": "When does a prank become a kindness?"
+        },
+        "A Midsummer Night’s Dream": {
+          "unit": "100.24197",
+          "theme": "love",
+          "ask": "Can love switch from one person to another?"
+        },
+        "Much Ado About Nothing": {
+          "unit": "100.24975",
+          "theme": "love",
+          "ask": "Would you say yes to a match your friends picked?"
+        },
+        "The Tragedy Of Othello, The Moor Of Venice": {
+          "unit": "100.26435",
+          "theme": "trust",
+          "ask": "When does trust become a weakness?"
+        },
+        "Pericles, Prince Of Tyre": {
+          "unit": "100.27750",
+          "theme": "loss",
+          "ask": "Can grief make someone stop speaking?"
+        },
+        "King Richard The Second": {
+          "unit": "100.28033",
+          "theme": "power",
+          "ask": "Is it wrong to wish for someone's death?"
+        },
+        "King Richard The Third": {
+          "unit": "100.28898",
+          "theme": "power",
+          "ask": "Can a few words save a life?"
+        },
+        "The Tragedy Of Romeo And Juliet": {
+          "unit": "100.30633",
+          "theme": "loss",
+          "ask": "How do people mourn a friend who died young?"
+        },
+        "The Taming Of The Shrew": {
+          "unit": "100.31327",
+          "theme": "trust",
+          "ask": "Is it fair for young people to trick elders?"
+        },
+        "The Tempest": {
+          "unit": "100.32382",
+          "theme": "power",
+          "ask": "You learn to speak so you can talk back. Was it a gift?"
+        },
+        "The Life Of Timon Of Athens": {
+          "unit": "100.33749",
+          "theme": "choice",
+          "ask": "Why take the cash but skip the tips?"
+        },
+        "The Tragedy Of Titus Andronicus": {
+          "unit": "100.34158",
+          "theme": "choice",
+          "ask": "Do you have to get even when someone calls you names?"
+        },
+        "Troilus And Cressida": {
+          "unit": "100.35778",
+          "theme": "loss",
+          "ask": "Who keeps count of the lives lost in a war?"
+        },
+        "Twelfth Night; Or, What You Will": {
+          "unit": "100.36802",
+          "theme": "love",
+          "ask": "Does daring win love or just trouble?"
+        },
+        "The Two Gentlemen Of Verona": {
+          "unit": "100.37461",
+          "theme": "choice",
+          "ask": "Should a parent choose a child's path?"
+        },
+        "The Two Noble Kinsmen": {
+          "unit": "100.38721",
+          "theme": "choice",
+          "ask": "Is it safe to hide your rage?"
+        },
+        "The Winter’s Tale": {
+          "unit": "100.39953",
+          "theme": "choice",
+          "ask": "Would you choose money or a child?"
+        },
+        "A Lover’s Complaint": {
+          "unit": "100.40337",
+          "theme": "hope",
+          "ask": "Can a dream be better than real life?"
+        },
+        "The Passionate Pilgrim": {
+          "unit": "100.40394",
+          "theme": "change",
+          "ask": "Why does beauty fade so fast?"
+        },
+        "The Phoenix And The Turtle": {
+          "unit": "100.40449",
+          "theme": "love",
+          "ask": "Can two people be a family with no kids?"
+        },
+        "The Rape Of Lucrece": {
+          "unit": "100.40608",
+          "theme": "trust",
+          "ask": "How can trust return after a wrong?"
+        },
+        "Venus And Adonis": {
+          "unit": "100.40876",
+          "theme": "risk",
+          "ask": "Is fear a guide or a trap?"
+        }
+      }
+    },
+    "sophocles": {
+      "digest": "914487a6417db5aca54db495511773f36fd463bcfb79460769492a4062a0eb3b",
+      "cards": {
+        "Three Theban plays": {
+          "unit": "31.264",
+          "theme": "power",
+          "ask": "What changes when an old king dies?"
+        }
+      }
+    },
+    "dante": {
+      "digest": "2bd932719bc2e4b8de89602467bcafd6216ec17bb56efd41329ff4a8b80cfada",
+      "cards": {
+        "The Divine Comedy": {
+          "unit": "8800.205",
+          "theme": "trust",
+          "ask": "Why do we fear a stranger's touch?"
+        }
+      }
+    },
+    "ibsen": {
+      "digest": "64769ab837b68cf0e7821c494340ed71188b841b48262c0e47e203c85f10d22f",
+      "cards": {
+        "A Doll’s House": {
+          "unit": "2542.768",
+          "theme": "choice",
+          "ask": "When should you stop fighting for someone?"
+        }
+      }
+    },
+    "sorjuana": {
+      "digest": "0b2f8ea9de61566dd2b3fe22956e3f59fc89deb3b40660b8f487ce1a16ca4a6f",
+      "cards": {
+        "Obras selectas": {
+          "unit": "74087.1791",
+          "theme": "rules",
+          "ask": "When should you break a small rule?"
+        }
+      }
+    },
+    "whitman": {
+      "digest": "7b4e9e258981b7310416ce95522f8e33af25466f5532fe1c1290515c318432dc",
+      "cards": {
+        "Leaves of Grass": {
+          "unit": "1322.1723",
+          "theme": "hope",
+          "ask": "Why do crowds gather at a school?"
+        }
+      }
+    },
+    "dickinson": {
+      "digest": "0e38a24ac286d5c65b49ba9e821d6364d23537fe529ef42b1814cce13066770e",
+      "cards": {
+        "Series I": {
+          "unit": "2678.318",
+          "theme": "nature",
+          "ask": "Why give a flower a nightgown?"
+        },
+        "Series II": {
+          "unit": "2679.186",
+          "theme": "nature",
+          "ask": "Can a wind really be jealous?"
+        }
+      }
+    },
+    "tagore": {
+      "digest": "99c901065793a02f51536c1996e178aeade48e0ee6d7ab9c77ae892dfb1caa6c",
+      "cards": {
+        "Gitanjali": {
+          "unit": "7164.313",
+          "theme": "hope",
+          "ask": "Why do children love the edge of the sea?"
+        }
+      }
+    },
+    "dario": {
+      "digest": "66da18b546e2d26c69c9c01a7fb343bff22918a61a76d94fdba64f783d362b25",
+      "cards": {
+        "Prosas profanas": {
+          "unit": "47650.386",
+          "theme": "risk",
+          "ask": "Why do we enjoy a sweet scare?"
+        }
+      }
+    },
+    "fierro": {
+      "digest": "612bc60d256fb4fbd86c641ef498948e141efc1c41a42bbd2e59b71afabdc935",
+      "cards": {
+        "El Gaucho Martín Fierro": {
+          "unit": "14765.113",
+          "theme": "risk",
+          "ask": "What makes people run from danger?"
+        },
+        "La Vuelta de Martín Fierro": {
+          "unit": "15066.382",
+          "theme": "power",
+          "ask": "Can a law be too harsh to be fair?"
+        }
+      }
+    },
+    "genji": {
+      "digest": "7ea6ed868563bda8bff9ac1e2b388dd9de27db4cade94b0e5395cfa9bae611a2",
+      "cards": {
+        "The Tale of Genji · Waley’s first volume": {
+          "unit": "66057.93",
+          "theme": "love",
+          "ask": "Why might a bride want to hide at her own feast?"
+        }
+      }
+    },
+    "cervantes": {
+      "digest": "1a1b1d6116472faee25d083628baaf138a501959247bc29ccd6cf5b893d870e7",
+      "cards": {
+        "Don Quijote": {
+          "unit": "2000.4607",
+          "theme": "hope",
+          "ask": "What waits at the end of a dark road?"
+        }
+      }
+    },
+    "austen": {
+      "digest": "4519fb8e5d9e832f901a43fb02c90f7a235a83d8cad7d61bb914f27848978e94",
+      "cards": {
+        "Pride and Prejudice": {
+          "unit": "1342.1952",
+          "theme": "trust",
+          "ask": "Should you ask who paid for a wedding?"
+        }
+      }
+    },
+    "shelley": {
+      "digest": "149f54c344b281f2b17f5acc42d0362bb6d2b43473a764651836292d64bed4b5",
+      "cards": {
+        "Frankenstein": {
+          "unit": "84.211",
+          "theme": "care",
+          "ask": "When you lose someone, does it help to get even?"
+        }
+      }
+    },
+    "bronte": {
+      "digest": "efeee52028b608ac57b3ce6460b57032e39311c4123e9669215312a05d5b3c85",
+      "cards": {
+        "Jane Eyre": {
+          "unit": "1260.870",
+          "theme": "change",
+          "ask": "Why does a room feel sad when no one uses it?"
+        }
+      }
+    },
+    "melville": {
+      "digest": "2c648feb4033447b171a4913209d3e40820c6b40eb036a3eef6100d887aaaaf0",
+      "cards": {
+        "Moby-Dick": {
+          "unit": "2701.628",
+          "theme": "proof",
+          "ask": "If you cannot write your name, will a mark do?"
+        }
+      }
+    },
+    "dostoevsky": {
+      "digest": "40b178f856fdc5428cd71e40b9c35dd23e8aa37ac4e06de6be75fb486ec5832b",
+      "cards": {
+        "Crime and Punishment": {
+          "unit": "2554.2273",
+          "theme": "risk",
+          "ask": "Would you move to a city that scares your family?"
+        }
+      }
+    },
+    "tolstoy": {
+      "digest": "32d9f3c2a1f1ac877cf44688823dd27952faa995355661b70f6ecad260a28157",
+      "cards": {
+        "War and Peace": {
+          "unit": "2600.8988",
+          "theme": "power",
+          "ask": "Would you give up a city to save your people?"
+        }
+      }
+    },
+    "machado": {
+      "digest": "0f3b826a62fcc2614a28c21a1dc764bbce4be819409fc1e84951c6c71a982b74",
+      "cards": {
+        "Histórias sem Data": {
+          "unit": "33056.221",
+          "theme": "change",
+          "ask": "Should a sixty-year-old man dance all night?"
+        }
+      }
+    },
+    "rizal": {
+      "digest": "39949756ed8fb486dd0676934f1a7a3f2148bfacfb29b1e212c462a12d812a7a",
+      "cards": {
+        "Noli Me Tangere": {
+          "unit": "6737.3135",
+          "theme": "risk",
+          "ask": "When is it safe to burn a note?"
+        }
+      }
+    },
+    "holmes": {
+      "digest": "a3b690f9bc94ec8769da0562c75c3e4ee6e09d5ddaaf341204498da84379936f",
+      "cards": {
+        "A Study in Scarlet": {
+          "unit": "244.444",
+          "theme": "proof",
+          "ask": "How much can a hotel clerk learn about a guest?"
+        },
+        "The Sign of the Four": {
+          "unit": "2097.180",
+          "theme": "trust",
+          "ask": "When should a stranger be trusted at night?"
+        },
+        "The Adventures": {
+          "unit": "1661.1188",
+          "theme": "trust",
+          "ask": "Would you trust a man just for the hat he wears?"
+        },
+        "The Memoirs": {
+          "unit": "834.439",
+          "theme": "rules",
+          "ask": "Should you ask first before you visit a friend?"
+        },
+        "The Hound of the Baskervilles": {
+          "unit": "2852.867",
+          "theme": "risk",
+          "ask": "Can a sound frighten someone to death?"
+        },
+        "The Return": {
+          "unit": "108.1046",
+          "theme": "proof",
+          "ask": "What can a little mud prove?"
+        }
+      }
+    },
+    "joyce": {
+      "digest": "71e766d383b1bca0b06a77fa850c635edbf1d45d31a6293e8033ff22fec97562",
+      "cards": {
+        "Ulysses": {
+          "unit": "4300.5445",
+          "theme": "choice",
+          "ask": "Would you wear a funny wig just to fit in?"
+        }
+      }
+    },
+    "wellsfiction": {
+      "digest": "3967473c45294f70b01ee7d7a096638f57354b18736088452f77480c0f57a887",
+      "cards": {
+        "The Time Machine": {
+          "unit": "35.221",
+          "theme": "proof",
+          "ask": "Can two dead flowers prove you went to the future?"
+        }
+      }
+    }
+  },
+  "bridges": {
+    "care+care": "Who helps the one who takes care of us?",
+    "care+change": "When does help get in the way of growth?",
+    "care+choice": "If you can help just one friend, how do you pick?",
+    "care+hope": "Can a small act of care give you hope?",
+    "care+loss": "What can you say to a friend who lost someone?",
+    "care+love": "Can you love someone and still let them fail?",
+    "care+nature": "Who cares for a hurt bird in the wild?",
+    "care+power": "Should the strong have to help the weak?",
+    "care+proof": "How can you tell if a kind act is real?",
+    "care+risk": "Would you risk your life to save a stranger?",
+    "care+rules": "When is it kind to break a rule?",
+    "care+trust": "Would you take help from someone who lied to you?",
+    "change+change": "Can you change and still be you?",
+    "change+choice": "Which small choice can change your whole life?",
+    "change+hope": "What makes you try again after you fail?",
+    "change+loss": "What do we lose when we get a fresh start?",
+    "change+love": "Can love last when two people grow apart?",
+    "change+nature": "Why do some things grow best after a storm?",
+    "change+power": "Who gains power when the old ways end?",
+    "change+proof": "What would make you change your mind?",
+    "change+risk": "Would you leave a safe home for a better life?",
+    "change+rules": "Who gets to change a rule that hurts people?",
+    "change+trust": "How can you tell if a friend has changed?",
+    "choice+choice": "What makes a hard choice feel right?",
+    "choice+hope": "Would you bet on a small chance to win?",
+    "choice+loss": "What would you give up to get a friend back?",
+    "choice+love": "Should your family get to pick who you love?",
+    "choice+nature": "How much of who you are can you choose?",
+    "choice+power": "Who gets a say when one person is in charge?",
+    "choice+proof": "How much do you need to know before you act?",
+    "choice+risk": "When is it smart to take a chance?",
+    "choice+rules": "Is it fair to blame you if you had no choice?",
+    "choice+trust": "Whose word would you take over your own eyes?",
+    "hope+hope": "What keeps you going when the odds look bad?",
+    "hope+loss": "How do you start again when all seems lost?",
+    "hope+love": "Would you wait years for someone you love?",
+    "hope+nature": "What can a seed teach us about hope?",
+    "hope+power": "Can one small voice give a whole town hope?",
+    "hope+proof": "Can you have hope with no sign of a win?",
+    "hope+risk": "When does hope lead us into danger?",
+    "hope+rules": "When should you stop waiting for a fair deal?",
+    "hope+trust": "When does hope make us too quick to trust?",
+    "loss+loss": "Why do we miss things we once took for granted?",
+    "loss+love": "Why is it so hard to let go of someone?",
+    "loss+nature": "What grows back after a great loss?",
+    "loss+power": "Who pays the price when a leader fails?",
+    "loss+proof": "How do you know when to stop looking?",
+    "loss+risk": "What is worth the risk of losing it all?",
+    "loss+rules": "Should the same rule hold when a life is lost?",
+    "loss+trust": "Can you trust a friend who let you down?",
+    "love+love": "How can love make us blind?",
+    "love+nature": "Is the need to love born in us?",
+    "love+power": "Can you love someone who gives you orders?",
+    "love+proof": "How do you show love without words?",
+    "love+risk": "Would you risk a friendship to tell the truth?",
+    "love+rules": "Would you break a promise to keep a loved one safe?",
+    "love+trust": "Can you love someone you do not trust?",
+    "nature+nature": "What can a small change in the wild teach us?",
+    "nature+power": "Can people ever be in charge of nature?",
+    "nature+proof": "What can you learn just by watching the sky?",
+    "nature+risk": "How do you know when to run from a storm?",
+    "nature+rules": "Can a law change what comes to us by birth?",
+    "nature+trust": "When should you trust your gut?",
+    "power+power": "Why do we let one person speak for us all?",
+    "power+proof": "Who checks if a leader tells the truth?",
+    "power+risk": "When should you stand up to a boss?",
+    "power+rules": "Should the person who makes a rule have to obey it?",
+    "power+trust": "Why do we trust people who sound sure?",
+    "proof+proof": "Can two people see the same thing and both be wrong?",
+    "proof+risk": "When is it too risky to wait for proof?",
+    "proof+rules": "Is a guess enough to punish someone?",
+    "proof+trust": "Would you trust a friend if the clues said otherwise?",
+    "risk+risk": "What makes a brave act look silly the next day?",
+    "risk+rules": "Would you break a rule to stay safe?",
+    "risk+trust": "Would you follow a friend into the dark?",
+    "rules+rules": "What makes a rule fair to everyone?",
+    "rules+trust": "Do we need rules if we trust each other?",
+    "trust+trust": "How do you earn back trust after a lie?"
+  }
+}

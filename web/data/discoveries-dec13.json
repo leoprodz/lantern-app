@@ -1,0 +1,3915 @@
+{
+  "versions": {
+    "darwin": "91643098688a8ff50fcf665b656d94463021ac3ece66dcc71db87c172800f1aa",
+    "quran": "7bb75b3d048f858db85b304f4c1d2d983c0c93895653ed27eebb22c820d2a167",
+    "shakespeare": "21f07c46a5587bb7b32621792e1d7f28e38841f5639a2ca3b1d5c61140e3d6db",
+    "smith": "4c866b13da8cd6dd877205d736f057b32e7c6cc55c5b08bc6d7b42ee3bc72f8f",
+    "james": "7853e937b611dd5b874c489d13dcc9dde6dfd8b1827529152b69e7cf8802d1fe",
+    "ramayana": "b1a4a2057e28ddc93463187007617dbcc9d98c20394a3fc8ae35a43802baebfc",
+    "bible": "3e2e70afa8a44ae73db1bda7b94bc703a27b64b17119caea84f7503f2e08a6ae",
+    "kant": "2f3bbaf4d67f2cd5313953a9f6d2ef637b8e762cd127d74bebb9fe394803e743",
+    "tolstoy": "8a923e8d3fd7c251cdfb8c0afdc029eaae1473ba612d55341191d1ec2edcfa06",
+    "hippocrates": "1317f2c24bda4cc53b2e74a529957b91044b7ed15bc32d6675f47b4ad70936a0",
+    "montaigne": "7ee0cb01695a3101a6dea4af36b8d8749cced2dc2547658719bf4616f6727375",
+    "faraday": "bce1a7d5166ed4cf7e0d15d42122dd223c39f75c768c5ec4160306e7032f6243",
+    "hobbes": "51001542785ac0dcdefba7e49e38ae2cb4fb0ce5e1b93992f062c47e0557ddf5",
+    "aquinas": "c7e9197055281c9c6ed56e81b5a151b4e99a83763edc70cee7874d471da1e266",
+    "melville": "152838c7906a269a091fa5bdbd2bf2688ac537ef3896fb5ea6250e184c0974cf",
+    "zhuangzi": "27fcee922b476b8d0625cce75b6fecf8cdab11fdd95b92c865c5a925c73c6eeb",
+    "leonardo": "e3d81141a9d76d2300bf661f0c373d429b4f5f6c39214abdd465f434bfacf1fb",
+    "homer": "493fd353ecc01be0eea763ffaa2f041b14bde7f2b6c3fd681e1d158be792eda9",
+    "poincare": "962da7374f32901d52850db1190cda6ae795fda8069ddc32c582a478426838d3",
+    "freud": "60c2fc25689d415802a9b010cd293b57d2aad1d441d70db1c0bf97b00496bdee",
+    "dostoevsky": "ad12a2358b0af3f0b31ddbb0ae2de748fbf2bf8e3764e44bec59103fcfa78978",
+    "herodotus": "8ffaa709d73d3b831ade5a32de11925ba3f11cd53128f4ad8f806544b2209b8b",
+    "tocqueville": "5cb944bb75cbf78daf1cdba9220d7cf3417109de8f156b452a0b0720aae215aa",
+    "plato": "36cc985bf0d327fc3b21c4378e07e83432d2f868aa54f65e962b29b3eb4e1921",
+    "thucydides": "8f64190f4a2d1bc806af7456d3dac1d0f29b80498b5d7f1062eb64db07854f9e",
+    "gita": "102dd828647d9ed6b6699b1a121cfb1c04e46b99e50d2229707b033fc9b6c908"
+  },
+  "items": [
+    {
+      "kind": "parallel",
+      "question": "What links a sundew’s hair-trigger to the Qur’an’s atom of good and evil?",
+      "idea": "Both are about very small things. A sundew’s tiny arm bends for a bit of hair that weighs 1/78740 of a grain. \n\nThe Qur’an says an atom’s weight of good or evil will be seen. That tiny hair shows a small touch can matter. But the plant bends when the hair touches a sticky pad, not because it is judging a deed.",
+      "challenge": "The “tiny things” link fails a bit. Heavier water drops do not move the sundew. The Qur’an’s atom is about right and wrong, not pressure.",
+      "next": "What would you notice if a water drop and a thread sat on the same pad?",
+      "id": "8ebbd9f66f81400a",
+      "worlds": [
+        "darwin",
+        "quran"
+      ],
+      "tokens": 2342125,
+      "sources": [
+        {
+          "unit_id": "5765.88",
+          "world": "darwin",
+          "label": "Insectivorous Plants · ¶89",
+          "quote": "The smallest particle which was tried, and which acted plainly, was only 8/1000 of an inch"
+        },
+        {
+          "unit_id": "2800.675",
+          "world": "quran",
+          "label": "The Qur’an · Rodwell translation · ¶676",
+          "quote": "And whosoever shall have wrought an atom's weight of evil shall behold it."
+        },
+        {
+          "unit_id": "5765.100",
+          "world": "darwin",
+          "label": "Insectivorous Plants · ¶101",
+          "quote": "whether under the form of natural or artificial rain, do not cause the tentacles to move"
+        }
+      ],
+      "related": [
+        "b0e4f064aa38f8db",
+        "d9aba95a26c51572"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Both register very small inputs: Darwin’s Drosera bends when a gland absorbs an almost unweighable dose, and the Qur’an says each atom-weight deed is seen. But Darwin measures physical absorption, not moral accounting.",
+        "challenge": "Heavier drops of water leave the sundew unmoved, so the trigger is not mere size; the Qur’an’s atom is a moral total, not a pressure test.",
+        "next": "Why does the sundew ignore a heavier drop but respond to a lighter thread?"
+      },
+      "seconds": 207.5,
+      "read_on": "2026-12-13",
+      "request": 1,
+      "works": [
+        {
+          "id": "darwin",
+          "title": "Darwin · Ten volumes"
+        },
+        {
+          "id": "quran",
+          "title": "The Qur’an · Rodwell translation"
+        }
+      ],
+      "fields": {
+        "quran": "scripture (Islam)",
+        "darwin": "natural science (biology)"
+      },
+      "ratings": {
+        "surprise": 3,
+        "checkable": 3,
+        "challenge": 3,
+        "reason": "Real numbers (8/1000 inch particle, an atom weight of evil) but the shared point is only that tiny amounts matter; moral versus physical.",
+        "flags": [
+          "living-religion-care",
+          "translator-wording (Rodwell)"
+        ]
+      }
+    },
+    {
+      "kind": "parallel",
+      "question": "Why can a flower’s own pollen be powerless while a stranger’s works?",
+      "idea": "Both draw a line between things that look alike. In one Linum flower, its own pollen barely works. Pollen from the other form sends tubes in. \n\nThe Qur’an says not to marry a woman who worships idols until she believes. It says a believing slave is better. So the line is about who can join. But Linum’s test is seeds. The Qur’an’s test is belief and loyalty.",
+      "challenge": "The third scene is a Qur'an passage. It says Jews and Christians are friends to each other. It tells believers not to take them as friends. That makes a guess about marriage less certain, because the passage is about loyalty and alliance.",
+      "next": "What test with a pollen grain on a Linum stigma would show whether the two flower forms react differently?",
+      "id": "873931133e64d4b3",
+      "worlds": [
+        "darwin",
+        "quran"
+      ],
+      "tokens": 2342125,
+      "sources": [
+        {
+          "unit_id": "3807.305",
+          "world": "darwin",
+          "label": "Forms of Flowers · ¶306",
+          "quote": "the stigmas of each form being almost powerless on their own pollen"
+        },
+        {
+          "unit_id": "2800.6268",
+          "world": "quran",
+          "label": "The Qur’an · Rodwell translation · ¶6269",
+          "quote": "Marry not idolatresses until they believe; a slave who believeth is better than an idolatress"
+        },
+        {
+          "unit_id": "2800.7950",
+          "world": "quran",
+          "label": "The Qur’an · Rodwell translation · ¶7951",
+          "quote": "They are but one another's friends."
+        }
+      ],
+      "related": [
+        "53be1efc11ff2369",
+        "2572298fea911a84"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Darwin’s Linum has two forms: each stigma rejects its own form’s pollen but accepts the other’s. The Qur’an likewise draws marriage lines by religious kind, not by mere appearance. Yet Darwin’s test is seed-fertility; the Qur’an’s is worship and allegiance.",
+        "challenge": "This widens the Qur’anic rule from marriage to political friendship, so it cannot be mapped onto Linum’s seed test.",
+        "next": "What other hidden differences decide whether two living things can unite?"
+      },
+      "seconds": 207.5,
+      "read_on": "2026-12-13",
+      "request": 1,
+      "works": [
+        {
+          "id": "darwin",
+          "title": "Darwin · Ten volumes"
+        },
+        {
+          "id": "quran",
+          "title": "The Qur’an · Rodwell translation"
+        }
+      ],
+      "fields": {
+        "quran": "scripture (Islam)",
+        "darwin": "natural science (biology)"
+      },
+      "ratings": {
+        "surprise": 4,
+        "checkable": 2,
+        "challenge": 2,
+        "reason": "Linum pollen versus marriage rule is the model analogy; the quotes do not carry a shared mechanism and the third quote is about alliances.",
+        "flags": [
+          "living-religion-care",
+          "translator-wording (Rodwell)"
+        ]
+      }
+    },
+    {
+      "kind": "exception",
+      "question": "Why does Darwin’s blind cave rat still have huge eyes?",
+      "idea": "Both tie blindness to how a creature lives. Cave animals often lose eyes in darkness. \n\nThe Qur’an calls people deaf, dumb and blind when they turn from guidance. But a cave rat had large, shiny eyes. So darkness alone does not make eyes go. And the Qur’an’s blindness is about a soul’s own acts, not a cave.",
+      "challenge": "The third scene is about debt and fairness. It says no soul is given more than it can bear. This makes the first guess less certain because it is not only about blindness. It talks about burdens, witnesses and promises.",
+      "next": "How would you check if the cave rat's shiny eyes help it see after light exposure?",
+      "id": "f65e407e3cc264ed",
+      "worlds": [
+        "darwin",
+        "quran"
+      ],
+      "tokens": 2342125,
+      "sources": [
+        {
+          "unit_id": "2009.318",
+          "world": "darwin",
+          "label": "Origin, sixth edition · ¶319",
+          "quote": "the eyes were lustrous and of large size"
+        },
+        {
+          "unit_id": "2800.6065",
+          "world": "quran",
+          "label": "The Qur’an · Rodwell translation · ¶6066",
+          "quote": "Deaf, dumb, blind: therefore they shall not retrace their steps from error!"
+        },
+        {
+          "unit_id": "2800.6335",
+          "world": "quran",
+          "label": "The Qur’an · Rodwell translation · ¶6336",
+          "quote": "God will not burden any soul beyond its power. It shall enjoy the good which it hath acquired"
+        }
+      ],
+      "related": [
+        "53be1efc11ff2369",
+        "6d6d4fb677f30f3b"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Darwin says cave animals lose eyes through darkness and disuse; the Qur’an calls disbelievers deaf, dumb, blind, lost in error. Both tie blindness to surroundings, but Darwin finds a cave rat with large eyes, weakening the simple darkness rule.",
+        "challenge": "This verse makes each soul bear its own acquired good, so the Qur’an’s blindness is not just a dark habitat; Darwin’s rats inherit reduced eyes from disuse.",
+        "next": "What else besides darkness could make an animal keep or lose its eyes?"
+      },
+      "seconds": 207.5,
+      "read_on": "2026-12-13",
+      "request": 1,
+      "works": [
+        {
+          "id": "darwin",
+          "title": "Darwin · Ten volumes"
+        },
+        {
+          "id": "quran",
+          "title": "The Qur’an · Rodwell translation"
+        }
+      ],
+      "fields": {
+        "quran": "scripture (Islam)",
+        "darwin": "natural science (biology)"
+      },
+      "ratings": {
+        "surprise": 3,
+        "checkable": 2,
+        "challenge": 2,
+        "reason": "Cave rat with large eyes is a good Darwin detail but the Quran blindness is moral metaphor, so the link is forced; third quote barely bears on it.",
+        "flags": [
+          "living-religion-care",
+          "translator-wording (Rodwell)"
+        ]
+      }
+    },
+    {
+      "kind": "reversal",
+      "question": "Why did Adam Smith price a prince’s beef?",
+      "idea": "Shakespeare’s Hal vows to “redeem time” by shedding riot; Smith later records Prince Henry’s ox at 31s 8d per hundredweight and compares it with 1764 beef. Both turn princely excess into a reckonable quantity.",
+      "challenge": "Smith’s real/nominal distinction undercuts the comparison: the bill is in silver, not labour, so it cannot measure Hal’s reformation or honour.",
+      "next": "Whose account is more real: Falstaff’s honour or Prince Henry’s beef?",
+      "id": "578f9903fa56d890",
+      "worlds": [
+        "shakespeare",
+        "smith"
+      ],
+      "tokens": 2138987,
+      "sources": [
+        {
+          "unit_id": "100.8670",
+          "world": "shakespeare",
+          "label": "The First Part Of King Henry The Fourth · ¶8671",
+          "quote": "I’ll so offend, to make offence a skill, Redeeming time, when men think least I will."
+        },
+        {
+          "unit_id": "3300.411",
+          "world": "smith",
+          "label": "The Wealth of Nations · ¶412",
+          "quote": "the four quarters of an ox, weighing six hundred pounds, usually cost him nine pounds ten shillings"
+        },
+        {
+          "unit_id": "3300.78",
+          "world": "smith",
+          "label": "The Wealth of Nations · ¶79",
+          "quote": "Labour alone, therefore, never varying in its own value, is alone the ultimate and real standard"
+        }
+      ],
+      "related": [
+        "ee68709a20b5f986",
+        "4c3987f45837a0ad"
+      ],
+      "routing": "local",
+      "edited": false,
+      "raw": {
+        "idea": "Shakespeare’s Hal vows to “redeem time” by shedding riot; Smith later records Prince Henry’s ox at 31s 8d per hundredweight and compares it with 1764 beef. Both turn princely excess into a reckonable quantity.",
+        "challenge": "Smith’s real/nominal distinction undercuts the comparison: the bill is in silver, not labour, so it cannot measure Hal’s reformation or honour.",
+        "next": "Whose account is more real: Falstaff’s honour or Prince Henry’s beef?"
+      },
+      "seconds": 136.3,
+      "read_on": "2026-12-13",
+      "request": 2,
+      "works": [
+        {
+          "id": "shakespeare",
+          "title": "Complete Works"
+        },
+        {
+          "id": "smith",
+          "title": "The Wealth of Nations"
+        }
+      ],
+      "fields": {
+        "shakespeare": "drama",
+        "smith": "economics"
+      },
+      "ratings": {
+        "surprise": 3,
+        "checkable": 2,
+        "challenge": 3,
+        "reason": "The ox quote never names the prince, so the Prince Henry reading rests on text outside the quote.",
+        "flags": []
+      }
+    },
+    {
+      "kind": "disagreement",
+      "question": "Can a bond be both certain and lethal?",
+      "idea": "They connect through a written promise. Shylock holds Antonio to the bond: “I’ll have my bond.” Smith says trade needs law that backs contracts. Both make a paper obligation the ground for dealing. In Venice, the bond is a threat. In Smith’s world, it is trust.",
+      "challenge": "Portia reads the same bond literally. It says flesh, not blood. The words that enforce the bond also limit it.",
+      "next": "What would you check in the bond before the judge rules?",
+      "id": "b4f2e3f191ef448d",
+      "worlds": [
+        "shakespeare",
+        "smith"
+      ],
+      "tokens": 2138987,
+      "sources": [
+        {
+          "unit_id": "100.22208",
+          "world": "shakespeare",
+          "label": "The Merchant Of Venice · ¶22209",
+          "quote": "I’ll have my bond, speak not against my bond."
+        },
+        {
+          "unit_id": "3300.2279",
+          "world": "smith",
+          "label": "The Wealth of Nations · ¶2280",
+          "quote": "in which the faith of contracts is not supported by law"
+        },
+        {
+          "unit_id": "100.22362",
+          "world": "shakespeare",
+          "label": "The Merchant Of Venice · ¶22363",
+          "quote": "This bond doth give thee here no jot of blood."
+        }
+      ],
+      "related": [
+        "76cd9a3edc00bf4f",
+        "ee68709a20b5f986"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Shylock demands the bond’s exact words; Smith says commerce needs confidence that contracts are enforced. Both make a written obligation the ground of dealing, one comic, one economic.",
+        "challenge": "Portia reads the same bond literally and finds blood omitted; the certainty Smith credits to law is manufactured by interpretation, not just enforcement.",
+        "next": "Who supplies the missing word: the law, the merchant, or the judge?"
+      },
+      "seconds": 136.3,
+      "read_on": "2026-12-13",
+      "request": 2,
+      "works": [
+        {
+          "id": "shakespeare",
+          "title": "Complete Works"
+        },
+        {
+          "id": "smith",
+          "title": "The Wealth of Nations"
+        }
+      ],
+      "fields": {
+        "shakespeare": "drama",
+        "smith": "economics"
+      },
+      "ratings": {
+        "surprise": 2,
+        "checkable": 4,
+        "challenge": 4,
+        "reason": "Merchant of Venice contract versus Smith on contracts is a well-trodden pairing; Portia challenge is solid.",
+        "flags": [
+          "famous-pairing"
+        ]
+      }
+    },
+    {
+      "kind": "parallel",
+      "question": "Why does Timon’s gold both make and unmake men?",
+      "idea": "Timon digs gold and lists its power to invert values; Smith separates “value in use” from “value in exchange” with water and diamonds. Both show worth is relational, not lodged in the object.",
+      "challenge": "Smith then calls circulating gold “dead stock” that produces nothing; Timon’s gold can destroy only when others use it, so its power is social, not mineral.",
+      "next": "What turns dead stock into active stock: Timon’s gift or the receiver’s trade?",
+      "id": "b8958a8fcee282cc",
+      "worlds": [
+        "shakespeare",
+        "smith"
+      ],
+      "tokens": 2138987,
+      "sources": [
+        {
+          "unit_id": "100.33709",
+          "world": "shakespeare",
+          "label": "The Life Of Timon Of Athens · ¶33710",
+          "quote": "Gold? Yellow, glittering, precious gold?"
+        },
+        {
+          "unit_id": "3300.65",
+          "world": "smith",
+          "label": "The Wealth of Nations · ¶66",
+          "quote": "A diamond, on the contrary, has scarce any value in use"
+        },
+        {
+          "unit_id": "3300.834",
+          "world": "smith",
+          "label": "The Wealth of Nations · ¶835",
+          "quote": "It is a very valuable part of the capital of the country, which produces nothing to the country."
+        }
+      ],
+      "related": [
+        "76cd9a3edc00bf4f",
+        "49d2399035658da6"
+      ],
+      "routing": "local",
+      "edited": false,
+      "raw": {
+        "idea": "Timon digs gold and lists its power to invert values; Smith separates “value in use” from “value in exchange” with water and diamonds. Both show worth is relational, not lodged in the object.",
+        "challenge": "Smith then calls circulating gold “dead stock” that produces nothing; Timon’s gold can destroy only when others use it, so its power is social, not mineral.",
+        "next": "What turns dead stock into active stock: Timon’s gift or the receiver’s trade?"
+      },
+      "seconds": 136.3,
+      "read_on": "2026-12-13",
+      "request": 2,
+      "works": [
+        {
+          "id": "shakespeare",
+          "title": "Complete Works"
+        },
+        {
+          "id": "smith",
+          "title": "The Wealth of Nations"
+        }
+      ],
+      "fields": {
+        "shakespeare": "drama",
+        "smith": "economics"
+      },
+      "ratings": {
+        "surprise": 4,
+        "checkable": 3,
+        "challenge": 4,
+        "reason": "Timon gold versus value in use and in exchange; Smith dead-stock line complicates it; first quote is thin.",
+        "flags": []
+      }
+    },
+    {
+      "kind": "exception",
+      "question": "Who turns a dearth into a famine?",
+      "idea": "The link is corn priced by someone else. Hungry citizens want to kill Coriolanus so they can have corn at their own price.\n\nSmith says inland corn dealers already ration grain by the season, and that government price-fixing can turn dearth into famine.",
+      "challenge": "The third scene shows towns drawing food from the country and town traders gaining by rules, while country workers are scattered. That makes the first scene’s simple corn-price guess less certain.",
+      "next": "What does the corn merchant do with his corn in the second scene when he thinks supplies will run short?",
+      "id": "f57cc3a5df28a758",
+      "worlds": [
+        "shakespeare",
+        "smith"
+      ],
+      "tokens": 2138987,
+      "sources": [
+        {
+          "unit_id": "100.4686",
+          "world": "shakespeare",
+          "label": "The Tragedy Of Coriolanus · ¶4687",
+          "quote": "Let us kill him, and we’ll have corn at our own price."
+        },
+        {
+          "unit_id": "3300.1290",
+          "world": "smith",
+          "label": "The Wealth of Nations · ¶1291",
+          "quote": "a dearth never has arisen from any combination among the inland dealers in corn"
+        },
+        {
+          "unit_id": "3300.338",
+          "world": "smith",
+          "label": "The Wealth of Nations · ¶339",
+          "quote": "Every town draws its whole subsistence, and all the materials of its industry, from the country."
+        }
+      ],
+      "related": [
+        "76cd9a3edc00bf4f",
+        "4c3987f45837a0ad"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Coriolanus’s hungry citizens demand corn at their price; Smith argues inland corn dealers have the same interest as the people, and that government price-fixing can turn dearth into famine.",
+        "challenge": "Smith’s own Book III says towns draw subsistence from the country and monopolise it, so the dealer’s interest may match the town, not the farming poor.",
+        "next": "Does free corn trade feed the country or the town?"
+      },
+      "seconds": 136.3,
+      "read_on": "2026-12-13",
+      "request": 2,
+      "works": [
+        {
+          "id": "shakespeare",
+          "title": "Complete Works"
+        },
+        {
+          "id": "smith",
+          "title": "The Wealth of Nations"
+        }
+      ],
+      "fields": {
+        "shakespeare": "drama",
+        "smith": "economics"
+      },
+      "ratings": {
+        "surprise": 4,
+        "checkable": 4,
+        "challenge": 4,
+        "reason": "Coriolanus corn riot versus Smith on inland corn dealers: concrete, checkable, and the Book III challenge is real.",
+        "flags": []
+      }
+    },
+    {
+      "kind": "reversal",
+      "question": "Why does a vivid fake head convince Sítá before a calm report?",
+      "idea": "We often believe what is vivid. James says the first impulse is to treat what we imagine as real.\n\nIn the Rámáyan, Rávaṇ shows Sítá a made head and Ráma’s bow. She believes he is dead. Saramá later says it was a magician’s trick and that she followed Rávaṇ and heard the plan.",
+      "challenge": "Saramá’s report, not Sítá’s own reasoning, corrects her. The story does not show what Sítá thought before that report.",
+      "next": "What would you check before believing a vivid head and bow?",
+      "id": "b6f29073ad2f9ffb",
+      "worlds": [
+        "james",
+        "ramayana"
+      ],
+      "tokens": 1349259,
+      "sources": [
+        {
+          "unit_id": "57634.1268",
+          "world": "james",
+          "label": "The Principles of Psychology, Volume 2 (of 2) · ¶3993",
+          "quote": "The primitive impulse is to affirm immediately the reality of all that is conceived."
+        },
+        {
+          "unit_id": "24869.2237",
+          "world": "ramayana",
+          "label": "The Ramayana · ¶2238",
+          "quote": "She gazed upon the head he showed, Gazed on the bow so famed of yore"
+        },
+        {
+          "unit_id": "24869.2245",
+          "world": "ramayana",
+          "label": "The Ramayana · ¶2246",
+          "quote": "Believe me, Queen, thou needst not weep For Ráma slaughtered in his sleep."
+        }
+      ],
+      "related": [
+        "513197aaf496eb20",
+        "201408618fedffda"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "James says belief rushes to whatever is vividly conceived. Rávaṇ stages a vivid head and bow, and Sítá believes; Saramá’s calm report shows belief also waits on another’s testimony.",
+        "challenge": "The third passage changes it: Sítá’s error is not a private inference but a staged perception corrected by a witness who saw the trick.",
+        "next": "What other Rámáyan scenes turn on a vivid object being corrected by a witness?"
+      },
+      "seconds": 139.3,
+      "read_on": "2026-12-13",
+      "request": 3,
+      "works": [
+        {
+          "id": "james",
+          "title": "The Principles of Psychology"
+        },
+        {
+          "id": "ramayana",
+          "title": "The Ramayana"
+        }
+      ],
+      "fields": {
+        "ramayana": "epic (Hindu tradition)",
+        "james": "psychology"
+      },
+      "ratings": {
+        "surprise": 4,
+        "checkable": 4,
+        "challenge": 3,
+        "reason": "James primitive impulse to believe the conceived versus Sita deceived by the staged head; supported, the same scene as the Montaigne pairing.",
+        "flags": [
+          "living-religion-care (Sita, Rama)",
+          "translator-wording (Griffith verse)"
+        ]
+      }
+    },
+    {
+      "kind": "parallel",
+      "question": "Why does a jewelled deer seem safer than Lakshmaṇ’s warning?",
+      "idea": "Our brain often sees what it expects. James says we usually perceive the probable thing.\n\nIn the Rámáyan, Sítá sees a jewel-bright deer. Lakshmaṇ says it may be the fiend Márícha. Ráma goes after it. The poem later says Márícha used a magic deer disguise.",
+      "challenge": "Lakshmaṇ’s warning was right. What looked probable was a staged disguise, so the rule explains the mistake, not how to avoid it.",
+      "next": "What would you notice in the deer before chasing it?",
+      "id": "7ef35a608910e1cf",
+      "worlds": [
+        "james",
+        "ramayana"
+      ],
+      "tokens": 1349259,
+      "sources": [
+        {
+          "unit_id": "57634.461",
+          "world": "james",
+          "label": "The Principles of Psychology, Volume 2 (of 2) · ¶3186",
+          "quote": "makes us usually perceive the probable thing"
+        },
+        {
+          "unit_id": "24869.1367",
+          "world": "ramayana",
+          "label": "The Ramayana · ¶1368",
+          "quote": "Stay, for the wondrous deer we see The fiend Márícha’s self may be."
+        },
+        {
+          "unit_id": "24869.1373",
+          "world": "ramayana",
+          "label": "The Ramayana · ¶1374",
+          "quote": "Thus in the magic deer’s disguise Márícha lured him to the prize"
+        }
+      ],
+      "related": [
+        "4f3984072b8879a6",
+        "513197aaf496eb20"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "James says the brain reacts by its most probable object. Sítá sees a jewelled deer; Lakshmaṇ names Márícha as possible. The poem later confirms the disguise, making probability a trap.",
+        "challenge": "The third passage shows Lakshmaṇ’s warning was right: what looked probable was a staged disguise, so the mechanism explains error, not truth.",
+        "next": "What other Rámáyan disguises exploit the most probable perception?"
+      },
+      "seconds": 139.3,
+      "read_on": "2026-12-13",
+      "request": 3,
+      "works": [
+        {
+          "id": "james",
+          "title": "The Principles of Psychology"
+        },
+        {
+          "id": "ramayana",
+          "title": "The Ramayana"
+        }
+      ],
+      "fields": {
+        "ramayana": "epic (Hindu tradition)",
+        "james": "psychology"
+      },
+      "ratings": {
+        "surprise": 4,
+        "checkable": 4,
+        "challenge": 4,
+        "reason": "James we perceive the probable versus the jewelled deer that is the demon Maricha; clean and checkable.",
+        "flags": [
+          "living-religion-care (Sita, Rama)",
+          "translator-wording (Griffith verse)"
+        ]
+      }
+    },
+    {
+      "kind": "exception",
+      "question": "Can a shadow be seized without seizing its owner?",
+      "idea": "A shadow can look like it has power. James uses it as a picture. It runs beside the walker but does not move his steps.\n\nIn the Rámáyan, Sinhiká catches Hanumán’s passing shade and it holds him. He grows huge, shrinks small, leaps into her mouth, and tears her.",
+      "challenge": "The parallel is weak. The poem says the shade held him, yet he escapes by changing size and leaping inside her mouth. The story cannot tell us how much the shade mattered.",
+      "next": "What would you try first when the shadow holds you?",
+      "id": "bd850bbdbe97b1da",
+      "worlds": [
+        "james",
+        "ramayana"
+      ],
+      "tokens": 1349259,
+      "sources": [
+        {
+          "unit_id": "57628.578",
+          "world": "james",
+          "label": "The Principles of Psychology, Volume 1 (of 2) · ¶579",
+          "quote": "so the shadow runs alongside the pedestrian, but in no way influences his steps."
+        },
+        {
+          "unit_id": "24869.1906",
+          "world": "ramayana",
+          "label": "The Ramayana · ¶1907",
+          "quote": "The Vánar felt the power that stayed And held him as she grasped his shade"
+        },
+        {
+          "unit_id": "24869.1905",
+          "world": "ramayana",
+          "label": "The Ramayana · ¶1906",
+          "quote": "He leaped within, and turning round Sprang through the portal at a bound."
+        }
+      ],
+      "related": [
+        "0e3197b3dae8a01c",
+        "4f3984072b8879a6"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "James uses a shadow to picture feelings that accompany but never cause action. In the Rámáyan, Sinhiká grasps Hanumán’s shade, and he still eludes her: a literal test of the simile.",
+        "challenge": "The third passage breaks the parallel: Sinhiká holds only a shadow, while Hanumán shrinks and leaps out; the shadow was never the causal agent James denies.",
+        "next": "What other Rámáyan monsters mistake a sign for the thing itself?"
+      },
+      "seconds": 139.3,
+      "read_on": "2026-12-13",
+      "request": 3,
+      "works": [
+        {
+          "id": "james",
+          "title": "The Principles of Psychology"
+        },
+        {
+          "id": "ramayana",
+          "title": "The Ramayana"
+        }
+      ],
+      "fields": {
+        "ramayana": "epic (Hindu tradition)",
+        "james": "psychology"
+      },
+      "ratings": {
+        "surprise": 5,
+        "checkable": 3,
+        "challenge": 3,
+        "reason": "James shadow that never steers the walker versus Hanuman shade seized by Sinhika; playful and original, the link is a simile test.",
+        "flags": [
+          "living-religion-care (Hanuman)",
+          "translator-wording (Griffith verse)"
+        ]
+      }
+    },
+    {
+      "kind": "shared question",
+      "question": "Can a random arrow still be a caused event?",
+      "idea": "Both tie chance to a rule. In 1 Kings, a man draws a bow at random and hits the king of Israel. The text says he shoots at random.\n\nKant says we cannot watch a ship go downstream and see the lower spot first. We must order changes by cause and effect, because that is how experience becomes possible. The break is Proverbs: it says the LORD disposes the lot. Kant's rule gives no such arranger.",
+      "challenge": "My 'chance is a blind spot' answer would fail if Proverbs means the LORD directly arranges the lot. Kant only says cause and effect is needed for experience.",
+      "next": "In the arrow story, what would you check about the bow before calling it chance?",
+      "id": "6c30c76000b017e8",
+      "worlds": [
+        "bible",
+        "kant"
+      ],
+      "tokens": 1543191,
+      "sources": [
+        {
+          "unit_id": "bible:1ki:22:34",
+          "world": "bible",
+          "label": "1 Kings 22:34",
+          "quote": "a certain man drew a bow at a venture, and smote the king of Israel"
+        },
+        {
+          "unit_id": "4280.573",
+          "world": "kant",
+          "label": "Critique of Pure Reason · ¶574",
+          "quote": "we subject the sequence of phenomena, and consequently all change, to the law of causality"
+        },
+        {
+          "unit_id": "bible:pro:16:33",
+          "world": "bible",
+          "label": "Proverbs 16:33",
+          "quote": "The lot is cast into the lap; but the whole disposing thereof is of the LORD."
+        }
+      ],
+      "related": [
+        "560ecaa92e2b01e5",
+        "cc1fb9e5222a8515"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "An unaimed arrow kills Ahab; Kant argues chance must still fit causal law for experience. Both treat chance as a blind spot, not an uncaused gap.",
+        "challenge": "The proverb adds a hidden disposer behind chance; Kant would call that a limit of our insight, not a visible cause.",
+        "next": "When is chance just a name for our ignorance?"
+      },
+      "seconds": 154.3,
+      "read_on": "2026-12-13",
+      "request": 4,
+      "works": [
+        {
+          "id": "bible",
+          "title": "The Bible · KJV"
+        },
+        {
+          "id": "kant",
+          "title": "Critique of Pure Reason"
+        }
+      ],
+      "fields": {
+        "kant": "philosophy",
+        "bible": "scripture (Judaism and Christianity)"
+      },
+      "ratings": {
+        "surprise": 3,
+        "checkable": 4,
+        "challenge": 4,
+        "reason": "Random arrow kills Ahab versus Kant on causality and the Proverbs lot: clean triple.",
+        "flags": [
+          "living-religion-care"
+        ]
+      }
+    },
+    {
+      "kind": "reversal",
+      "question": "Why does a tower to heaven end in scattered languages?",
+      "idea": "Both picture a high tower that ends with scattered builders. Genesis: people say, 'Let us build a tower to heaven.' The LORD confounds their speech and scatters them.\n\nKant: he purposed a tower to Heaven, but had materials only for a place to live, and he names confused tongues. Acts breaks it: many languages are heard and understood, so speech is not only a wall.",
+      "challenge": "My 'language is only a limit' answer would fail because Acts shows many tongues serving one message. The text does not say the tongues became one.",
+      "next": "In the Babel story, what would you do after the brick makers stop understanding each other?",
+      "id": "74528e32207e0d2b",
+      "worlds": [
+        "bible",
+        "kant"
+      ],
+      "tokens": 1543191,
+      "sources": [
+        {
+          "unit_id": "bible:gen:11:4",
+          "world": "bible",
+          "label": "Genesis 11:4",
+          "quote": "let us build us a city and a tower, whose top may reach unto heaven"
+        },
+        {
+          "unit_id": "4280.1327",
+          "world": "kant",
+          "label": "Critique of Pure Reason · ¶1328",
+          "quote": "we had purposed to build for ourselves a tower which should reach to Heaven"
+        },
+        {
+          "unit_id": "bible:act:2:6",
+          "world": "bible",
+          "label": "Acts 2:6",
+          "quote": "every man heard them speak in his own language"
+        }
+      ],
+      "related": [
+        "560ecaa92e2b01e5",
+        "cc1fb9e5222a8515"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Both projects aim a tower at heaven but settle for less: Kant says critique leaves a habitation, Genesis scatters the builders. Each treats language as a limit.",
+        "challenge": "Babel scatters speakers, but Acts makes many tongues serve one message; the barrier becomes a channel.",
+        "next": "What else looks like failure but becomes a way to reach people?"
+      },
+      "seconds": 154.3,
+      "read_on": "2026-12-13",
+      "request": 4,
+      "works": [
+        {
+          "id": "bible",
+          "title": "The Bible · KJV"
+        },
+        {
+          "id": "kant",
+          "title": "Critique of Pure Reason"
+        }
+      ],
+      "fields": {
+        "kant": "philosophy",
+        "bible": "scripture (Judaism and Christianity)"
+      },
+      "ratings": {
+        "surprise": 4,
+        "checkable": 4,
+        "challenge": 4,
+        "reason": "Kant literally uses a tower to heaven image; Babel and Acts as challenge. Babel pairing is widely cited.",
+        "flags": [
+          "living-religion-care",
+          "famous-image"
+        ]
+      }
+    },
+    {
+      "kind": "parallel",
+      "question": "When does 'right in my eyes' pretend to be universal?",
+      "idea": "Both name a swap: my own certainty starts to look like a rule for everyone. Judges: with no king, each man does what is right in his own eyes.\n\nKant: we mistake a need in our mind for a law that holds for everyone. Proverbs breaks it: a way that seems right can end in death. The text does not say the man knew.",
+      "challenge": "My 'hidden swap' answer would fail if the seeming-right way is not a logic mistake but a deadly choice. Proverbs shows death. Kant shows illusion. We cannot tell if the man knew.",
+      "next": "In the Judges story, what would you check about the silver before trusting Micah's judgment?",
+      "id": "98a46d4cb432224f",
+      "worlds": [
+        "bible",
+        "kant"
+      ],
+      "tokens": 1543191,
+      "sources": [
+        {
+          "unit_id": "bible:jdg:17:6",
+          "world": "bible",
+          "label": "Judges 17:6",
+          "quote": "every man did that which was right in his own eyes"
+        },
+        {
+          "unit_id": "4280.735",
+          "world": "kant",
+          "label": "Critique of Pure Reason · ¶736",
+          "quote": "subjective necessity of a certain connection of our conceptions, is regarded as an objective necessity"
+        },
+        {
+          "unit_id": "bible:pro:14:12",
+          "world": "bible",
+          "label": "Proverbs 14:12",
+          "quote": "a way which seemeth right unto a man, but the end thereof are the ways of death"
+        }
+      ],
+      "related": [
+        "560ecaa92e2b01e5",
+        "cc1fb9e5222a8515"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "In Judges everyone follows private judgment; Kant describes the same move when subjective necessity is mistaken for objective. Both diagnose a hidden swap.",
+        "challenge": "Proverbs adds consequence: the mistake is not merely logical but ends in death, so the swap has stakes Kant's critique leaves implicit.",
+        "next": "How can I test a judgement that feels universal?"
+      },
+      "seconds": 154.3,
+      "read_on": "2026-12-13",
+      "request": 4,
+      "works": [
+        {
+          "id": "bible",
+          "title": "The Bible · KJV"
+        },
+        {
+          "id": "kant",
+          "title": "Critique of Pure Reason"
+        }
+      ],
+      "fields": {
+        "kant": "philosophy",
+        "bible": "scripture (Judaism and Christianity)"
+      },
+      "ratings": {
+        "surprise": 3,
+        "checkable": 4,
+        "challenge": 3,
+        "reason": "Judges right in own eyes versus Kant subjective taken as objective; supported but the Judges verse is a cliche.",
+        "flags": [
+          "living-religion-care"
+        ]
+      }
+    },
+    {
+      "kind": "parallel",
+      "question": "Does a dream diagnose the body or reveal the soul?",
+      "idea": "Sleep is not blank in both worlds. The soul keeps working and can show what waking life hides.\n\nIn Pierre's dream, a living globe is made of drops that merge and spread. Each drop tries to make room for God.\n\nHippocrates says when the body rests, the soul moves through it. It sees, hears, and feels, and can hint at what is wrong in the body.",
+      "challenge": "This breaks at Andrew's cry, 'death is an awakening.' Hippocrates uses dreams to read the body. The evidence cannot tell us whether Andrew's awakening is that kind of sign.",
+      "next": "What would you check first in a dream that warns of sickness?",
+      "id": "6c06a7e1771a4fb6",
+      "worlds": [
+        "tolstoy",
+        "hippocrates"
+      ],
+      "tokens": 1082013,
+      "sources": [
+        {
+          "unit_id": "2600.10776",
+          "world": "tolstoy",
+          "label": "War and Peace · ¶10777",
+          "quote": "God is in the midst, and each drop tries to expand"
+        },
+        {
+          "unit_id": "72583.251",
+          "world": "hippocrates",
+          "label": "Works of Hippocrates · Vol. I · ¶252",
+          "quote": "when the body is at rest, the soul, being in a state of movement"
+        },
+        {
+          "unit_id": "2600.10052",
+          "world": "tolstoy",
+          "label": "War and Peace · ¶10053",
+          "quote": "Yes, death is an awakening!"
+        }
+      ],
+      "related": [
+        "fbd6b5596bc11b50",
+        "9f73b44b61b0413a"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Both scenes treat sleep as a state where the soul keeps working and can reveal what waking life hides; Pierre's dream gives a cosmic image of interconnected life, while Hippocrates' dreamer only forecasts bodily conditions.",
+        "challenge": "Hippocrates makes sleep a diagnostic channel for bodily ills; Andrew's cry that death is an awakening turns the same mechanism into metaphysical certainty, so the medical frame breaks.",
+        "next": "If a dream can announce a hidden disease, can it also announce a hidden truth about death?"
+      },
+      "seconds": 181.0,
+      "read_on": "2026-12-13",
+      "request": 5,
+      "works": [
+        {
+          "id": "tolstoy",
+          "title": "War and Peace"
+        },
+        {
+          "id": "hippocrates",
+          "title": "Works of Hippocrates · Vol. I"
+        }
+      ],
+      "fields": {
+        "hippocrates": "medicine",
+        "tolstoy": "novel"
+      },
+      "ratings": {
+        "surprise": 3,
+        "checkable": 3,
+        "challenge": 3,
+        "reason": "Pierre dream versus Hippocrates sleep: loose but quotes support the soul-in-sleep theme.",
+        "flags": []
+      }
+    },
+    {
+      "kind": "reversal",
+      "question": "Can climate explain why one army fights and another melts away?",
+      "idea": "Both ask what makes men fight.\n\nHippocrates says a changing climate and freedom make Europeans more warlike. He says kings make men cowardly.\n\nAndrew says position, equipment, and numbers do not decide a battle. The feeling in each soldier does, and he points to Timókhin.",
+      "challenge": "Hippocrates explains courage by climate and kings. Andrew's flat 'we shall win' makes those a backdrop, so the climate cause is the part that fails.",
+      "next": "What would you watch in Timókhin when Andrew predicts victory?",
+      "id": "7909dd0900e2f1ac",
+      "worlds": [
+        "tolstoy",
+        "hippocrates"
+      ],
+      "tokens": 1082013,
+      "sources": [
+        {
+          "unit_id": "2600.8055",
+          "world": "tolstoy",
+          "label": "War and Peace · ¶8056",
+          "quote": "On the feeling that is in me and in him"
+        },
+        {
+          "unit_id": "72583.582",
+          "world": "hippocrates",
+          "label": "Works of Hippocrates · Vol. I · ¶583",
+          "quote": "the inhabitants of Europe are more warlike than the Asiatics"
+        },
+        {
+          "unit_id": "2600.8059",
+          "world": "tolstoy",
+          "label": "War and Peace · ¶8060",
+          "quote": "Tomorrow, happen what may, we shall win!"
+        }
+      ],
+      "related": [
+        "fbd6b5596bc11b50",
+        "9f73b44b61b0413a"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Both texts connect courage to the physical and political setting: Hippocrates derives Asian servility and European hardihood from climate and monarchy, while Tolstoy lets the battlefield spirit of ordinary soldiers outweigh position, numbers and equipment.",
+        "challenge": "Hippocrates explains warlike courage by climate and institutions; Andrew's flat prediction of victory makes the environmental explanation a backdrop, not the cause.",
+        "next": "If courage is local and political, why does a single soldier's mood ever decide a battle?"
+      },
+      "seconds": 181.0,
+      "read_on": "2026-12-13",
+      "request": 5,
+      "works": [
+        {
+          "id": "tolstoy",
+          "title": "War and Peace"
+        },
+        {
+          "id": "hippocrates",
+          "title": "Works of Hippocrates · Vol. I"
+        }
+      ],
+      "fields": {
+        "hippocrates": "medicine",
+        "tolstoy": "novel"
+      },
+      "ratings": {
+        "surprise": 4,
+        "checkable": 4,
+        "challenge": 3,
+        "reason": "Hippocrates climate explanation of courage versus Tolstoy Borodino morale: quotes support it.",
+        "flags": [
+          "dated-ethnic-stereotype-care"
+        ]
+      }
+    },
+    {
+      "kind": "exception",
+      "question": "Whose body is it when a soldier bathes: the patient's or the army's?",
+      "idea": "Both use a dirty, crowded water scene to think about what a body is for.\n\nHippocrates warns that marshy, still water can hurt the spleen and bring dropsy. He gives rules to keep the body well.\n\nAndrew sees naked soldiers splashing in a muddy pond. He thinks 'Flesh, bodies, cannon fodder!' and looks at his own body with disgust.",
+      "challenge": "At a muddy pond, Prince Andrew sees naked soldiers splashing. He will not bathe. He thinks Flesh, bodies, cannon fodder! Looking at his own naked body, he shudders with disgust and horror he does not understand. This makes a simple water-and-health guess less certain.",
+      "next": "What would you check at the pond to see if the soldiers notice Prince Andrew?",
+      "id": "b8fad8a9408490d4",
+      "worlds": [
+        "tolstoy",
+        "hippocrates"
+      ],
+      "tokens": 1082013,
+      "sources": [
+        {
+          "unit_id": "2600.7334",
+          "world": "tolstoy",
+          "label": "War and Peace · ¶7335",
+          "quote": "the naked white bodies of soldiers"
+        },
+        {
+          "unit_id": "72583.557",
+          "world": "hippocrates",
+          "label": "Works of Hippocrates · Vol. I · ¶558",
+          "quote": "Such waters then as are marshy, stagnant, and belong to lakes"
+        },
+        {
+          "unit_id": "2600.7342",
+          "world": "tolstoy",
+          "label": "War and Peace · ¶7343",
+          "quote": "he looked at his own naked body and shuddered"
+        }
+      ],
+      "related": [
+        "fbd6b5596bc11b50",
+        "9f73b44b61b0413a"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Both texts make a crowded bath a lesson about the body: Hippocrates warns that marshy water breeds spleen disease, while Tolstoy's soldiers splash in a muddy pond and Andrew sees white flesh as material for war.",
+        "challenge": "Hippocrates reads the pond as a source of disease to be avoided; Andrew's shudder turns the same bodies into cannon fodder, so medical hygiene and military waste describe one scene in incompatible terms.",
+        "next": "Does medical hygiene have anything to say when a state treats men as expendable?"
+      },
+      "seconds": 181.0,
+      "read_on": "2026-12-13",
+      "request": 5,
+      "works": [
+        {
+          "id": "tolstoy",
+          "title": "War and Peace"
+        },
+        {
+          "id": "hippocrates",
+          "title": "Works of Hippocrates · Vol. I"
+        }
+      ],
+      "fields": {
+        "hippocrates": "medicine",
+        "tolstoy": "novel"
+      },
+      "ratings": {
+        "surprise": 4,
+        "checkable": 4,
+        "challenge": 3,
+        "reason": "Marshy water in Hippocrates versus soldiers bathing in Tolstoy: concrete and checkable.",
+        "flags": []
+      }
+    },
+    {
+      "kind": "reversal",
+      "question": "He praised her resistance; later he doubted the whole story.",
+      "idea": "Both show a strong sign can mislead. The link breaks when one can be tested and the other cannot. Montaigne admired a maid who looked brave, with her own blood as proof. Later he was assured she was not so hard to win.\n\nFaraday said he was pleased that papers from seven years agreed. Then he read Jacobi on a spark from one pair of plates. He wrote that the description convinced him he had erred.",
+      "challenge": "Faraday thought his papers from seven years agreed. Then he read Jacobi's account of a spark from one pair of plates. That account made him think his own result was wrong.",
+      "next": "What observation is missing about the blood the maid showed?",
+      "id": "9f512b50fcb0b273",
+      "worlds": [
+        "montaigne",
+        "faraday"
+      ],
+      "tokens": 1026036,
+      "sources": [
+        {
+          "unit_id": "3600.1916",
+          "world": "montaigne",
+          "label": "Essays · ¶1917",
+          "quote": "I have since been very well assured that both before and"
+        },
+        {
+          "unit_id": "14986.13",
+          "world": "faraday",
+          "label": "Experimental Researches in Electricity · Vol. I · ¶14",
+          "quote": "have the degree of consistency and apparent general accuracy"
+        },
+        {
+          "unit_id": "14986.18",
+          "world": "faraday",
+          "label": "Experimental Researches in Electricity · Vol. I · ¶19",
+          "quote": "convinces me that I must have been in error"
+        }
+      ],
+      "related": [
+        "513197aaf496eb20",
+        "0e3197b3dae8a01c"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Montaigne first admired a maid who fought a soldier to keep her honour, then wrote that he had since been assured she was not so hard to win before or after. Faraday's seven-year series opens with a similar claim of harmony.",
+        "challenge": "Faraday's preface boasts that papers written years apart agree, but his notes later say a result convinced him he had erred, and call for changes to the pole theory.",
+        "next": "Which of Faraday's other early results did he later retract?"
+      },
+      "seconds": 79.1,
+      "read_on": "2026-12-13",
+      "request": 6,
+      "works": [
+        {
+          "id": "montaigne",
+          "title": "Essays"
+        },
+        {
+          "id": "faraday",
+          "title": "Experimental Researches in Electricity · Vol. I"
+        }
+      ],
+      "fields": {
+        "montaigne": "essay / moral philosophy",
+        "faraday": "natural science (physics)"
+      },
+      "ratings": {
+        "surprise": 2,
+        "checkable": 1,
+        "challenge": 1,
+        "reason": "Montaigne honour story with Faraday preface is forced; Faraday quote is about a different matter.",
+        "flags": []
+      }
+    },
+    {
+      "kind": "reversal",
+      "question": "Why did Hobbes use ants as a model of peace if real ants enslave others?",
+      "idea": "Hobbes points to bees and ants as a society that runs without force. Darwin watched slave-making ants, and the slaves do the work. In one nest, he saw the masters carry the slaves in their jaws. That changes Hobbes's picture: the insect harmony can rest on work taken from captives.\n\nHobbes says these creatures live sociably by their own appetites, not by speech or a common power. Darwin's ants still act together. The difference is who is made to act.",
+      "challenge": "The weak part is 'work taken from captives': Darwin found slaves in fourteen nests, but slaves also defend the nest and carry larvae. We infer force and cannot know what they feel.",
+      "next": "What would you notice in the ant carrying its pupa?",
+      "id": "206b69d9c113e45b",
+      "worlds": [
+        "darwin",
+        "hobbes"
+      ],
+      "tokens": 2322514,
+      "sources": [
+        {
+          "unit_id": "2009.550",
+          "world": "darwin",
+          "label": "Origin, sixth edition · ¶551",
+          "quote": "This remarkable instinct was first discovered in the Formica (Polyerges) rufescens by Pierre Huber"
+        },
+        {
+          "unit_id": "3207.747",
+          "world": "hobbes",
+          "label": "Leviathan · ¶748",
+          "quote": "It is true, that certain living creatures, as Bees, and Ants, live sociably one with another"
+        },
+        {
+          "unit_id": "2009.551",
+          "world": "darwin",
+          "label": "Origin, sixth edition · ¶552",
+          "quote": "I opened fourteen nests of F. sanguinea, and found a few slaves in all."
+        }
+      ],
+      "related": [
+        "d674b78b993daddf",
+        "20055587f79ba5bf"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Hobbes compares men unfavourably with bees and ants, which he thinks agree naturally. Darwin describes slave-making ants and their raids, so the insect society Hobbes idealises is also a scene of coerced labour.",
+        "challenge": "The third passage shows Darwin opening a nest full of slaves; this breaks Hobbes's premise that social insects need no coercive power, though it need not prove men are worse.",
+        "next": "Do any social animals live without coercion, or is Hobbes's harmony always selective?"
+      },
+      "seconds": 164.7,
+      "read_on": "2026-12-13",
+      "request": 7,
+      "works": [
+        {
+          "id": "darwin",
+          "title": "Darwin · Ten volumes"
+        },
+        {
+          "id": "hobbes",
+          "title": "Leviathan"
+        }
+      ],
+      "fields": {
+        "hobbes": "political theory",
+        "darwin": "natural science (biology)"
+      },
+      "ratings": {
+        "surprise": 4,
+        "checkable": 5,
+        "challenge": 5,
+        "reason": "Hobbes praises bees and ants as naturally peaceful; Darwin opens slave-making ant nests: direct opposites.",
+        "flags": []
+      }
+    },
+    {
+      "kind": "parallel",
+      "question": "Does a dog barking at a moving parasol share the root of religion?",
+      "idea": "The link is a mistake. Hobbes says people who cannot tell dreams from waking made gods.\n\nDarwin watched his dog bark at a parasol moved by wind. Darwin thought the dog reasoned that motion meant a living stranger.\n\nThat is the same leap from motion to an agent. But Hobbes says religion has no sign except in man. The dog shows the mistake, not worship.",
+      "challenge": "The 'same leap' part fails as religion: the dog shows a mistake about a parasol, not worship. Hobbes still says religion has no sign in animals.",
+      "next": "What would you check before calling the mover a spirit?",
+      "id": "d9aba95a26c51572",
+      "worlds": [
+        "darwin",
+        "hobbes"
+      ],
+      "tokens": 2322514,
+      "sources": [
+        {
+          "unit_id": "2300.219",
+          "world": "darwin",
+          "label": "The Descent of Man · ¶220",
+          "quote": "every time that the parasol slightly moved, the dog growled fiercely and barked"
+        },
+        {
+          "unit_id": "3207.111",
+          "world": "hobbes",
+          "label": "Leviathan · ¶112",
+          "quote": "From this ignorance of how to distinguish Dreams, and other strong Fancies, from vision and Sense"
+        },
+        {
+          "unit_id": "3207.493",
+          "world": "hobbes",
+          "label": "Leviathan · ¶494",
+          "quote": "there are no signes, nor fruit of Religion, but in Man onely"
+        }
+      ],
+      "related": [
+        "20055587f79ba5bf",
+        "2572298fea911a84"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Hobbes says mistaken dreams and fancies seeded pagan religion. Darwin's dog treats a wind-moved parasol as a living intruder, suggesting the same inference from motion to agency occurs below man.",
+        "challenge": "Hobbes insists religion has no sign but in Man; the dog's mistake shows the inference he describes, so the boundary is fuzzier than his sentence allows.",
+        "next": "What evidence would show whether animals ever act on a belief in unseen agents?"
+      },
+      "seconds": 164.7,
+      "read_on": "2026-12-13",
+      "request": 7,
+      "works": [
+        {
+          "id": "darwin",
+          "title": "Darwin · Ten volumes"
+        },
+        {
+          "id": "hobbes",
+          "title": "Leviathan"
+        }
+      ],
+      "fields": {
+        "hobbes": "political theory",
+        "darwin": "natural science (biology)"
+      },
+      "ratings": {
+        "surprise": 4,
+        "checkable": 4,
+        "challenge": 4,
+        "reason": "Dog growling at a moving parasol versus Hobbes on the origin of religion; Hobbes sentence limits religion to Man.",
+        "flags": [
+          "religion-origin-care"
+        ]
+      }
+    },
+    {
+      "kind": "shared question",
+      "question": "Is Hobbes's artificial state more honest than Darwin's 'natural selection'?",
+      "idea": "Both use a maker's words for something not made by a person. Hobbes calls the state an artificial man. He says its ruling power is a made-up soul. Darwin calls nature's filtering 'selection.' He admits the word is false in its literal sense. The break is will. Hobbes's made-up man has a ruler with a will. Darwin says Nature is only the sum of natural laws. No one chooses.",
+      "challenge": "The 'both borrow making' part weakens: Hobbes's state has a sovereign will, but Darwin's Nature has no chooser. Darwin himself calls 'selection' false.",
+      "next": "In Darwin's account, what would you notice if 'selection' were taken literally?",
+      "id": "53be1efc11ff2369",
+      "worlds": [
+        "darwin",
+        "hobbes"
+      ],
+      "tokens": 2322514,
+      "sources": [
+        {
+          "unit_id": "2009.211",
+          "world": "darwin",
+          "label": "Origin, sixth edition · ¶212",
+          "quote": "Man selects only for his own good; Nature only for that of the being which she tends."
+        },
+        {
+          "unit_id": "3207.85",
+          "world": "hobbes",
+          "label": "Leviathan · ¶86",
+          "quote": "For by Art is created that great LEVIATHAN called a COMMON-WEALTH, or STATE"
+        },
+        {
+          "unit_id": "2009.208",
+          "world": "darwin",
+          "label": "Origin, sixth edition · ¶209",
+          "quote": "In the literal sense of the word, no doubt, natural selection is a false term"
+        }
+      ],
+      "related": [
+        "d674b78b993daddf",
+        "20055587f79ba5bf"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Hobbes calls the commonwealth an artificial man made by art; Darwin calls the preservation of favourable variations natural selection but admits the term is figurative. Both borrow the language of human making to explain non-human order.",
+        "challenge": "Darwin's admission that 'natural selection' is literally false marks the break: Hobbes's artefact has a sovereign will, whereas Darwin's Nature has none.",
+        "next": "When a metaphor names a cause, how do we know whether it explains or merely restates?"
+      },
+      "seconds": 164.7,
+      "read_on": "2026-12-13",
+      "request": 7,
+      "works": [
+        {
+          "id": "darwin",
+          "title": "Darwin · Ten volumes"
+        },
+        {
+          "id": "hobbes",
+          "title": "Leviathan"
+        }
+      ],
+      "fields": {
+        "hobbes": "political theory",
+        "darwin": "natural science (biology)"
+      },
+      "ratings": {
+        "surprise": 3,
+        "checkable": 4,
+        "challenge": 4,
+        "reason": "Artificial Leviathan versus natural selection as figurative term; Darwin admission is well known.",
+        "flags": [
+          "famous-quote"
+        ]
+      }
+    },
+    {
+      "kind": "disagreement",
+      "question": "Does the war of nature feel fear, as Hobbes's war of all against all does?",
+      "idea": "Both use war for a hard world. Hobbes says without a common power, men are in war. Fear of death pushes them to peace. Darwin calls the struggle in nature a war. Then he says no fear is felt and death is usually quick. The break is fear. Hobbes's war is made of wills. Darwin's is a shorthand for survival and reproduction, not motives.",
+      "challenge": "The shared 'war' part fails on fear: Hobbes's war is a known will to fight, while Darwin says no fear is felt. The word does different work.",
+      "next": "When Hobbes's man locks his door, what would you notice?",
+      "id": "6d6d4fb677f30f3b",
+      "worlds": [
+        "darwin",
+        "hobbes"
+      ],
+      "tokens": 2322514,
+      "sources": [
+        {
+          "unit_id": "2009.204",
+          "world": "darwin",
+          "label": "Origin, sixth edition · ¶205",
+          "quote": "the war of nature is not incessant, that no fear is felt"
+        },
+        {
+          "unit_id": "3207.552",
+          "world": "hobbes",
+          "label": "Leviathan · ¶553",
+          "quote": "during the time men live without a common Power to keep them all in awe"
+        },
+        {
+          "unit_id": "3207.561",
+          "world": "hobbes",
+          "label": "Leviathan · ¶562",
+          "quote": "The Passions that encline men to Peace, are Feare of Death"
+        }
+      ],
+      "related": [
+        "d674b78b993daddf",
+        "20055587f79ba5bf"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Hobbes makes fear of death the passion that drives men out of war. Darwin describes the struggle for existence as a war, but insists that no fear is felt and death is generally prompt; the same metaphor carries opposite emotional weight.",
+        "challenge": "Hobbes's war is a condition of wills; Darwin's is a metaphor for selection. The third passage, where Hobbes names fear, shows exactly what Darwin strips away.",
+        "next": "Can a metaphor borrowed from human war explain a process without motives?"
+      },
+      "seconds": 164.7,
+      "read_on": "2026-12-13",
+      "request": 7,
+      "works": [
+        {
+          "id": "darwin",
+          "title": "Darwin · Ten volumes"
+        },
+        {
+          "id": "hobbes",
+          "title": "Leviathan"
+        }
+      ],
+      "fields": {
+        "hobbes": "political theory",
+        "darwin": "natural science (biology)"
+      },
+      "ratings": {
+        "surprise": 4,
+        "checkable": 4,
+        "challenge": 4,
+        "reason": "War of nature with no fear versus Hobbes war driven by fear of death.",
+        "flags": []
+      }
+    },
+    {
+      "kind": "reversal",
+      "question": "Can a coffin become a life-buoy without a miracle?",
+      "idea": "Both ask what keeps a thing from falling apart. Aquinas says a creature stays in being only while God holds it up. Melville has a coffin for Queequeg caulked and turned into a life-buoy. A thing made for death becomes a thing that keeps sailors up. The link is preservation. It breaks because Aquinas means God’s constant hold, not a handmade float.",
+      "challenge": "The Summa says nothing will be destroyed completely. So the buoy is not a death-reversing miracle. It is a made thing inside God’s keeping.",
+      "next": "What would you notice in the carpenter’s order to turn a coffin into a buoy?",
+      "id": "21fd7f8f7dc05334",
+      "worlds": [
+        "aquinas",
+        "melville"
+      ],
+      "tokens": 999817,
+      "sources": [
+        {
+          "unit_id": "17611.6891",
+          "world": "aquinas",
+          "label": "Summa Theologica · Part I · ¶6892",
+          "quote": "If the ruling power of God were withdrawn from His creatures, their nature would at once cease"
+        },
+        {
+          "unit_id": "2701.2568",
+          "world": "melville",
+          "label": "Moby-Dick · ¶2569",
+          "quote": "I’m ordered to make a life-buoy of it"
+        },
+        {
+          "unit_id": "17611.6924",
+          "world": "aquinas",
+          "label": "Summa Theologica · Part I · ¶6925",
+          "quote": "we must conclude by denying absolutely that anything at all will be annihilated"
+        }
+      ],
+      "related": [
+        "d2894859cf411a45",
+        "694e7a7e34a95a9a"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "For Aquinas, creatures hang on God’s continual preservation; for Melville, a coffin made for Queequeg is turned into a life-buoy. Preservation is routed through a made thing.",
+        "challenge": "Q104 A4 denies absolute annihilation: the sinking is not a threat to being, so the coffin reads as secondary buoyancy within God’s preservation, not as a death-reversing miracle.",
+        "next": "Why does the carpenter call the coffin an “immortality-preserver”?"
+      },
+      "seconds": 93.6,
+      "read_on": "2026-12-13",
+      "request": 8,
+      "works": [
+        {
+          "id": "aquinas",
+          "title": "Summa Theologica · Part I"
+        },
+        {
+          "id": "melville",
+          "title": "Moby-Dick"
+        }
+      ],
+      "fields": {
+        "aquinas": "theology / philosophy",
+        "melville": "novel"
+      },
+      "ratings": {
+        "surprise": 4,
+        "checkable": 3,
+        "challenge": 3,
+        "reason": "Aquinas on continual preservation versus the coffin turned life-buoy; ingenious but the link is stretched.",
+        "flags": [
+          "living-religion-care"
+        ]
+      }
+    },
+    {
+      "kind": "shared question",
+      "question": "What makes whiteness a threat rather than just a shade?",
+      "idea": "Both turn a visible thing into a sign for the mind. Aquinas says light is not a body. It is a quality, and truth lives in the mind. Melville says whiteness is the absence of colour, yet it fills a mind with dread. The link is that a blank can carry meaning. It breaks when Aquinas ties truth to God’s mind and Melville’s blank points to a godless void.",
+      "challenge": "The Summa says truth is mainly in the mind. Whiteness is not scary by itself. The scare comes from a mind judging annihilation.",
+      "next": "What would you notice in Ishmael’s look at the white shroud?",
+      "id": "01d2929998e8d20f",
+      "worlds": [
+        "aquinas",
+        "melville"
+      ],
+      "tokens": 999817,
+      "sources": [
+        {
+          "unit_id": "17611.4589",
+          "world": "aquinas",
+          "label": "Summa Theologica · Part I · ¶4590",
+          "quote": "Light cannot be a body, for three evident reasons."
+        },
+        {
+          "unit_id": "2701.1097",
+          "world": "melville",
+          "label": "Moby-Dick · ¶1098",
+          "quote": "whiteness is not so much a colour as the visible absence of colour"
+        },
+        {
+          "unit_id": "17611.1305",
+          "world": "aquinas",
+          "label": "Summa Theologica · Part I · ¶1306",
+          "quote": "truth resides primarily in the intellect, and secondarily in things"
+        }
+      ],
+      "related": [
+        "7feef0d5e784188b",
+        "d2894859cf411a45"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Aquinas argues light is not a body but a quality; Melville says whiteness is the visible absence of colour. Both treat it as an active sign, not mere stuff, and ask what it does to a mind.",
+        "challenge": "Q16 A1 moves truth into the intellect: whiteness is not terrifying in itself; the terror belongs to the mind judging annihilation, so Melville’s blank is a mental sign, not a property of light.",
+        "next": "If whiteness is only in the mind, why does the albino shock the eye?"
+      },
+      "seconds": 93.6,
+      "read_on": "2026-12-13",
+      "request": 8,
+      "works": [
+        {
+          "id": "aquinas",
+          "title": "Summa Theologica · Part I"
+        },
+        {
+          "id": "melville",
+          "title": "Moby-Dick"
+        }
+      ],
+      "fields": {
+        "aquinas": "theology / philosophy",
+        "melville": "novel"
+      },
+      "ratings": {
+        "surprise": 3,
+        "checkable": 3,
+        "challenge": 3,
+        "reason": "Melville whiteness versus Aquinas on light and truth in the intellect; whiteness chapter is famous, the Aquinas link is thin.",
+        "flags": [
+          "famous-chapter",
+          "living-religion-care"
+        ]
+      }
+    },
+    {
+      "kind": "reversal",
+      "question": "Can 'nothing' be a gift, a threat, or an actor?",
+      "idea": "The link is that “nothing” stops being empty. Lear hears Cordelia say “Nothing” and answers that nothing comes from nothing. In Chuang Tzu, the emperor loses a pearl and tries Intelligence, Sight, and Speech. None find it. Then he employs Nothing, and Nothing gets it.\n\nThe strange detail is “He did not employ Nothing to find it. He only employed Nothing.” That makes Nothing an agent, not a tool. So Cordelia’s word may be something Lear is refusing to hear.",
+      "challenge": "Two sea rulers try to repay Hun Tun by boring seven holes into him. They bore one hole a day. On the seventh day Hun Tun dies. If you guessed that adding holes would help him, this scene makes that guess less certain.",
+      "next": "What small test could Cordelia make with her speech when Lear asks her to speak again?",
+      "id": "232bb504e73d9ee2",
+      "worlds": [
+        "shakespeare",
+        "zhuangzi"
+      ],
+      "tokens": 1852447,
+      "sources": [
+        {
+          "unit_id": "100.17264",
+          "world": "shakespeare",
+          "label": "The Tragedy Of King Lear · ¶17265",
+          "quote": "Nothing will come of nothing: speak again."
+        },
+        {
+          "unit_id": "59709.1247",
+          "world": "zhuangzi",
+          "label": "Chuang Tzu · ¶1248",
+          "quote": "he employed Nothing, and Nothing got it"
+        },
+        {
+          "unit_id": "59709.951",
+          "world": "zhuangzi",
+          "label": "Chuang Tzu · ¶952",
+          "quote": "So every day they bored one hole; but on the seventh day Hun Tun died."
+        }
+      ],
+      "related": [
+        "199ba2ab7555b343",
+        "49d2399035658da6"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Lear treats Cordelia's 'nothing' as a barren loss. Chuang Tzu's emperor treats Nothing as an agent that recovers the lost pearl. Both make a word do the work of a person.",
+        "challenge": "But Hun Tun dies when the emperors bore him holes: Nothing is not inert, and to give it form is fatal. Lear's demand for meaning is thus a kind of boring.",
+        "next": "Why does Cordelia's 'nothing' survive as truth while Hun Tun's 'nothing' dies when given holes?"
+      },
+      "seconds": 140.9,
+      "read_on": "2026-12-13",
+      "request": 9,
+      "works": [
+        {
+          "id": "shakespeare",
+          "title": "Complete Works"
+        },
+        {
+          "id": "zhuangzi",
+          "title": "Chuang Tzu"
+        }
+      ],
+      "fields": {
+        "shakespeare": "drama",
+        "zhuangzi": "philosophy (Daoism)"
+      },
+      "ratings": {
+        "surprise": 5,
+        "checkable": 5,
+        "challenge": 5,
+        "reason": "Lear nothing versus the Chuang Tzu emperors who employ Nothing, and Hun Tun dying when holes are bored: striking and each quote does its job.",
+        "flags": [
+          "translator-wording (Giles)"
+        ]
+      }
+    },
+    {
+      "kind": "reversal",
+      "question": "Does a mirror show you yourself, or make another self?",
+      "idea": "Richard II reads his face in a glass and smashes it. Chuang Tzu says the perfect man’s mind is a mirror: it receives but does not keep. The link is that a mirror can be praised for letting go.\n\nSonnet 3 changes that. It tells a young man he is his mother’s glass and she in him calls back her April. There a mirror is for making another image, not for keeping your own.",
+      "challenge": "A sonnet tells a young man he is his mother's glass. In him she calls back her April. That makes the mirror guess less certain, because this glass shows another person's image, not the man's own kept image.",
+      "next": "What does Richard do with the glass after he reads his face in it?",
+      "id": "76cd9a3edc00bf4f",
+      "worlds": [
+        "shakespeare",
+        "zhuangzi"
+      ],
+      "tokens": 1852447,
+      "sources": [
+        {
+          "unit_id": "100.28392",
+          "world": "shakespeare",
+          "label": "King Richard The Second · ¶28393",
+          "quote": "Give me that glass, and therein will I read."
+        },
+        {
+          "unit_id": "59709.944",
+          "world": "zhuangzi",
+          "label": "Chuang Tzu · ¶945",
+          "quote": "the perfect man employs his mind as a mirror"
+        },
+        {
+          "unit_id": "100.6",
+          "world": "shakespeare",
+          "label": "The Sonnets · ¶7",
+          "quote": "Thou art thy mother’s glass and she in thee"
+        }
+      ],
+      "related": [
+        "199ba2ab7555b343",
+        "4c3987f45837a0ad"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Richard II reads his face in a glass and smashes it. Chuang Tzu's perfect man uses mind as a mirror that grasps nothing and keeps nothing. Both test whether a reflection can be possessed.",
+        "challenge": "Sonnet 3 turns the mirror generative: it reflects a mother into a child, not a face into a truth. Richard's smash is then a refusal to be copied, not just a fit of grief.",
+        "next": "What changes when a mirror is asked to make an heir instead of show a truth?"
+      },
+      "seconds": 140.9,
+      "read_on": "2026-12-13",
+      "request": 9,
+      "works": [
+        {
+          "id": "shakespeare",
+          "title": "Complete Works"
+        },
+        {
+          "id": "zhuangzi",
+          "title": "Chuang Tzu"
+        }
+      ],
+      "fields": {
+        "shakespeare": "drama",
+        "zhuangzi": "philosophy (Daoism)"
+      },
+      "ratings": {
+        "surprise": 4,
+        "checkable": 4,
+        "challenge": 3,
+        "reason": "Richard II smashed glass versus the sage mind as mirror; Sonnet 3 as third scene is supported.",
+        "flags": [
+          "translator-wording (Giles)"
+        ]
+      }
+    },
+    {
+      "kind": "disagreement",
+      "question": "Do we blame the stars, accept destiny, or find providence in a sparrow?",
+      "idea": "Cassius and Chuang Tzu both move blame, but in opposite directions. Cassius tells Brutus the fault is not in our stars but in ourselves. Chuang Tzu says the good man recognizes the inevitable and quietly accepts Destiny.\n\nHamlet changes the picture. He says a sparrow’s fall has special providence, then goes to the duel. Being ready and acting can be the same moment, so accepting fate is not simple passivity.",
+      "challenge": "Hamlet is about to duel. He says a sparrow’s fall is guided by providence. That makes a simple guess less sure. Accepting fate may not mean doing nothing. Being ready and acting can happen at once.",
+      "next": "What did Cassius do in the Tiber River with Caesar?",
+      "id": "ee68709a20b5f986",
+      "worlds": [
+        "shakespeare",
+        "zhuangzi"
+      ],
+      "tokens": 1852447,
+      "sources": [
+        {
+          "unit_id": "100.16289",
+          "world": "shakespeare",
+          "label": "The Tragedy Of Julius Caesar · ¶16290",
+          "quote": "The fault, dear Brutus, is not in our stars"
+        },
+        {
+          "unit_id": "59709.618",
+          "world": "zhuangzi",
+          "label": "Chuang Tzu · ¶619",
+          "quote": "To recognise the inevitable and to quietly acquiesce in Destiny"
+        },
+        {
+          "unit_id": "100.8485",
+          "world": "shakespeare",
+          "label": "The Tragedy Of Hamlet, Prince Of Denmark · ¶8486",
+          "quote": "There’s a special providence in the fall of a sparrow."
+        }
+      ],
+      "related": [
+        "199ba2ab7555b343",
+        "49d2399035658da6"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Cassius says the fault is in ourselves, not the stars. Chuang Tzu praises quietly accepting Destiny. Both try to end blame by relocating its cause.",
+        "challenge": "Hamlet's 'special providence' makes the sparrow's fall both fated and meaningful. That breaks Cassius's clean choice: submitting to providence can be as active as blaming the stars.",
+        "next": "When does blaming the stars become a way of taking responsibility?"
+      },
+      "seconds": 140.9,
+      "read_on": "2026-12-13",
+      "request": 9,
+      "works": [
+        {
+          "id": "shakespeare",
+          "title": "Complete Works"
+        },
+        {
+          "id": "zhuangzi",
+          "title": "Chuang Tzu"
+        }
+      ],
+      "fields": {
+        "shakespeare": "drama",
+        "zhuangzi": "philosophy (Daoism)"
+      },
+      "ratings": {
+        "surprise": 3,
+        "checkable": 3,
+        "challenge": 4,
+        "reason": "Cassius fault in our stars versus acquiescing in Destiny, with Hamlet sparrow; the Hamlet and Cassius lines are well known.",
+        "flags": [
+          "famous-quotes",
+          "translator-wording (Giles)"
+        ]
+      }
+    },
+    {
+      "kind": "parallel",
+      "question": "Why is copying like a mirror praised in one case and blamed in another?",
+      "idea": "The link is a copy that is not the original.\n\nGenesis says people are made to look like God, and they get to rule over animals.\n\nLeonardo says a painter who copies only by eye is like a mirror that is not aware. That job makes his mirror look more passive than a person. His mirror is a warning, not a stage that becomes clear.",
+      "challenge": "The claim that the copy stays blind would fail: Paul says the dark glass ends in seeing face to face.",
+      "next": "What would you notice in Leonardo's mirror after the Genesis line?",
+      "id": "560ecaa92e2b01e5",
+      "worlds": [
+        "bible",
+        "leonardo"
+      ],
+      "tokens": 1655050,
+      "sources": [
+        {
+          "unit_id": "bible:gen:1:27",
+          "world": "bible",
+          "label": "Genesis 1:27",
+          "quote": "in the image of God created he him"
+        },
+        {
+          "unit_id": "4998.129",
+          "world": "leonardo",
+          "label": "The Notebooks of Leonardo Da Vinci — Volume 1 · ¶130",
+          "quote": "is like a mirror which copies every thing placed in front of it"
+        },
+        {
+          "unit_id": "bible:1co:13:12",
+          "world": "bible",
+          "label": "1 Corinthians 13:12",
+          "quote": "For now we see through a glass, darkly"
+        }
+      ],
+      "related": [
+        "7feef0d5e784188b",
+        "6c30c76000b017e8"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Both describe an image received without understanding: man bears God's likeness, and Leonardo's careless painter copies the world like an unconscious mirror. In each the copy is faithful but blind.",
+        "challenge": "Paul says the dark glass will end in seeing 'face to face', so the mirror's blindness is temporary; the painter's copy need not stay mindless.",
+        "next": "What turns a mirror from a mindless copy into a master of painters?"
+      },
+      "seconds": 93.3,
+      "read_on": "2026-12-13",
+      "request": 10,
+      "works": [
+        {
+          "id": "bible",
+          "title": "The Bible · KJV"
+        },
+        {
+          "id": "leonardo",
+          "title": "Notebooks · Two volumes"
+        }
+      ],
+      "fields": {
+        "leonardo": "art, engineering and notebooks",
+        "bible": "scripture (Judaism and Christianity)"
+      },
+      "ratings": {
+        "surprise": 4,
+        "checkable": 3,
+        "challenge": 4,
+        "reason": "Image of God versus Leonardo mirror-painter; the faithful but blind framing is the model reading, not in the quotes.",
+        "flags": [
+          "living-religion-care"
+        ]
+      }
+    },
+    {
+      "kind": "parallel",
+      "question": "Does a small room sharpen the mind or just keep it in?",
+      "idea": "The link is a small room.\n\nThe woman in 2 Kings says to build a little chamber on the wall. She puts in a bed, a table, a stool, and a candlestick.\n\nLeonardo says small rooms discipline the mind and large ones weaken it. Her room is a place to stay. That makes his 'discipline' sound like something the room does by itself.",
+      "challenge": "The part that would fail is 'small rooms discipline': Leonardo also says drawing in company beats working alone, so being alone is not the whole rule.",
+      "next": "What would you add to the chamber besides the candlestick?",
+      "id": "cc1fb9e5222a8515",
+      "worlds": [
+        "bible",
+        "leonardo"
+      ],
+      "tokens": 1655050,
+      "sources": [
+        {
+          "unit_id": "bible:2ki:4:10",
+          "world": "bible",
+          "label": "2 Kings 4:10",
+          "quote": "Let us make a little chamber, I pray thee, on the wall"
+        },
+        {
+          "unit_id": "4998.2020",
+          "world": "leonardo",
+          "label": "The Notebooks of Leonardo Da Vinci — Volume 1 · ¶2021",
+          "quote": "Small rooms or dwellings discipline the mind"
+        },
+        {
+          "unit_id": "4998.1969",
+          "world": "leonardo",
+          "label": "The Notebooks of Leonardo Da Vinci — Volume 1 · ¶1970",
+          "quote": "I say and insist that drawing in company is much better than alone"
+        }
+      ],
+      "related": [
+        "7feef0d5e784188b",
+        "74528e32207e0d2b"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Both credit a narrow enclosed space with shaping the mind: the Shunammite builds a prophet a chamber on the wall, and Leonardo claims small rooms discipline thought while large ones weaken it.",
+        "challenge": "But he also insists that drawing in company beats working alone, so confinement, not size or silence, is what disciplines; the chamber's virtue depends on the company kept.",
+        "next": "Is solitude a training or a hiding place?"
+      },
+      "seconds": 93.3,
+      "read_on": "2026-12-13",
+      "request": 10,
+      "works": [
+        {
+          "id": "bible",
+          "title": "The Bible · KJV"
+        },
+        {
+          "id": "leonardo",
+          "title": "Notebooks · Two volumes"
+        }
+      ],
+      "fields": {
+        "leonardo": "art, engineering and notebooks",
+        "bible": "scripture (Judaism and Christianity)"
+      },
+      "ratings": {
+        "surprise": 4,
+        "checkable": 2,
+        "challenge": 3,
+        "reason": "Elisha little chamber is hospitality, not discipline of mind; the link relies on the model reading.",
+        "flags": [
+          "living-religion-care"
+        ]
+      }
+    },
+    {
+      "kind": "parallel",
+      "question": "Can a flea-bitten dog recognize a king before his nurse does?",
+      "idea": "Recognizing someone can feel like a whole fuzzy impression, not a list. James says familiarity is a nameless feeling that spreads through many brain paths. Argos sees Ulysses across the yard, drops his ears, wags, and dies after recognizing his master. One detail shifts the other: the dog cannot get close.",
+      "challenge": "Euryclea needs touch. She holds the scarred leg in the bath, knows the scar, and drops his foot. The wide-impression answer may fail here: one exact cue was enough.",
+      "next": "What would you notice first if a familiar person stood far away?",
+      "id": "4f3984072b8879a6",
+      "worlds": [
+        "james",
+        "homer"
+      ],
+      "tokens": 1193001,
+      "sources": [
+        {
+          "unit_id": "57628.972",
+          "world": "james",
+          "label": "The Principles of Psychology, Volume 1 (of 2) · ¶973",
+          "quote": "the only name we have for all its shadings is 'sense of familiarity.'"
+        },
+        {
+          "unit_id": "1727.783",
+          "world": "homer",
+          "label": "The Odyssey · ¶2902",
+          "quote": "There was not a wild beast in the forest that could get away from him"
+        },
+        {
+          "unit_id": "1727.893",
+          "world": "homer",
+          "label": "The Odyssey · ¶3012",
+          "quote": "she recognised it and dropped the foot at once."
+        }
+      ],
+      "related": [
+        "66c389688c473b61",
+        "7ef35a608910e1cf"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "James treats familiarity as a fringe of many associates; Argos wags at Ulysses from a whole stale smell-world, while Euryclea later needs one scar.",
+        "challenge": "The scar scene turns the dog's whole-impression recognition into a single bodily cue; it suggests familiarity may be local rather than a wide fringe.",
+        "next": "What other recognitions survive when the sense-organ is reduced to one cue?"
+      },
+      "seconds": 103.3,
+      "read_on": "2026-12-13",
+      "request": 11,
+      "works": [
+        {
+          "id": "james",
+          "title": "The Principles of Psychology"
+        },
+        {
+          "id": "homer",
+          "title": "The Iliad & The Odyssey"
+        }
+      ],
+      "fields": {
+        "james": "psychology",
+        "homer": "epic (Greek)"
+      },
+      "ratings": {
+        "surprise": 4,
+        "checkable": 3,
+        "challenge": 3,
+        "reason": "Argos recognising Odysseus versus James fringe of familiarity then the scar for Euryclea; James quote is general.",
+        "flags": [
+          "translator-wording (Pope)"
+        ]
+      }
+    },
+    {
+      "kind": "exception",
+      "question": "How does a hero keep a hated idea before the mind?",
+      "idea": "James says will is holding a hard thought in mind. Odysseus does that: his heart growls at the maids, he beats his chest, and he tells it to endure worse. One detail matters: he does not act yet.",
+      "challenge": "Hector says war is his business and heaven decides death or triumph. Then he runs from Achilles. The 'holding a thought' answer may fail: did he decide or just stop?",
+      "next": "What would you do when your heart growls and your hand waits?",
+      "id": "588abd021e894594",
+      "worlds": [
+        "james",
+        "homer"
+      ],
+      "tokens": 1193001,
+      "sources": [
+        {
+          "unit_id": "57634.2053",
+          "world": "james",
+          "label": "The Principles of Psychology, Volume 2 (of 2) · ¶4778",
+          "quote": "The difficulty lies in the gaining possession of that field."
+        },
+        {
+          "unit_id": "1727.907",
+          "world": "homer",
+          "label": "The Odyssey · ¶3026",
+          "quote": "Heart, be still, you had worse than this to bear"
+        },
+        {
+          "unit_id": "6130.1448",
+          "world": "homer",
+          "label": "The Iliad · ¶1449",
+          "quote": "War is our business, but to whom is given To die, or triumph, that, determine Heaven!"
+        }
+      ],
+      "related": [
+        "cf0028a970cba24c",
+        "0e3197b3dae8a01c"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "James makes will the effort to hold one unwelcome idea in attention; Odysseus does this by scolding his own heart into endurance. Hector instead ends deliberation by naming it war and fate.",
+        "challenge": "Hector’s fatalistic close shows a will that stops attending: it forces us to ask whether James describes decision or only the struggle before a decision is abandoned.",
+        "next": "What decides whether attention ends in action or in a fatalistic formula?"
+      },
+      "seconds": 103.3,
+      "read_on": "2026-12-13",
+      "request": 11,
+      "works": [
+        {
+          "id": "james",
+          "title": "The Principles of Psychology"
+        },
+        {
+          "id": "homer",
+          "title": "The Iliad & The Odyssey"
+        }
+      ],
+      "fields": {
+        "james": "psychology",
+        "homer": "epic (Greek)"
+      },
+      "ratings": {
+        "surprise": 3,
+        "checkable": 2,
+        "challenge": 2,
+        "reason": "James on holding an unwelcome idea versus Odysseus scolding his heart and Hector fatalism; the Hector line is Pope poetry, not Homer.",
+        "flags": [
+          "translator-wording (Pope)"
+        ]
+      }
+    },
+    {
+      "kind": "parallel",
+      "question": "How can tiny causes decide a battle or a planet's path?",
+      "idea": "Both worlds ask how much a tiny hidden thing matters.\n\nIn War and Peace, Napoleon’s cold is a joke. The real fighting is done by soldiers. Tolstoy says one man’s will does not decide a battle.\n\nIn The Foundations of Science, a cone falls from a tiny tilt. We call it chance because we cannot see the tilt.\n\nSo the link is hidden causes and big results.",
+      "challenge": "A player shuffles three cards again and again. We do not know his habits. After very many shuffles, each of the six orders becomes almost equally likely, so an early guess about the final order is less certain.",
+      "next": "What detail about the waterproof boots in the first scene would you check to test whether Napoleon's cold mattered?",
+      "id": "fbd6b5596bc11b50",
+      "worlds": [
+        "tolstoy",
+        "poincare"
+      ],
+      "tokens": 1077729,
+      "sources": [
+        {
+          "unit_id": "2600.8158",
+          "world": "tolstoy",
+          "label": "War and Peace · ¶8159",
+          "quote": "a cold affecting the manifestation of his will might have saved Russia"
+        },
+        {
+          "unit_id": "39713.2418",
+          "world": "poincare",
+          "label": "The Foundations of Science · ¶2419",
+          "quote": "A very slight cause, which escapes us, determines a considerable effect"
+        },
+        {
+          "unit_id": "39713.2452",
+          "world": "poincare",
+          "label": "The Foundations of Science · ¶2453",
+          "quote": "The great number of shuffles, that is to say the complexity of the causes, has produced uniformity."
+        }
+      ],
+      "related": [
+        "7909dd0900e2f1ac",
+        "199ba2ab7555b343"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Tolstoy mocks the idea that Napoleon's cold decided Borodinó; Poincaré shows an unstable cone falling from an imperceptible tilt. Both hinge on amplification: small initial differences become large outcomes.",
+        "challenge": "But Poincaré's shuffled cards show many repetitions producing uniformity, so amplification alone is incomplete: large numbers can erase the very dependence Tolstoy invokes.",
+        "next": "When does a slight cause get amplified, and when is it averaged away?"
+      },
+      "seconds": 72.5,
+      "read_on": "2026-12-13",
+      "request": 12,
+      "works": [
+        {
+          "id": "tolstoy",
+          "title": "War and Peace"
+        },
+        {
+          "id": "poincare",
+          "title": "The Foundations of Science"
+        }
+      ],
+      "fields": {
+        "poincare": "mathematics and philosophy of science",
+        "tolstoy": "novel"
+      },
+      "ratings": {
+        "surprise": 4,
+        "checkable": 4,
+        "challenge": 4,
+        "reason": "Napoleon cold at Borodino versus Poincare tiny causes and shuffled cards; supported and the card challenge is real.",
+        "flags": []
+      }
+    },
+    {
+      "kind": "shared question",
+      "question": "If absolute space and the great man's will vanish, what remains true?",
+      "idea": "The link is relations.\n\nTolstoy: a king can feel free, yet his order joins millions and looks fated. He calls kings history's slaves.\n\nPoincaré: there is no absolute space, yet “the earth turns” ties Foucault's pendulum, trade winds and star parallax. It breaks at truth. Poincaré keeps those relations as true. Tolstoy says history uses kings.",
+      "challenge": "The weak part is “true.” Poincaré calls the relation intimate; Tolstoy never does. The evidence cannot tell whether Tolstoy would call historical connections true.",
+      "next": "In Foucault's pendulum scene, what would you check before saying the earth turns?",
+      "id": "9f73b44b61b0413a",
+      "worlds": [
+        "tolstoy",
+        "poincare"
+      ],
+      "tokens": 1077729,
+      "sources": [
+        {
+          "unit_id": "2600.6534",
+          "world": "tolstoy",
+          "label": "War and Peace · ¶6535",
+          "quote": "the more evident is the predestination and inevitability of his every action"
+        },
+        {
+          "unit_id": "39713.2242",
+          "world": "poincare",
+          "label": "The Foundations of Science · ¶2243",
+          "quote": "there is no absolute space; these two contradictory propositions"
+        },
+        {
+          "unit_id": "39713.2244",
+          "world": "poincare",
+          "label": "The Foundations of Science · ¶2245",
+          "quote": "the earth turns round, I affirm that all these phenomena have an intimate relation"
+        }
+      ],
+      "related": [
+        "199ba2ab7555b343",
+        "6c06a7e1771a4fb6"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Tolstoy says a high commander's every act looks predestined; Poincaré says no experiment can reveal absolute space. Both replace an absolute vantage by relations, not emptiness.",
+        "challenge": "Yet Poincaré insists 'the earth turns round' still affirms a true intimate relation, so relativity enriches rather than erases the claim; Tolstoy's determinism likewise must preserve historical connections.",
+        "next": "Which relations survive when we abandon absolute space or absolute will?"
+      },
+      "seconds": 72.5,
+      "read_on": "2026-12-13",
+      "request": 12,
+      "works": [
+        {
+          "id": "tolstoy",
+          "title": "War and Peace"
+        },
+        {
+          "id": "poincare",
+          "title": "The Foundations of Science"
+        }
+      ],
+      "fields": {
+        "poincare": "mathematics and philosophy of science",
+        "tolstoy": "novel"
+      },
+      "ratings": {
+        "surprise": 3,
+        "checkable": 3,
+        "challenge": 3,
+        "reason": "Tolstoy predestination of the commander versus Poincare no absolute space; the common thread is loose.",
+        "flags": []
+      }
+    },
+    {
+      "kind": "parallel",
+      "question": "What turns a believed illusion into real bodily grief?",
+      "idea": "Both show a fake thing believed real causing real pain. Montaigne’s young woman hears she ate a baked cat. She vomits, burns with fever, and cannot be saved. \n\nSítá sees a magic head and bow made to look like Ráma’s. She believes her husband is dead, trembles, and falls. Then Saramá tells her the head was Rávaṇ’s trick, and she is comforted. The link breaks at rescue. Correction undoes Sítá’s grief, but nothing undoes the woman’s fever.",
+      "challenge": "The weak part is calling both imagination. Saramá’s true news makes Sítá’s case about believing a witness, and Montaigne’s woman gets no such news.",
+      "next": "What would you tell the woman after the cat jest?",
+      "id": "513197aaf496eb20",
+      "worlds": [
+        "montaigne",
+        "ramayana"
+      ],
+      "tokens": 1321432,
+      "sources": [
+        {
+          "unit_id": "3600.643",
+          "world": "montaigne",
+          "label": "Essays · ¶644",
+          "quote": "a young gentlewoman, who had been at the feast, took such a horror"
+        },
+        {
+          "unit_id": "24869.2235",
+          "world": "ramayana",
+          "label": "The Ramayana · ¶2236",
+          "quote": "Before the queen the giant laid The beauteous head his art had made."
+        },
+        {
+          "unit_id": "24869.2244",
+          "world": "ramayana",
+          "label": "The Ramayana · ¶2245",
+          "quote": "Revealing with sweet voice and smile The secret of the giant’s guile."
+        }
+      ],
+      "related": [
+        "b6f29073ad2f9ffb",
+        "9f512b50fcb0b273"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Montaigne’s woman sickens after believing she ate a cat; Sítá despairs over Rávaṇ’s magic head. In both, a counterfeit object, trusted as real, produces genuine bodily distress.",
+        "challenge": "Saramá’s revelation recasts Sítá’s grief as caused by a staged illusion, so the parallel becomes about trusted correction, not imagination alone.",
+        "next": "Who else in the Rámáyan is cured by learning a feared object was staged?"
+      },
+      "seconds": 74.5,
+      "read_on": "2026-12-13",
+      "request": 13,
+      "works": [
+        {
+          "id": "montaigne",
+          "title": "Essays"
+        },
+        {
+          "id": "ramayana",
+          "title": "The Ramayana"
+        }
+      ],
+      "fields": {
+        "ramayana": "epic (Hindu tradition)",
+        "montaigne": "essay / moral philosophy"
+      },
+      "ratings": {
+        "surprise": 5,
+        "checkable": 3,
+        "challenge": 3,
+        "reason": "Montaigne woman sickened by the cat she believed she ate versus Sita grieving over a magic head; unexpected, quotes support a counterfeit-object parallel.",
+        "flags": [
+          "translator-wording (Griffith verse)"
+        ]
+      }
+    },
+    {
+      "kind": "disagreement",
+      "question": "Why does Ráma shoot Báli from hiding?",
+      "idea": "Montaigne values the fight itself, not the win. Báli meets Sugríva face to face; Ráma shoots Báli from hiding, and the arrow pierces his breast.\n\nRáma answers with law and hunting. He says Báli broke law by taking his brother’s wife, and compares shooting a Vánar to hunting game, even unaware.",
+      "challenge": "Ráma’s reply makes the killing a king’s punishment and a hunter’s shot, so Montaigne’s rule about open combat may not fit.",
+      "next": "What would you check before shooting that arrow at Báli?",
+      "id": "b2700e46caf63670",
+      "worlds": [
+        "montaigne",
+        "ramayana"
+      ],
+      "tokens": 1321432,
+      "sources": [
+        {
+          "unit_id": "3600.1167",
+          "world": "montaigne",
+          "label": "Essays · ¶1168",
+          "quote": "the honour of valour consists in fighting, not in subduing."
+        },
+        {
+          "unit_id": "24869.1683",
+          "world": "ramayana",
+          "label": "The Ramayana · ¶1684",
+          "quote": "Forth from the string the arrow flew Like Fate’s tremendous discus hurled"
+        },
+        {
+          "unit_id": "24869.1692",
+          "world": "ramayana",
+          "label": "The Ramayana · ¶1693",
+          "quote": "This land, each hill and woody chase, Belongs to old Ikshváku’s race:"
+        }
+      ],
+      "related": [
+        "b6f29073ad2f9ffb",
+        "7ef35a608910e1cf"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Montaigne says valour lies in open fighting, not subduing; Ráma’s concealed arrow kills Báli mid-duel, so the poem tests whether a king’s justice can excuse an unseen shot.",
+        "challenge": "Ráma’s reply recasts the killing as royal punishment for Báli’s alleged theft of his brother’s wife, so Montaigne’s duel standard may not apply.",
+        "next": "Does Báli’s challenge make the fight a duel or a rebellion?"
+      },
+      "seconds": 74.5,
+      "read_on": "2026-12-13",
+      "request": 13,
+      "works": [
+        {
+          "id": "montaigne",
+          "title": "Essays"
+        },
+        {
+          "id": "ramayana",
+          "title": "The Ramayana"
+        }
+      ],
+      "fields": {
+        "ramayana": "epic (Hindu tradition)",
+        "montaigne": "essay / moral philosophy"
+      },
+      "ratings": {
+        "surprise": 4,
+        "checkable": 3,
+        "challenge": 4,
+        "reason": "Rama shoots Bali from hiding versus Montaigne on valour in open fighting; the challenge quote is the justification Rama gives.",
+        "flags": [
+          "living-religion-care (Rama is a deity)",
+          "translator-wording (Griffith verse)"
+        ]
+      }
+    },
+    {
+      "kind": "shared question",
+      "question": "Should a funeral honour the man or only his valour?",
+      "idea": "Montaigne says a death should match the life before it. Rávaṇ’s brother refuses funeral rites because Rávaṇ broke vows and took another man’s wife. Ráma orders the rites for Rávaṇ’s brave heart.\n\nMontaigne also says one brave act does not make a brave man. That splits Ráma’s praise of the deed from any pardon of the man.",
+      "challenge": "The third scene shows a man who charges bravely but later panics at a barber’s razor. That makes your first guess less certain because one brave act may not show a steady brave man.",
+      "next": "How does Montaigne describe Socrates’ action when his irons are removed?",
+      "id": "201408618fedffda",
+      "worlds": [
+        "montaigne",
+        "ramayana"
+      ],
+      "tokens": 1321432,
+      "sources": [
+        {
+          "unit_id": "3600.2298",
+          "world": "montaigne",
+          "label": "Essays · ¶2299",
+          "quote": "Every death ought to hold proportion with the life before it"
+        },
+        {
+          "unit_id": "24869.2483",
+          "world": "ramayana",
+          "label": "The Ramayana · ¶2484",
+          "quote": "Nay one who scorned all sacred vows And dared to touch another’s spouse"
+        },
+        {
+          "unit_id": "3600.1926",
+          "world": "montaigne",
+          "label": "Essays · ¶1927",
+          "quote": "the action is commendable, not the man."
+        }
+      ],
+      "related": [
+        "b6f29073ad2f9ffb",
+        "7ef35a608910e1cf"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Montaigne reads a death through the life before it; Vibhishaṇ refuses Rávaṇ funeral rites for his crimes, but Ráma orders them for his dauntless heart. Both scenes ask which self the pyre commemorates.",
+        "challenge": "Montaigne’s line that the action, not the man, is commendable splits Ráma’s honour for valour from any moral acquittal of Rávaṇ.",
+        "next": "Can a public funeral ever avoid judging the dead person’s private crimes?"
+      },
+      "seconds": 74.5,
+      "read_on": "2026-12-13",
+      "request": 13,
+      "works": [
+        {
+          "id": "montaigne",
+          "title": "Essays"
+        },
+        {
+          "id": "ramayana",
+          "title": "The Ramayana"
+        }
+      ],
+      "fields": {
+        "ramayana": "epic (Hindu tradition)",
+        "montaigne": "essay / moral philosophy"
+      },
+      "ratings": {
+        "surprise": 4,
+        "checkable": 3,
+        "challenge": 3,
+        "reason": "Funeral honour for Ravana versus Montaigne on a death matching the life; supported but the Ramayana quote is only the crimes.",
+        "flags": [
+          "living-religion-care (Rama is a deity)",
+          "translator-wording (Griffith verse)"
+        ]
+      }
+    },
+    {
+      "kind": "parallel",
+      "question": "When does a pun hide a person, and when does it unite two?",
+      "idea": "One word can be more than one thing. In Sonnet 135, “Will” is the poet, what he wants, and another man. Freud splits “Autodidasker” into author, self-taught, and Lasker. The Phoenix poem says a double name can mean one nature, not two. So a name can hold several people at once.",
+      "challenge": "The weak part is the leap from wordplay to identity. The Phoenix poem says “Neither two nor one,” so it cannot settle whether two people are really one.",
+      "next": "What changes when one name holds two people at once?",
+      "id": "4c3987f45837a0ad",
+      "worlds": [
+        "shakespeare",
+        "freud"
+      ],
+      "tokens": 1942256,
+      "sources": [
+        {
+          "unit_id": "100.270",
+          "world": "shakespeare",
+          "label": "The Sonnets · ¶271",
+          "quote": "Whoever hath her wish, thou hast thy will, And Will to boot, and Will in overplus"
+        },
+        {
+          "unit_id": "66048.818",
+          "world": "freud",
+          "label": "The Interpretation of Dreams · ¶819",
+          "quote": "easily separated into _author_ (German _Autor_), _autodidact_, and _Lasker_"
+        },
+        {
+          "unit_id": "100.40442",
+          "world": "shakespeare",
+          "label": "The Phoenix And The Turtle · ¶40443",
+          "quote": "Single nature’s double name Neither two nor one was called."
+        }
+      ],
+      "related": [
+        "76cd9a3edc00bf4f",
+        "b4f2e3f191ef448d"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "One word can carry several identities. Sonnet 135 makes 'Will' mean the poet, desire, and a rival; Freud makes 'Autodidasker' carry author, self-taught, Lasker. The Phoenix poem says such doubling may name one thing, not two.",
+        "challenge": "It turns the pun from a disguise into a claim about two beings sharing one name, so identity, not censorship, is at stake.",
+        "next": "Can a name carry two people without either being hidden?"
+      },
+      "seconds": 183.3,
+      "read_on": "2026-12-13",
+      "request": 14,
+      "works": [
+        {
+          "id": "shakespeare",
+          "title": "Complete Works"
+        },
+        {
+          "id": "freud",
+          "title": "The Interpretation of Dreams"
+        }
+      ],
+      "fields": {
+        "freud": "psychology (psychoanalysis)",
+        "shakespeare": "drama"
+      },
+      "ratings": {
+        "surprise": 4,
+        "checkable": 3,
+        "challenge": 3,
+        "reason": "Sonnet 135 Will pun and Freud Autodidasker joke with the Phoenix poem; real shared pun mechanism, the challenge reading stretches.",
+        "flags": []
+      }
+    },
+    {
+      "kind": "disagreement",
+      "question": "Is a dream a harmless wish or a sign of madness?",
+      "idea": "Puck asks you to call the play a sleep. Freud says a dream is a wish coming true. Theseus then puts the poet with the lover and the madman. All three make imagined worlds. So calling it a dream is not an excuse. It names the confusion.",
+      "challenge": "The weak part is calling “dream” an accusation. Theseus groups the poet with madmen, but he is judging people, not the play.",
+      "next": "What do you notice when a story is called a dream?",
+      "id": "49d2399035658da6",
+      "worlds": [
+        "shakespeare",
+        "freud"
+      ],
+      "tokens": 1942256,
+      "sources": [
+        {
+          "unit_id": "100.24484",
+          "world": "shakespeare",
+          "label": "A Midsummer Night’s Dream · ¶24485",
+          "quote": "If we shadows have offended, Think but this, and all is mended, That you have but slumber’d here"
+        },
+        {
+          "unit_id": "66048.372",
+          "world": "freud",
+          "label": "The Interpretation of Dreams · ¶373",
+          "quote": "The whole theory that the dream is the fulfilment of a wish is contained in these sentences."
+        },
+        {
+          "unit_id": "100.24354",
+          "world": "shakespeare",
+          "label": "A Midsummer Night’s Dream · ¶24355",
+          "quote": "The lunatic, the lover, and the poet Are of imagination all compact"
+        }
+      ],
+      "related": [
+        "b4f2e3f191ef448d",
+        "b8958a8fcee282cc"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Puck asks the audience to treat the play as a harmless sleep, while Freud says a dream is a wish fulfilled. Theseus then groups poet, lover, and madman as makers of imagined worlds, so the 'dream' label becomes an accusation, not an excuse.",
+        "challenge": "It breaks the frame: Theseus groups the poet with madmen, so calling the play a dream excuses nothing; it names the confusion.",
+        "next": "Does calling a story a dream excuse it or expose it?"
+      },
+      "seconds": 183.3,
+      "read_on": "2026-12-13",
+      "request": 14,
+      "works": [
+        {
+          "id": "shakespeare",
+          "title": "Complete Works"
+        },
+        {
+          "id": "freud",
+          "title": "The Interpretation of Dreams"
+        }
+      ],
+      "fields": {
+        "freud": "psychology (psychoanalysis)",
+        "shakespeare": "drama"
+      },
+      "ratings": {
+        "surprise": 3,
+        "checkable": 4,
+        "challenge": 4,
+        "reason": "Puck apology and Theseus on poet, lover and madman versus Freud wish fulfilment; Theseus speech is much cited.",
+        "flags": [
+          "famous-passage"
+        ]
+      }
+    },
+    {
+      "kind": "reversal",
+      "question": "Is stripping in the storm freedom or another costume?",
+      "idea": "Lear tears off his clothes and calls them “lendings.” Freud says small children feel no shame when naked. But Edgar’s nakedness is a costume. He acts mad on purpose. So stripping off may be another role, not a simple return to childhood.",
+      "challenge": "The weak part is reading Lear’s stripping as a return to shameless childhood. Edgar’s bare body is a deliberate disguise, so nakedness can also be a role.",
+      "next": "When does nakedness show honesty, and when is it a costume?",
+      "id": "39523a59279b7e0c",
+      "worlds": [
+        "shakespeare",
+        "freud"
+      ],
+      "tokens": 1942256,
+      "sources": [
+        {
+          "unit_id": "100.17904",
+          "world": "shakespeare",
+          "label": "The Tragedy Of King Lear · ¶17905",
+          "quote": "Off, off, you lendings! Come, unbutton here."
+        },
+        {
+          "unit_id": "66048.601",
+          "world": "freud",
+          "label": "The Interpretation of Dreams · ¶602",
+          "quote": "Only in our childhood was there a time when we were seen by our relatives"
+        },
+        {
+          "unit_id": "100.17889",
+          "world": "shakespeare",
+          "label": "The Tragedy Of King Lear · ¶17890",
+          "quote": "Away! the foul fiend follows me!"
+        }
+      ],
+      "related": [
+        "76cd9a3edc00bf4f",
+        "b8958a8fcee282cc"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Lear calls his clothes 'lendings' and strips in the storm; Freud says childhood nakedness was shameless. Edgar shows nakedness as a deliberate disguise, so Lear’s stripping is also a role, not a simple return.",
+        "challenge": "It breaks Lear’s return-to-paradise reading: Edgar’s nakedness is a calculated disguise, not shameless childhood.",
+        "next": "When is nakedness honesty and when is it a costume?"
+      },
+      "seconds": 183.3,
+      "read_on": "2026-12-13",
+      "request": 14,
+      "works": [
+        {
+          "id": "shakespeare",
+          "title": "Complete Works"
+        },
+        {
+          "id": "freud",
+          "title": "The Interpretation of Dreams"
+        }
+      ],
+      "fields": {
+        "freud": "psychology (psychoanalysis)",
+        "shakespeare": "drama"
+      },
+      "ratings": {
+        "surprise": 4,
+        "checkable": 3,
+        "challenge": 3,
+        "reason": "Lear lendings versus Freud on childhood nakedness; Edgar disguise complicates it; the Freud link is thin.",
+        "flags": []
+      }
+    },
+    {
+      "kind": "parallel",
+      "question": "How can a trace too small to feel betray a whole crime?",
+      "idea": "Darwin's sundew bends to a phosphate dose near the one-twenty-millionth of a grain; Porfiry credits a tiny fact to Providence. Both magnify an almost imperceptible trace into a decisive response.",
+      "challenge": "Porfiry's remark recasts the parallel: a cunning mind is caught by a simple trap, not by a physical trace like the phosphate.",
+      "next": "What evidence would remain if Porfiry had no psychological trap?",
+      "id": "b0e4f064aa38f8db",
+      "worlds": [
+        "darwin",
+        "dostoevsky"
+      ],
+      "tokens": 2321228,
+      "sources": [
+        {
+          "unit_id": "5765.521",
+          "world": "darwin",
+          "label": "Insectivorous Plants · ¶522",
+          "quote": "the one-twenty-millionth of a grain"
+        },
+        {
+          "unit_id": "2554.3458",
+          "world": "dostoevsky",
+          "label": "Crime and Punishment · ¶3459",
+          "quote": "I have a little fact even then, Providence sent it me."
+        },
+        {
+          "unit_id": "2554.2055",
+          "world": "dostoevsky",
+          "label": "Crime and Punishment · ¶2056",
+          "quote": "The more cunning a man is, the simpler the trap he must be caught in."
+        }
+      ],
+      "related": [
+        "8ebbd9f66f81400a",
+        "f65e407e3cc264ed"
+      ],
+      "routing": "local",
+      "edited": false,
+      "raw": {
+        "idea": "Darwin's sundew bends to a phosphate dose near the one-twenty-millionth of a grain; Porfiry credits a tiny fact to Providence. Both magnify an almost imperceptible trace into a decisive response.",
+        "challenge": "Porfiry's remark recasts the parallel: a cunning mind is caught by a simple trap, not by a physical trace like the phosphate.",
+        "next": "What evidence would remain if Porfiry had no psychological trap?"
+      },
+      "seconds": 140.4,
+      "read_on": "2026-12-13",
+      "request": 15,
+      "works": [
+        {
+          "id": "darwin",
+          "title": "Darwin · Ten volumes"
+        },
+        {
+          "id": "dostoevsky",
+          "title": "Crime and Punishment"
+        }
+      ],
+      "fields": {
+        "darwin": "natural science (biology)",
+        "dostoevsky": "novel"
+      },
+      "ratings": {
+        "surprise": 4,
+        "checkable": 3,
+        "challenge": 3,
+        "reason": "Sundew phosphate dose versus Porfiry little fact from Providence: shared small-trace theme, partly forced; third line is clever.",
+        "flags": []
+      }
+    },
+    {
+      "kind": "shared question",
+      "question": "Can what has once died return, in Darwin or Dostoevsky?",
+      "idea": "They connect by asking whether a lost thing can come back. Darwin says no: once a species is lost it never reappears as the same form. Sonia reads Lazarus, and the dead man comes out. It breaks at identity. Darwin allows replacement. The epilogue calls it a new life, not Lazarus's old one.",
+      "challenge": "Third scene. A prisoner lies on a plank bed. He feels love and a new life. He does not open the New Testament under his pillow. The ending calls this renewal, not the old man coming back. That makes a return guess less certain.",
+      "next": "What could someone check about the graveclothes to test whether the man who comes out is the same as before?",
+      "id": "2572298fea911a84",
+      "worlds": [
+        "darwin",
+        "dostoevsky"
+      ],
+      "tokens": 2321228,
+      "sources": [
+        {
+          "unit_id": "2009.725",
+          "world": "darwin",
+          "label": "Origin, sixth edition · ¶726",
+          "quote": "We can clearly understand why a species when once lost should never reappear"
+        },
+        {
+          "unit_id": "2554.2597",
+          "world": "dostoevsky",
+          "label": "Crime and Punishment · ¶2598",
+          "quote": "And he that was dead came forth."
+        },
+        {
+          "unit_id": "2554.4027",
+          "world": "dostoevsky",
+          "label": "Crime and Punishment · ¶4028",
+          "quote": "Life had stepped into the place of theory"
+        }
+      ],
+      "related": [
+        "873931133e64d4b3",
+        "d9aba95a26c51572"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Darwin argues that a lost species never reappears; Sonia reads the raising of Lazarus. Both ask whether a buried form can be restored rather than merely replaced.",
+        "challenge": "The epilogue's 'new life' is not Lazarus's identical form; Darwin forbids recurrence, not transformation.",
+        "next": "Does Sonia's faith require a literal miracle or only a changed life?"
+      },
+      "seconds": 140.4,
+      "read_on": "2026-12-13",
+      "request": 15,
+      "works": [
+        {
+          "id": "darwin",
+          "title": "Darwin · Ten volumes"
+        },
+        {
+          "id": "dostoevsky",
+          "title": "Crime and Punishment"
+        }
+      ],
+      "fields": {
+        "darwin": "natural science (biology)",
+        "dostoevsky": "novel"
+      },
+      "ratings": {
+        "surprise": 4,
+        "checkable": 3,
+        "challenge": 3,
+        "reason": "Darwin on extinct species never reappearing versus Sonia reading Lazarus; the shared idea is the model reading.",
+        "flags": [
+          "living-religion-care"
+        ]
+      }
+    },
+    {
+      "kind": "parallel",
+      "question": "Can effects tell us everything about their cause?",
+      "idea": "You asked what links these worlds. Both let what we can see set limits on what we cannot. Herodotus tests Nile theories against heat, animals and winds.\n\nAquinas says effects can show that God is, not what God is. So the same move that proves there is a God also stops us from saying what God is.",
+      "challenge": "But Aquinas says natural reason cannot reach the Trinity. Effects show that God is, not what God is.",
+      "next": "What kind of cause can produce effects that do not resemble it?",
+      "id": "73d56054d046b046",
+      "worlds": [
+        "herodotus",
+        "aquinas"
+      ],
+      "tokens": 1110367,
+      "sources": [
+        {
+          "unit_id": "2707.525",
+          "world": "herodotus",
+          "label": "The History of Herodotus — Volume 1 · ¶526",
+          "quote": "How then should it flow from snow, when it flows from the hottest parts to those which are cooler?"
+        },
+        {
+          "unit_id": "17611.177",
+          "world": "aquinas",
+          "label": "Summa Theologica · Part I · ¶178",
+          "quote": "can be demonstrated from those of His effects which are known to us"
+        },
+        {
+          "unit_id": "17611.2365",
+          "world": "aquinas",
+          "label": "Summa Theologica · Part I · ¶2366",
+          "quote": "It is impossible to attain to the knowledge of the Trinity by natural reason."
+        }
+      ],
+      "related": [
+        "21fd7f8f7dc05334",
+        "01d2929998e8d20f"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Herodotus tests Nile theories against heat, animals and winds; Aquinas argues from known effects to God's existence. Both let effects set limits on hidden causes.",
+        "challenge": "But Aquinas says natural reason cannot reach the Trinity: effects show that God is, not what God is.",
+        "next": "What kind of cause can produce effects that do not resemble it?"
+      },
+      "seconds": 171.1,
+      "read_on": "2026-12-13",
+      "request": 16,
+      "works": [
+        {
+          "id": "herodotus",
+          "title": "Histories · Two volumes"
+        },
+        {
+          "id": "aquinas",
+          "title": "Summa Theologica · Part I"
+        }
+      ],
+      "fields": {
+        "herodotus": "history",
+        "aquinas": "theology / philosophy"
+      },
+      "ratings": {
+        "surprise": 3,
+        "checkable": 3,
+        "challenge": 4,
+        "reason": "Herodotus testing Nile theories versus Aquinas arguing from effects; the Trinity challenge is a real limit.",
+        "flags": [
+          "living-religion-care"
+        ]
+      }
+    },
+    {
+      "kind": "reversal",
+      "question": "Can an experiment find the oldest people?",
+      "idea": "You asked where the link breaks. In both, people try to read a beginning from a small trace. Herodotus says two children said bekos. Since that meant bread in Phrygian, Egypt was called younger.\n\nAquinas says the world's beginning is not proved that way. We hold it by faith. The break: a word can point to a people, not to creation.",
+      "challenge": "The 'both read origins from traces' part fails. Aquinas says nothing except God can be eternal. A first word ranks nations. It cannot show how the world began.",
+      "next": "What can a first word prove about a first beginning?",
+      "id": "d2894859cf411a45",
+      "worlds": [
+        "herodotus",
+        "aquinas"
+      ],
+      "tokens": 1110367,
+      "sources": [
+        {
+          "unit_id": "2707.503",
+          "world": "herodotus",
+          "label": "The History of Herodotus — Volume 1 · ¶504",
+          "quote": "both the children fell before him in entreaty and uttered the word bekos"
+        },
+        {
+          "unit_id": "17611.3313",
+          "world": "aquinas",
+          "label": "Summa Theologica · Part I · ¶3314",
+          "quote": "By faith alone do we hold, and by no demonstration can it be proved"
+        },
+        {
+          "unit_id": "17611.3289",
+          "world": "aquinas",
+          "label": "Summa Theologica · Part I · ¶3290",
+          "quote": "Nothing except God can be eternal."
+        }
+      ],
+      "related": [
+        "21fd7f8f7dc05334",
+        "7feef0d5e784188b"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Psammetichos isolates children to hear the first word; Aquinas denies reason can prove the world began. Both probe origins by what is left behind.",
+        "challenge": "Yet 'Nothing except God can be eternal' blocks a natural first moment: the test ranks nations, not creation.",
+        "next": "What can a first word prove about a first beginning?"
+      },
+      "seconds": 171.1,
+      "read_on": "2026-12-13",
+      "request": 16,
+      "works": [
+        {
+          "id": "herodotus",
+          "title": "Histories · Two volumes"
+        },
+        {
+          "id": "aquinas",
+          "title": "Summa Theologica · Part I"
+        }
+      ],
+      "fields": {
+        "herodotus": "history",
+        "aquinas": "theology / philosophy"
+      },
+      "ratings": {
+        "surprise": 4,
+        "checkable": 3,
+        "challenge": 3,
+        "reason": "Psammetichos language experiment versus Aquinas on proving a first moment; the link is the model reading.",
+        "flags": [
+          "famous-story",
+          "living-religion-care"
+        ]
+      }
+    },
+    {
+      "kind": "exception",
+      "question": "What does it mean when a discarded gift comes back?",
+      "idea": "You asked what links these worlds. In both, a return can change what a gift means. Polycrates throws his ring into the sea. A fish brings it back.\n\nAquinas says a gift is properly an unreturnable giving. So the ring's return is not a happy sign. Amasis then breaks guest-friendship.",
+      "challenge": "Amasis breaks guest-friendship after the ring returns. He reads it as a warning that Polycrates is doomed, not as acceptance.",
+      "next": "Can a gift be rejected by the one who receives it?",
+      "id": "694e7a7e34a95a9a",
+      "worlds": [
+        "herodotus",
+        "aquinas"
+      ],
+      "tokens": 1110367,
+      "sources": [
+        {
+          "unit_id": "2707.916",
+          "world": "herodotus",
+          "label": "The History of Herodotus — Volume 1 · ¶917",
+          "quote": "the servants as they were cutting up the fish found in its belly the signet-ring of Polycrates"
+        },
+        {
+          "unit_id": "17611.2665",
+          "world": "aquinas",
+          "label": "Summa Theologica · Part I · ¶2666",
+          "quote": "a gift is properly an unreturnable giving"
+        },
+        {
+          "unit_id": "2707.917",
+          "world": "herodotus",
+          "label": "The History of Herodotus — Volume 1 · ¶918",
+          "quote": "he broke off the guest-friendship"
+        }
+      ],
+      "related": [
+        "21fd7f8f7dc05334",
+        "01d2929998e8d20f"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Polycrates throws his ring into the sea to escape envy; a fish returns it. Aquinas defines gift as 'unreturnable giving,' so return is ominous.",
+        "challenge": "Amasis then breaks guest-friendship: the ring's return is not acceptance but a warning that the bond is doomed.",
+        "next": "Can a gift be rejected by the one who receives it?"
+      },
+      "seconds": 171.1,
+      "read_on": "2026-12-13",
+      "request": 16,
+      "works": [
+        {
+          "id": "herodotus",
+          "title": "Histories · Two volumes"
+        },
+        {
+          "id": "aquinas",
+          "title": "Summa Theologica · Part I"
+        }
+      ],
+      "fields": {
+        "herodotus": "history",
+        "aquinas": "theology / philosophy"
+      },
+      "ratings": {
+        "surprise": 5,
+        "checkable": 4,
+        "challenge": 4,
+        "reason": "Polycrates returned ring versus Aquinas gift as unreturnable giving: unexpected and well supported.",
+        "flags": [
+          "living-religion-care"
+        ]
+      }
+    },
+    {
+      "kind": "shared question",
+      "question": "How can a message reach a mind without a voice?",
+      "idea": "You asked what links these worlds. In both, a message works only when someone can receive it. Harpagos hides a paper in a hare. Cyrus must open it alone and read it.\n\nAquinas says an angel speaks by making its thought known to another. The break: the hare carries words. It cannot open Cyrus's mind.",
+      "challenge": "Aquinas limits this. God alone can know the thoughts of hearts. The hare carries a letter, not Cyrus's mind.",
+      "next": "What makes a hidden message readable to its intended reader?",
+      "id": "1c6b4ea02c68003c",
+      "worlds": [
+        "herodotus",
+        "aquinas"
+      ],
+      "tokens": 1110367,
+      "sources": [
+        {
+          "unit_id": "2707.168",
+          "world": "herodotus",
+          "label": "The History of Herodotus — Volume 1 · ¶169",
+          "quote": "he made ready a hare, and having cut open its belly"
+        },
+        {
+          "unit_id": "17611.7095",
+          "world": "aquinas",
+          "label": "Summa Theologica · Part I · ¶7096",
+          "quote": "to speak to another only means to make known the mental concept to another"
+        },
+        {
+          "unit_id": "17611.3900",
+          "world": "aquinas",
+          "label": "Summa Theologica · Part I · ¶3901",
+          "quote": "God alone can know the thoughts of hearts and affections of wills"
+        }
+      ],
+      "related": [
+        "01d2929998e8d20f",
+        "7feef0d5e784188b"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Harpagos hides a letter in a hare for Cyrus; Aquinas says angelic speech is simply making a mental concept known to another. Both need a receiver.",
+        "challenge": "But 'God alone can know the thoughts of hearts' limits this: the hare can carry a letter, not open Cyrus's mind.",
+        "next": "What makes a hidden message readable to its intended reader?"
+      },
+      "seconds": 171.1,
+      "read_on": "2026-12-13",
+      "request": 16,
+      "works": [
+        {
+          "id": "herodotus",
+          "title": "Histories · Two volumes"
+        },
+        {
+          "id": "aquinas",
+          "title": "Summa Theologica · Part I"
+        }
+      ],
+      "fields": {
+        "herodotus": "history",
+        "aquinas": "theology / philosophy"
+      },
+      "ratings": {
+        "surprise": 4,
+        "checkable": 3,
+        "challenge": 3,
+        "reason": "Hare carrying a letter versus Aquinas angelic speech; challenge on thoughts of hearts is relevant.",
+        "flags": [
+          "living-religion-care"
+        ]
+      }
+    },
+    {
+      "kind": "parallel",
+      "question": "What makes a veteran drop dinner and a citizen love his town?",
+      "idea": "Both show repetition turning action into something quick and natural. The veteran drops his dinner at “Attention!” because drill still moves him. The New Englander learns government by doing small town tasks.\n\nBut James says one slip can undo many turns, so that civic habit is not safe by itself.",
+      "challenge": "The weak part is calling civic habit steady. James warns one lapse undoes many turns, so town practice needs constant guard.",
+      "next": "After the shout makes you drop your mutton, what would you notice before picking it up?",
+      "id": "858608594098e0aa",
+      "worlds": [
+        "james",
+        "tocqueville"
+      ],
+      "tokens": 968342,
+      "sources": [
+        {
+          "unit_id": "57628.526",
+          "world": "james",
+          "label": "The Principles of Psychology, Volume 1 (of 2) · ¶527",
+          "quote": "whereupon the man instantly brought his hands down, and lost his mutton and potatoes"
+        },
+        {
+          "unit_id": "815.263",
+          "world": "tocqueville",
+          "label": "Democracy in America · Vol. I · ¶264",
+          "quote": "he practises the art of government in the small sphere within his reach"
+        },
+        {
+          "unit_id": "57628.532",
+          "world": "james",
+          "label": "The Principles of Psychology, Volume 1 (of 2) · ¶533",
+          "quote": "Never suffer an exception to occur till the new habit is securely rooted in your life"
+        }
+      ],
+      "related": [
+        "4f3984072b8879a6",
+        "0e3197b3dae8a01c"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Both James's drilled soldier and Tocqueville's New Englander act from paths worn by repetition: the shout releases old motion, local office turns political feeling into habit. Repetition does not just conserve; it makes the act feel natural and immediate.",
+        "challenge": "James then warns that a single lapse undoes many turns, so Tocqueville's cheerful civic habit is not self-sustaining; it needs constant guard.",
+        "next": "If habits must be guarded, what happens to Tocqueville's democracy when its citizens stop practicing?"
+      },
+      "seconds": 109.9,
+      "read_on": "2026-12-13",
+      "request": 17,
+      "works": [
+        {
+          "id": "james",
+          "title": "The Principles of Psychology"
+        },
+        {
+          "id": "tocqueville",
+          "title": "Democracy in America · Vol. I"
+        }
+      ],
+      "fields": {
+        "james": "psychology",
+        "tocqueville": "political science / history"
+      },
+      "ratings": {
+        "surprise": 4,
+        "checkable": 4,
+        "challenge": 4,
+        "reason": "James habit and the drilled veteran versus Tocqueville township habit; James never suffer an exception is much quoted.",
+        "flags": [
+          "famous-passage"
+        ]
+      }
+    },
+    {
+      "kind": "reversal",
+      "question": "Why can a majority make you stop noticing alternatives?",
+      "idea": "The link is selection. James says your world is what you notice.\n\nTocqueville says the American majority raises barriers to opinion. People who speak against it get shunned until they go quiet. That connects a mind picking to a crowd picking. It breaks when James says you can pull your attention back by will, while Tocqueville shows a crowd can make that pull very hard.",
+      "challenge": "The 'by will' part would fail. James says we can pull wandering attention back. Tocqueville's author yields after daily attacks. The excerpts do not show whether will or pressure won.",
+      "next": "What would you decide to say if the majority shunned you?",
+      "id": "cf0028a970cba24c",
+      "worlds": [
+        "james",
+        "tocqueville"
+      ],
+      "tokens": 968342,
+      "sources": [
+        {
+          "unit_id": "57628.1531",
+          "world": "james",
+          "label": "The Principles of Psychology, Volume 1 (of 2) · ¶1532",
+          "quote": "My experience is what I agree to attend to."
+        },
+        {
+          "unit_id": "815.1063",
+          "world": "tocqueville",
+          "label": "Democracy in America · Vol. I · ¶1064",
+          "quote": "so little true independence of mind and freedom of discussion"
+        },
+        {
+          "unit_id": "57628.1604",
+          "world": "james",
+          "label": "The Principles of Psychology, Volume 1 (of 2) · ¶1605",
+          "quote": "the faculty of voluntarily bringing back a wandering attention, over and over again"
+        }
+      ],
+      "related": [
+        "588abd021e894594",
+        "0e3197b3dae8a01c"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "James treats consciousness as a selecting sculptor: what we notice becomes our world. Tocqueville sees the American majority doing the same socially, punishing dissent until it drops from view. Selection is shared, but its driver shifts from brain to crowd.",
+        "challenge": "But James says we can voluntarily bring a wandering attention back. That makes Tocqueville's silence a failure of effort, not a closed mind.",
+        "next": "When does social pressure make attention impossible rather than merely difficult?"
+      },
+      "seconds": 109.9,
+      "read_on": "2026-12-13",
+      "request": 17,
+      "works": [
+        {
+          "id": "james",
+          "title": "The Principles of Psychology"
+        },
+        {
+          "id": "tocqueville",
+          "title": "Democracy in America · Vol. I"
+        }
+      ],
+      "fields": {
+        "james": "psychology",
+        "tocqueville": "political science / history"
+      },
+      "ratings": {
+        "surprise": 4,
+        "checkable": 3,
+        "challenge": 3,
+        "reason": "James experience is what I agree to attend to versus Tocqueville on majority and independence; mapping to a social driver is the model reading.",
+        "flags": []
+      }
+    },
+    {
+      "kind": "disagreement",
+      "question": "What do a writing hand and a nullifying state share?",
+      "idea": "The link is a split. James describes Lucie's hand writing answers while she talks with someone else. The hand writes 'someone other than Lucie.'\n\nTocqueville describes South Carolina's meeting canceling the federal tax and refusing federal courts, while the Union still says it governs. Both show one person or place giving two answers. It breaks because James describes brain systems, while Tocqueville describes a claim in law.",
+      "challenge": "The 'two answers' link would fail. James later says the split is brain paths not working together. Tocqueville describes a convention's legal decree. The excerpts cannot show these are the same kind of split.",
+      "next": "What would you do if a hand answered while you talked?",
+      "id": "66c389688c473b61",
+      "worlds": [
+        "james",
+        "tocqueville"
+      ],
+      "tokens": 968342,
+      "sources": [
+        {
+          "unit_id": "57628.922",
+          "world": "james",
+          "label": "The Principles of Psychology, Volume 1 (of 2) · ¶923",
+          "quote": "her anæsthetic hand would write simple answers to questions whispered to her"
+        },
+        {
+          "unit_id": "815.1630",
+          "world": "tocqueville",
+          "label": "Democracy in America · Vol. I · ¶1631",
+          "quote": "named a national Convention, to consult upon the extraordinary measures"
+        },
+        {
+          "unit_id": "57628.1448",
+          "world": "james",
+          "label": "The Principles of Psychology, Volume 1 (of 2) · ¶1449",
+          "quote": "organized systems of paths can be thrown out of gear with others"
+        }
+      ],
+      "related": [
+        "0e3197b3dae8a01c",
+        "4f3984072b8879a6"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "James's Lucie has a hand that answers while her talking self ignores it. Tocqueville's South Carolina convention speaks for the state while the Union still claims the same citizens. Each is a split system acting as a second self.",
+        "challenge": "James's later image recasts the split: not two persons but two path-systems thrown out of gear. Nullification then looks less like a rival nation than a dissociated circuit.",
+        "next": "Can a split-off self ever be reunited, or does it only alternate?"
+      },
+      "seconds": 109.9,
+      "read_on": "2026-12-13",
+      "request": 17,
+      "works": [
+        {
+          "id": "james",
+          "title": "The Principles of Psychology"
+        },
+        {
+          "id": "tocqueville",
+          "title": "Democracy in America · Vol. I"
+        }
+      ],
+      "fields": {
+        "james": "psychology",
+        "tocqueville": "political science / history"
+      },
+      "ratings": {
+        "surprise": 5,
+        "checkable": 3,
+        "challenge": 3,
+        "reason": "Automatic writing of James Lucie versus South Carolina nullification as a split system: inventive, the analogy is loose.",
+        "flags": []
+      }
+    },
+    {
+      "kind": "exception",
+      "question": "What links a fevered woman's Latin and a vanished newspaper?",
+      "idea": "The link is something kept. James says forgetting is not always a sickness and can help us think. But a fever made a woman speak Latin she could not read.\n\nTocqueville says America's past lives in newspapers. If one number is missing, the chain breaks. Both need something saved to remember. It breaks because James's memory can come back from inside, while a missing newspaper may be gone for good.",
+      "challenge": "The 'gone for good' part is weak. James's fever case shows a lost memory can return. Tocqueville only says a missing newspaper breaks the chain. The excerpts cannot tell if another copy exists.",
+      "next": "What would you save if your town's past was only in newspapers?",
+      "id": "37024f349f888e3c",
+      "worlds": [
+        "james",
+        "tocqueville"
+      ],
+      "tokens": 968342,
+      "sources": [
+        {
+          "unit_id": "57628.2635",
+          "world": "james",
+          "label": "The Principles of Psychology, Volume 1 (of 2) · ¶2636",
+          "quote": "is thus no malady of memory, but a condition of its health"
+        },
+        {
+          "unit_id": "815.827",
+          "world": "tocqueville",
+          "label": "Democracy in America · Vol. I · ¶828",
+          "quote": "if a number be wanting, the chain of time is broken"
+        },
+        {
+          "unit_id": "57628.2637",
+          "world": "james",
+          "label": "The Principles of Psychology, Volume 1 (of 2) · ¶2638",
+          "quote": "a young woman, who could neither read nor write, was seized with a fever"
+        }
+      ],
+      "related": [
+        "0e3197b3dae8a01c",
+        "b6f29073ad2f9ffb"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "James treats forgetting as selective and healthful; a fever can still unearth buried Latin. Tocqueville finds America's past kept only by newspapers, so a missing number breaks the chain. Both make memory depend on retrievable traces, not storage alone.",
+        "challenge": "The fever case shows forgotten material can return; so Tocqueville's broken chain may hide a past that revives, not one that is gone.",
+        "next": "What would American politics look like if its buried past returned unbidden?"
+      },
+      "seconds": 109.9,
+      "read_on": "2026-12-13",
+      "request": 17,
+      "works": [
+        {
+          "id": "james",
+          "title": "The Principles of Psychology"
+        },
+        {
+          "id": "tocqueville",
+          "title": "Democracy in America · Vol. I"
+        }
+      ],
+      "fields": {
+        "james": "psychology",
+        "tocqueville": "political science / history"
+      },
+      "ratings": {
+        "surprise": 4,
+        "checkable": 3,
+        "challenge": 3,
+        "reason": "Fevered woman Latin versus Tocqueville newspapers as memory chain; supported but loose.",
+        "flags": []
+      }
+    },
+    {
+      "kind": "shared question",
+      "question": "Is a word in the mind like an image in a dark room?",
+      "idea": "They both use an inside picture. Leonardo: light goes through a tiny hole into a dark room. The wall shows the scene upside down and small. Aquinas: when you understand, a thought forms inside you. It stays like a word in your heart.\n\nBut Leonardo's hole does not make the picture. He says the images are already all over the wall. Aquinas says the word comes from the mind. That is where it breaks.",
+      "challenge": "The last Leonardo lines say the image is everywhere and in each part. So 'the hole does not make it' may fail: the wall already holds all images.",
+      "next": "What would you look for on the paper after moving the tiny hole?",
+      "id": "7feef0d5e784188b",
+      "worlds": [
+        "leonardo",
+        "aquinas"
+      ],
+      "tokens": 1062856,
+      "sources": [
+        {
+          "unit_id": "4998.312",
+          "world": "leonardo",
+          "label": "The Notebooks of Leonardo Da Vinci — Volume 1 · ¶313",
+          "quote": "you will see all the objects on the paper in their proper forms and colours, but much smaller"
+        },
+        {
+          "unit_id": "17611.2063",
+          "world": "aquinas",
+          "label": "Summa Theologica · Part I · ¶2064",
+          "quote": "whenever we understand, by the very fact of understanding there proceeds something within us"
+        },
+        {
+          "unit_id": "4998.308",
+          "world": "leonardo",
+          "label": "The Notebooks of Leonardo Da Vinci — Volume 1 · ¶309",
+          "quote": "all everywhere on this wall and all in each minutest part"
+        }
+      ],
+      "related": [
+        "cc1fb9e5222a8515",
+        "01d2929998e8d20f"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Leonardo's camera obscura makes images cross in the eye; Aquinas's Word proceeds within the speaker as a conception. Both are interior likenesses, but Leonardo says images already fill every part of the wall.",
+        "challenge": "The third passage turns the hole into a selector, not a begetter: since the image is everywhere already, the Word analogy breaks at production, not at interiority.",
+        "next": "Does the dark room ever generate an image, or only filter one?"
+      },
+      "seconds": 144.5,
+      "read_on": "2026-12-13",
+      "request": 18,
+      "works": [
+        {
+          "id": "leonardo",
+          "title": "Notebooks · Two volumes"
+        },
+        {
+          "id": "aquinas",
+          "title": "Summa Theologica · Part I"
+        }
+      ],
+      "fields": {
+        "leonardo": "art, engineering and notebooks",
+        "aquinas": "theology / philosophy"
+      },
+      "ratings": {
+        "surprise": 4,
+        "checkable": 3,
+        "challenge": 3,
+        "reason": "Leonardo camera obscura image everywhere on the wall versus Aquinas Word proceeding within the mind; analogy is the model reading, the quotes support both halves.",
+        "flags": [
+          "living-religion-care (Word, Trinity)"
+        ]
+      }
+    },
+    {
+      "kind": "parallel",
+      "question": "If you halve a stick every day, does the halving ever end?",
+      "idea": "The link is endless splitting with no last piece. Chuang Tzu cuts a foot-long stick in half every day and never reaches an end.\n\nPoincaré's microscope makes two close marks distinct, then slips in a new term D we cannot tell from either. That detail changes the stick: a better tool still leaves a piece we cannot yet separate. The link breaks when we call the endless run a finished whole.",
+      "challenge": "A better tool still leaves a piece apart. The endless run is not a finished whole. Third scene. Aquinas says the infinite is in division, not addition, and a finite line can be called infinite. That makes the guess less certain.",
+      "next": "How would you test the foot-long stick in the first scene to see what remains after a cut?",
+      "id": "199ba2ab7555b343",
+      "worlds": [
+        "zhuangzi",
+        "poincare"
+      ],
+      "tokens": 2787979,
+      "sources": [
+        {
+          "unit_id": "59709.3842",
+          "world": "zhuangzi",
+          "label": "Chuang Tzu · ¶3843",
+          "quote": "every day cut it in half, you will never come to the end of it"
+        },
+        {
+          "unit_id": "39713.383",
+          "world": "poincare",
+          "label": "The Foundations of Science · ¶384",
+          "quote": "incessantly intercalating new terms between the terms already distinguished"
+        },
+        {
+          "unit_id": "17611.490",
+          "world": "aquinas",
+          "label": "Summa Theologica · Part I · ¶491",
+          "quote": "Therefore the infinite is not in the addition of magnitude, but only in division."
+        }
+      ],
+      "related": [
+        "232bb504e73d9ee2",
+        "9f73b44b61b0413a"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Chuang Tzu's stick and Poincaré's intercalated numbers both set an endless task: no last term is reached, yet every step is definite and usable.",
+        "challenge": "Aquinas adds that such endlessness is only potential, never an actual infinite whole; so the halving belongs to matter, not to a mystery.",
+        "next": "Is the mathematical continuum a discovery or a convention made to hide this endlessness?"
+      },
+      "seconds": 190.5,
+      "read_on": "2026-12-13",
+      "request": "shelf",
+      "works": [
+        {
+          "id": "quran",
+          "title": "The Qur’an · Rodwell translation"
+        },
+        {
+          "id": "zhuangzi",
+          "title": "Chuang Tzu"
+        },
+        {
+          "id": "aquinas",
+          "title": "Summa Theologica · Part I"
+        },
+        {
+          "id": "poincare",
+          "title": "The Foundations of Science"
+        },
+        {
+          "id": "hippocrates",
+          "title": "Works of Hippocrates · Vol. I"
+        },
+        {
+          "id": "smith",
+          "title": "The Wealth of Nations"
+        },
+        {
+          "id": "melville",
+          "title": "Moby-Dick"
+        },
+        {
+          "id": "freud",
+          "title": "The Interpretation of Dreams"
+        }
+      ],
+      "fields": {
+        "poincare": "mathematics and philosophy of science",
+        "aquinas": "theology / philosophy",
+        "zhuangzi": "philosophy (Daoism)"
+      },
+      "ratings": {
+        "surprise": 4,
+        "checkable": 3,
+        "challenge": 4,
+        "reason": "Zhuangzi halved stick versus Poincare intercalation with Aquinas infinite only in division: three fields, supported.",
+        "flags": []
+      }
+    },
+    {
+      "kind": "shared question",
+      "question": "Why do we grant a \"right\" to those who stand outside the law?",
+      "idea": "Raskolnikov's article says a great man may have an inner right to break the law. Hobbes says the ruler is not under the law. Both put someone outside the rules.\n\nThen the Athenians tell the Melians the strong do what they can. That is not inner conscience. It is power said out loud. The break is that Raskolnikov's excuse sounds like conscience, while the Athenians just name force.",
+      "challenge": "The Athenians make the break sharp: a man's conscience and a city's fleet can both claim the right to overstep. The article cannot tell us whether Raskolnikov would accept that.",
+      "next": "What would you do if you could step outside the law?",
+      "id": "d674b78b993daddf",
+      "worlds": [
+        "dostoevsky",
+        "hobbes"
+      ],
+      "tokens": 2768448,
+      "sources": [
+        {
+          "unit_id": "2554.1965",
+          "world": "dostoevsky",
+          "label": "Crime and Punishment · ¶1966",
+          "quote": "a right to commit any crime and to transgress the law in any way"
+        },
+        {
+          "unit_id": "3207.1043",
+          "world": "hobbes",
+          "label": "Leviathan · ¶1044",
+          "quote": "is not subject to the Civill Lawes"
+        },
+        {
+          "unit_id": "7142.736",
+          "world": "thucydides",
+          "label": "History of the Peloponnesian War · ¶737",
+          "quote": "the strong do what they can and the weak suffer what they must"
+        }
+      ],
+      "related": [
+        "20055587f79ba5bf",
+        "53be1efc11ff2369"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Raskolnikov argues that extraordinary men may transgress; Hobbes says the sovereign is not subject to civil law. Both locate a right in the law's outside.",
+        "challenge": "Thucydides' Melians show the strong claiming exactly this: what Raskolnikov calls inner conscience looks like the ordinary logic of power.",
+        "next": "Can a state's foreign policy be judged by the same standard as a man's conscience?"
+      },
+      "seconds": 229.6,
+      "read_on": "2026-12-13",
+      "request": "shelf2",
+      "works": [
+        {
+          "id": "plato",
+          "title": "Four dialogues"
+        },
+        {
+          "id": "homer",
+          "title": "The Iliad & The Odyssey"
+        },
+        {
+          "id": "faraday",
+          "title": "Experimental Researches in Electricity · Vol. I"
+        },
+        {
+          "id": "hobbes",
+          "title": "Leviathan"
+        },
+        {
+          "id": "thucydides",
+          "title": "History of the Peloponnesian War"
+        },
+        {
+          "id": "james",
+          "title": "The Principles of Psychology"
+        },
+        {
+          "id": "gita",
+          "title": "Bhagavad Gita"
+        },
+        {
+          "id": "dostoevsky",
+          "title": "Crime and Punishment"
+        }
+      ],
+      "fields": {
+        "hobbes": "political theory",
+        "thucydides": "history",
+        "dostoevsky": "novel"
+      },
+      "ratings": {
+        "surprise": 3,
+        "checkable": 4,
+        "challenge": 4,
+        "reason": "Raskolnikov extraordinary right versus Hobbes sovereign outside civil law with the Melian dialogue; supported, the Melian line is much cited.",
+        "flags": [
+          "famous-passage"
+        ]
+      }
+    },
+    {
+      "kind": "exception",
+      "question": "Can something be active and still invisible to the one it acts on?",
+      "idea": "Faraday saw electricity pass between balls with no light. James saw a hand act while the talking self knew nothing. Both show action without report.\n\nThe hand can open glasses or write a number the mouth denies. So a person can do something and not know it. The break comes with Plato's ring. There invisibility is a power people imagine having, not a blind spot in the mind. The hidden act becomes a test of what someone will do.",
+      "challenge": "Plato's ring makes the hidden act a moral choice, not just a gap in awareness. The excerpts cannot tell us whether Faraday's dark gap and a split mind are alike in any deeper way.",
+      "next": "What would you notice if your hand acted before you did?",
+      "id": "0e3197b3dae8a01c",
+      "worlds": [
+        "faraday",
+        "james"
+      ],
+      "tokens": 2768448,
+      "sources": [
+        {
+          "unit_id": "14986.2100",
+          "world": "faraday",
+          "label": "Experimental Researches in Electricity · Vol. I · ¶2101",
+          "quote": "dark disruptive discharge may occur"
+        },
+        {
+          "unit_id": "57628.848",
+          "world": "james",
+          "label": "The Principles of Psychology, Volume 1 (of 2) · ¶849",
+          "quote": "the total possible consciousness may be split into parts which coexist but mutually ignore each other"
+        },
+        {
+          "unit_id": "1497.974",
+          "world": "plato",
+          "label": "The Republic · ¶975",
+          "quote": "two such magic rings, and the just put on one of them and the unjust the other"
+        }
+      ],
+      "related": [
+        "66c389688c473b61",
+        "cf0028a970cba24c"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Faraday found a \"dark discharge\" that passes without light; James found split-off selves that feel while the primary self denies it. Both show action without report.",
+        "challenge": "Plato's ring makes invisibility a wished-for power, not a limit of observation, so the hidden agent becomes a moral test rather than a blind spot.",
+        "next": "Does wanting to be invisible change what one is, or only what others can know?"
+      },
+      "seconds": 229.6,
+      "read_on": "2026-12-13",
+      "request": "shelf2",
+      "works": [
+        {
+          "id": "plato",
+          "title": "Four dialogues"
+        },
+        {
+          "id": "homer",
+          "title": "The Iliad & The Odyssey"
+        },
+        {
+          "id": "faraday",
+          "title": "Experimental Researches in Electricity · Vol. I"
+        },
+        {
+          "id": "hobbes",
+          "title": "Leviathan"
+        },
+        {
+          "id": "thucydides",
+          "title": "History of the Peloponnesian War"
+        },
+        {
+          "id": "james",
+          "title": "The Principles of Psychology"
+        },
+        {
+          "id": "gita",
+          "title": "Bhagavad Gita"
+        },
+        {
+          "id": "dostoevsky",
+          "title": "Crime and Punishment"
+        }
+      ],
+      "fields": {
+        "james": "psychology",
+        "faraday": "natural science (physics)",
+        "plato": "philosophy"
+      },
+      "ratings": {
+        "surprise": 4,
+        "checkable": 2,
+        "challenge": 2,
+        "reason": "Faraday dark discharge versus James split consciousness with Plato ring; the shared point of acting without being seen is loose.",
+        "flags": []
+      }
+    },
+    {
+      "kind": "reversal",
+      "question": "What happens to truth when words are currency under pressure?",
+      "idea": "Thucydides says war changed what words meant. Hobbes says words are counters for wise men and money for fools. Both treat meaning as something people pass around, not a private thing.\n\nJames adds a strange case. A sentence can have no meaning and still pass if the grammar sounds right. The break is that Thucydides shows meaning twisted by fear and faction, while James shows it held up by form alone. Those are not the same kind of trust.",
+      "challenge": "James complicates the first two: a word can feel right because it fits the sentence, even when it means nothing. The excerpts cannot tell us whether that is comfort or corruption.",
+      "next": "What makes a word mean something, not just fit?",
+      "id": "20055587f79ba5bf",
+      "worlds": [
+        "thucydides",
+        "hobbes"
+      ],
+      "tokens": 2768448,
+      "sources": [
+        {
+          "unit_id": "7142.387",
+          "world": "thucydides",
+          "label": "History of the Peloponnesian War · ¶388",
+          "quote": "Words had to change their ordinary meaning and to take that which was now given them"
+        },
+        {
+          "unit_id": "3207.151",
+          "world": "hobbes",
+          "label": "Leviathan · ¶152",
+          "quote": "words are wise mens counters, they do but reckon by them: but they are the mony of fooles"
+        },
+        {
+          "unit_id": "57628.1000",
+          "world": "james",
+          "label": "The Principles of Psychology, Volume 1 (of 2) · ¶1001",
+          "quote": "sentences with absolutely no meaning may be uttered in good faith and pass unchallenged"
+        }
+      ],
+      "related": [
+        "d674b78b993daddf",
+        "53be1efc11ff2369"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Thucydides saw words revalued in Corcyra; Hobbes called words counters; James notes meaningless sentences pass unchallenged. Each treats meaning as a social currency, not a private essence.",
+        "challenge": "James reverses the first two: Thucydides' change of meaning need not be corruption at all, for sense can be carried by grammar alone without any meaning behind it.",
+        "next": "What keeps a word's meaning trustworthy rather than merely accepted?"
+      },
+      "seconds": 229.6,
+      "read_on": "2026-12-13",
+      "request": "shelf2",
+      "works": [
+        {
+          "id": "plato",
+          "title": "Four dialogues"
+        },
+        {
+          "id": "homer",
+          "title": "The Iliad & The Odyssey"
+        },
+        {
+          "id": "faraday",
+          "title": "Experimental Researches in Electricity · Vol. I"
+        },
+        {
+          "id": "hobbes",
+          "title": "Leviathan"
+        },
+        {
+          "id": "thucydides",
+          "title": "History of the Peloponnesian War"
+        },
+        {
+          "id": "james",
+          "title": "The Principles of Psychology"
+        },
+        {
+          "id": "gita",
+          "title": "Bhagavad Gita"
+        },
+        {
+          "id": "dostoevsky",
+          "title": "Crime and Punishment"
+        }
+      ],
+      "fields": {
+        "hobbes": "political theory",
+        "james": "psychology",
+        "thucydides": "history"
+      },
+      "ratings": {
+        "surprise": 3,
+        "checkable": 4,
+        "challenge": 3,
+        "reason": "Thucydides Corcyra changed words versus Hobbes words as counters and James meaningless sentences; the Thucydides and Hobbes lines are classics.",
+        "flags": [
+          "famous-passage"
+        ]
+      }
+    },
+    {
+      "kind": "disagreement",
+      "question": "Is duty a station assigned to us, or one we choose?",
+      "idea": "Krishna tells Arjuna to do his own work, even badly, rather than another's work well. Hector says his soul drives him to war. Both treat duty as a place you must stand.\n\nDostoevsky says pain comes with a large mind and a deep heart. So duty may not be a resting place. It may be a weight. Hector sounds eager, while the counsel to Arjuna sounds like a way to carry sorrow.",
+      "challenge": "Dostoevsky does not mention duty. The excerpts cannot tell us whether Hector or Arjuna would call their burden suffering, so the link between duty and pain stays a guess.",
+      "next": "What would you do if your own work felt like a weight?",
+      "id": "a4b0e55ccb3ffb4a",
+      "worlds": [
+        "gita",
+        "homer"
+      ],
+      "tokens": 2768448,
+      "sources": [
+        {
+          "unit_id": "2388.287",
+          "world": "gita",
+          "label": "Bhagavad Gita · ¶288",
+          "quote": "Better thine own work is, though done with fault, Than doing others' work, ev'n excellently."
+        },
+        {
+          "unit_id": "6130.548",
+          "world": "homer",
+          "label": "The Iliad · ¶549",
+          "quote": "My soul impels me to the embattled plains! Let me be foremost to defend the throne"
+        },
+        {
+          "unit_id": "2554.2007",
+          "world": "dostoevsky",
+          "label": "Crime and Punishment · ¶2008",
+          "quote": "Pain and suffering are always inevitable for a large intelligence and a deep heart."
+        }
+      ],
+      "related": [
+        "588abd021e894594",
+        "4f3984072b8879a6"
+      ],
+      "routing": "local",
+      "edited": true,
+      "raw": {
+        "idea": "Krishna tells Arjuna to do his own work even faultily; Hector says his soul drives him to battle. Both treat duty as a place one must occupy, though one is a counselled station and the other a martial impulse.",
+        "challenge": "Dostoevsky changes the reading: duty is not a resting-place but a source of suffering; Hector's exultation and Arjuna's counsel both look like ways of bearing a pain that intelligence cannot avoid.",
+        "next": "Can one desert a station without knowing it?"
+      },
+      "seconds": 229.6,
+      "read_on": "2026-12-13",
+      "request": "shelf2",
+      "works": [
+        {
+          "id": "plato",
+          "title": "Four dialogues"
+        },
+        {
+          "id": "homer",
+          "title": "The Iliad & The Odyssey"
+        },
+        {
+          "id": "faraday",
+          "title": "Experimental Researches in Electricity · Vol. I"
+        },
+        {
+          "id": "hobbes",
+          "title": "Leviathan"
+        },
+        {
+          "id": "thucydides",
+          "title": "History of the Peloponnesian War"
+        },
+        {
+          "id": "james",
+          "title": "The Principles of Psychology"
+        },
+        {
+          "id": "gita",
+          "title": "Bhagavad Gita"
+        },
+        {
+          "id": "dostoevsky",
+          "title": "Crime and Punishment"
+        }
+      ],
+      "fields": {
+        "gita": "scripture (Hindu tradition)",
+        "homer": "epic (Greek)",
+        "dostoevsky": "novel"
+      },
+      "ratings": {
+        "surprise": 3,
+        "checkable": 3,
+        "challenge": 3,
+        "reason": "Gita own duty and Hector soul impelling to battle with Dostoevsky suffering; challenge shifts the question rather than testing it.",
+        "flags": [
+          "living-religion-care (Gita)",
+          "translator-wording (Arnold verse)"
+        ]
+      }
+    }
+  ],
+  "entries": {}
+}

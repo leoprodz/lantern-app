@@ -1,0 +1,30 @@
+Lantern
+Copyright (c) 2026 Lantern contributors. Licensed under the MIT License (see LICENSE).
+
+The MIT License covers the Lantern source code only. It does not cover the
+texts that Lantern reads. Those keep their own status, described below.
+
+Texts
+- The Bible, King James Version, Project Gutenberg ebook 10
+  https://www.gutenberg.org/ebooks/10
+- The Federalist Papers, Project Gutenberg ebook 18
+  https://www.gutenberg.org/ebooks/18
+- Project Gutenberg permission and licensing guidance:
+  https://www.gutenberg.org/policy/permission.html
+- Other editions named in docs/product/methods.md (for example works by
+  Arthur Conan Doyle and Charles Darwin) come from Project Gutenberg and are
+  listed there with their ebook numbers.
+These editions are marked public domain in the United States. That status can
+differ by country. See CORPUS_RIGHTS.md. The repository itself contains no
+corpus text; the test suite uses a small synthetic fixture.
+
+Models
+- Savant (subq-savant-1.4) and Snap (subq-snap-1.3) are language models and
+  decision models provided by SubQ through the SubQ API. Lantern calls them
+  over the network with the operator's own API key. No SubQ code or model
+  weights are included here. Savant and Snap are products of SubQ and are used
+  under SubQ's own terms of service.
+
+Third-party software
+- Python packages certifi, FastAPI, PyYAML, Uvicorn and pytest are installed
+  separately, each under its own license. See uv.lock for exact versions.

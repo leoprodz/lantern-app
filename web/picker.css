@@ -1,0 +1,81 @@
+/* Two worlds, one quiet collision surface. Loaded before app.css. */
+#worldPicker {
+  display: grid;
+  gap: 18px;
+  margin: 2px 0 18px;
+  color: var(--ink-primary, #f1eee8);
+}
+
+.world-picker__heading { display: grid; gap: 5px; }
+.world-picker__title { font: 26px/1.2 var(--font-serif, Georgia, serif); color: var(--ink-display, #f6f2e9); }
+.world-picker__subtitle { max-width: 650px; color: var(--ink-secondary, #aaa39b); font: 14px/1.5 system-ui, sans-serif; }
+.world-picker__controls { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.world-picker__count { color: var(--ink-meta, #8d8982); font: 12px/1.4 system-ui, sans-serif; letter-spacing: .04em; text-transform: uppercase; }
+.world-picker__shuffle,.world-picker__clear,.world-picker__filter { border: 0; color: var(--amber-core, #ffb55c); background: transparent; font: 13px/1.35 system-ui, sans-serif; cursor: pointer; }
+.world-picker__shuffle { border-bottom: 1px solid var(--amber-mid, #9f6f37); padding: 3px 0; }
+.world-picker__shuffle:hover,.world-picker__clear:hover { color: var(--ink-display, #f6f2e9); }
+.world-picker__slots { display: grid; grid-template-columns: minmax(0,1fr) 24px minmax(0,1fr); align-items: start; gap: 12px; }
+.world-picker__collision { align-self: center; justify-self: center; color: var(--amber-core, #ffb55c); font: 29px/1 var(--font-serif, Georgia, serif); }
+.world-picker__slot { display: grid; min-width: 0; gap: 9px; border: 1px solid var(--border-ring, #493b2d); border-radius: 9px; padding: 14px; background: rgba(27, 25, 22, .78); }
+.world-picker__slot:focus-within { border-color: var(--amber-mid, #9f6f37); box-shadow: 0 0 0 1px rgba(255,181,92,.12); }
+.world-picker__slot-head { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+.world-picker__slot-label { color: var(--amber-core, #ffb55c); font: 600 11px/1.4 system-ui, sans-serif; letter-spacing: .1em; text-transform: uppercase; }
+.world-picker__slot-hint { color: var(--ink-meta, #8d8982); font: 11px/1.4 system-ui, sans-serif; }
+.world-picker__selected { display: flex; align-items: center; width: 100%; min-width: 0; gap: 11px; min-height: 64px; border: 1px solid var(--border-subtle, #302c27); border-radius: 6px; padding: 11px; text-align: left; color: var(--ink-primary, #f1eee8); font: inherit; cursor: pointer; background: #151412; }
+.world-picker__selected:hover { border-color: var(--amber-mid, #9f6f37); }
+.world-picker__number { display: grid; width: 29px; height: 29px; place-items: center; flex: 0 0 auto; border: 1px solid var(--amber-mid, #9f6f37); border-radius: 50%; color: var(--amber-core, #ffb55c); font: 11px/1 system-ui, sans-serif; }
+.world-picker__selected-details { display: grid; min-width: 0; gap: 2px; }
+.world-picker__selected-title { overflow: hidden; color: var(--ink-primary, #f1eee8); font: 18px/1.2 var(--font-serif, Georgia, serif); text-overflow: ellipsis; white-space: nowrap; }
+.world-picker__selected-author { overflow: hidden; color: var(--ink-secondary, #aaa39b); font: 12px/1.35 system-ui, sans-serif; text-overflow: ellipsis; white-space: nowrap; }
+.world-picker__metadata { display: flex; flex-wrap: wrap; gap: 5px 10px; margin-top: 4px; color: var(--ink-meta, #8d8982); font: 11px/1.35 system-ui, sans-serif; }
+.world-picker__category { color: var(--copper, #b27641); }
+.world-picker__change { flex: 0 0 auto; margin-left: auto; color: var(--amber-core, #ffb55c); font: 11px/1.3 system-ui, sans-serif; }
+.world-picker__toolbar { display: flex; gap: 7px; min-width: 0; }
+.world-picker__search { min-width: 0; width: 100%; border: 1px solid var(--border-ring, #493b2d); border-radius: 5px; padding: 8px 10px; color: var(--ink-primary, #f1eee8); background: #11100f; font: 13px/1.3 system-ui, sans-serif; }
+.world-picker__search:focus { outline: 1px solid var(--amber-core, #ffb55c); outline-offset: -1px; }
+.world-picker__clear { padding: 0 2px; color: var(--ink-meta, #8d8982); font-size: 12px; }
+.world-picker__filters { display: flex; gap: 6px; overflow-x: auto; padding: 1px 0 3px; scrollbar-width: thin; }
+.world-picker__filter { flex: 0 0 auto; border: 1px solid var(--border-subtle, #302c27); border-radius: 999px; padding: 4px 8px; color: var(--ink-meta, #8d8982); font-size: 11px; }
+.world-picker__filter:hover,.world-picker__filter.is-active { border-color: var(--amber-mid, #9f6f37); color: var(--amber-core, #ffb55c); background: rgba(255,181,92,.07); }
+.world-picker__results { display: grid; max-height: 272px; overflow-y: auto; gap: 5px; padding-right: 2px; scrollbar-color: var(--border-ring, #493b2d) transparent; }
+.world-picker__result { display: grid; min-width: 0; gap: 2px; border: 1px solid transparent; border-radius: 5px; padding: 8px 9px; text-align: left; color: var(--ink-primary, #f1eee8); background: transparent; cursor: pointer; }
+.world-picker__result:hover,.world-picker__result:focus-visible { border-color: var(--amber-mid, #9f6f37); background: rgba(255,181,92,.08); outline: none; }
+.world-picker__result-title { overflow: hidden; font: 16px/1.2 var(--font-serif, Georgia, serif); text-overflow: ellipsis; white-space: nowrap; }
+.world-picker__result-author { overflow: hidden; color: var(--ink-secondary, #aaa39b); font: 12px/1.3 system-ui, sans-serif; text-overflow: ellipsis; white-space: nowrap; }
+.world-picker__result-about { display: -webkit-box; overflow: hidden; color: var(--ink-secondary, #aaa39b); font: 11px/1.35 system-ui, sans-serif; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
+.world-picker__result-meta,.world-picker__result-count { color: var(--ink-meta, #8d8982); font: 10px/1.35 system-ui, sans-serif; letter-spacing: .02em; }
+.world-picker__result-count { padding: 7px 9px 2px; }
+.world-picker__no-results { display: grid; gap: 3px; padding: 13px 9px; color: var(--ink-secondary, #aaa39b); font: 12px/1.4 system-ui, sans-serif; }
+.world-picker__no-results strong { color: var(--ink-primary, #f1eee8); font: 16px/1.2 var(--font-serif, Georgia, serif); }
+.world-picker__footer { display: flex; align-items: center; gap: 7px; color: var(--ink-secondary, #aaa39b); font: 12px/1.4 system-ui, sans-serif; }
+.world-picker__ready-dot { color: var(--amber-core, #ffb55c); font-size: 8px; }
+
+@media (max-width: 680px) {
+  #worldPicker { gap: 14px; }
+  .world-picker__title { font-size: 23px; }
+  .world-picker__controls { align-items: flex-start; flex-direction: column; gap: 6px; }
+  .world-picker__slots { grid-template-columns: minmax(0,1fr); gap: 10px; }
+  .world-picker__collision { height: 5px; font-size: 22px; line-height: .6; }
+  .world-picker__slot { padding: 12px; }
+  .world-picker__selected-title { font-size: 17px; }
+  .world-picker__results { max-height: 228px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .world-picker__slot,.world-picker__result { transition: none; }
+}
+
+#worldPicker { container-type: inline-size; }
+#worldPicker .world-picker__selected-title,
+#worldPicker .world-picker__selected-author,
+#worldPicker .world-picker__result-title {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+#worldPicker .world-picker__search { font-size: 16px; }
+#worldPicker .world-picker__filter { min-height: 34px; }
+@container (max-width: 590px) {
+  .world-picker__slots { grid-template-columns: minmax(0, 1fr); }
+  .world-picker__collision { display: none; }
+  .world-picker__slot { padding: 0; border: none; }
+}

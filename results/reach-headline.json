@@ -1,0 +1,13 @@
+{
+ "connections_measured": 79,
+ "outside_top10_both": 56,
+ "outside_top10_keyword": 64,
+ "outside_top10_meaning": 63,
+ "partner_in_some_top10": 23,
+ "median_keyword_rank": 120,
+ "median_meaning_rank": 85,
+ "median_token_distance": 890146,
+ "n_with_token_distance": 79,
+ "definition": "Full-read set = unique connections from whole-work reads (full pair, multi-work, published), each measured by reach_rank.py. Ranks are best of keyword (BM25) and meaning (bge-small-en-v1.5) search, both directions and both query forms.",
+ "source_file": "reach.json"
+}

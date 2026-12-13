@@ -1,0 +1,393 @@
+{
+ "note": "One row per Savant request of the Dec 13 mining run. 'verified' means every quote is an exact substring of its cited passage and the passages come from the requested works. Source: raw request files of the run, not included here.",
+ "rows": [
+  {
+   "request": 1,
+   "works": [
+    "darwin",
+    "quran"
+   ],
+   "model": "subq-savant-1.4",
+   "prompt_tokens": 2342125,
+   "completion_tokens": 8897,
+   "seconds": 207.5,
+   "asked": 5,
+   "returned": 3,
+   "verified": 3,
+   "rejected": {},
+   "finish_reason": "stop",
+   "read_on": "2026-12-13"
+  },
+  {
+   "request": 2,
+   "works": [
+    "shakespeare",
+    "smith"
+   ],
+   "model": "subq-savant-1.4",
+   "prompt_tokens": 2138987,
+   "completion_tokens": 7347,
+   "seconds": 136.3,
+   "asked": 5,
+   "returned": 4,
+   "verified": 4,
+   "rejected": {},
+   "finish_reason": "stop",
+   "read_on": "2026-12-13"
+  },
+  {
+   "request": 3,
+   "works": [
+    "james",
+    "ramayana"
+   ],
+   "model": "subq-savant-1.4",
+   "prompt_tokens": 1349259,
+   "completion_tokens": 10454,
+   "seconds": 139.3,
+   "asked": 4,
+   "returned": 4,
+   "verified": 3,
+   "rejected": {
+    "span mismatch": 1
+   },
+   "finish_reason": "stop",
+   "read_on": "2026-12-13"
+  },
+  {
+   "request": 4,
+   "works": [
+    "bible",
+    "kant"
+   ],
+   "model": "subq-savant-1.4",
+   "prompt_tokens": 1543191,
+   "completion_tokens": 8024,
+   "seconds": 154.3,
+   "asked": 4,
+   "returned": 4,
+   "verified": 3,
+   "rejected": {
+    "span mismatch": 1
+   },
+   "finish_reason": "stop",
+   "read_on": "2026-12-13"
+  },
+  {
+   "request": 5,
+   "works": [
+    "tolstoy",
+    "hippocrates"
+   ],
+   "model": "subq-savant-1.4",
+   "prompt_tokens": 1082013,
+   "completion_tokens": 10884,
+   "seconds": 181.0,
+   "asked": 4,
+   "returned": 4,
+   "verified": 3,
+   "rejected": {
+    "span mismatch": 1
+   },
+   "finish_reason": "stop",
+   "read_on": "2026-12-13"
+  },
+  {
+   "request": 6,
+   "works": [
+    "montaigne",
+    "faraday"
+   ],
+   "model": "subq-savant-1.4",
+   "prompt_tokens": 1026036,
+   "completion_tokens": 4931,
+   "seconds": 79.1,
+   "asked": 4,
+   "returned": 4,
+   "verified": 1,
+   "rejected": {
+    "unknown or repeated passage": 1,
+    "span mismatch": 2
+   },
+   "finish_reason": "stop",
+   "read_on": "2026-12-13"
+  },
+  {
+   "request": 7,
+   "works": [
+    "darwin",
+    "hobbes"
+   ],
+   "model": "subq-savant-1.4",
+   "prompt_tokens": 2322514,
+   "completion_tokens": 8578,
+   "seconds": 164.7,
+   "asked": 4,
+   "returned": 4,
+   "verified": 4,
+   "rejected": {},
+   "finish_reason": "stop",
+   "read_on": "2026-12-13"
+  },
+  {
+   "request": 8,
+   "works": [
+    "aquinas",
+    "melville"
+   ],
+   "model": "subq-savant-1.4",
+   "prompt_tokens": 999817,
+   "completion_tokens": 6606,
+   "seconds": 93.6,
+   "asked": 4,
+   "returned": 3,
+   "verified": 2,
+   "rejected": {
+    "span mismatch": 1
+   },
+   "finish_reason": "stop",
+   "read_on": "2026-12-13"
+  },
+  {
+   "request": 9,
+   "works": [
+    "shakespeare",
+    "zhuangzi"
+   ],
+   "model": "subq-savant-1.4",
+   "prompt_tokens": 1852447,
+   "completion_tokens": 7428,
+   "seconds": 140.9,
+   "asked": 4,
+   "returned": 4,
+   "verified": 3,
+   "rejected": {
+    "span mismatch": 1
+   },
+   "finish_reason": "stop",
+   "read_on": "2026-12-13"
+  },
+  {
+   "request": 10,
+   "works": [
+    "bible",
+    "leonardo"
+   ],
+   "model": "subq-savant-1.4",
+   "prompt_tokens": 1655050,
+   "completion_tokens": 6293,
+   "seconds": 93.3,
+   "asked": 4,
+   "returned": 4,
+   "verified": 2,
+   "rejected": {
+    "span mismatch": 2
+   },
+   "finish_reason": "stop",
+   "read_on": "2026-12-13"
+  },
+  {
+   "request": 11,
+   "works": [
+    "james",
+    "homer"
+   ],
+   "model": "subq-savant-1.4",
+   "prompt_tokens": 1193001,
+   "completion_tokens": 6461,
+   "seconds": 103.3,
+   "asked": 4,
+   "returned": 3,
+   "verified": 2,
+   "rejected": {
+    "span mismatch": 1
+   },
+   "finish_reason": "stop",
+   "read_on": "2026-12-13"
+  },
+  {
+   "request": 12,
+   "works": [
+    "tolstoy",
+    "poincare"
+   ],
+   "model": "subq-savant-1.4",
+   "prompt_tokens": 1077729,
+   "completion_tokens": 5665,
+   "seconds": 72.5,
+   "asked": 4,
+   "returned": 3,
+   "verified": 2,
+   "rejected": {
+    "span mismatch": 1
+   },
+   "finish_reason": "stop",
+   "read_on": "2026-12-13"
+  },
+  {
+   "request": 13,
+   "works": [
+    "montaigne",
+    "ramayana"
+   ],
+   "model": "subq-savant-1.4",
+   "prompt_tokens": 1321432,
+   "completion_tokens": 6471,
+   "seconds": 74.5,
+   "asked": 4,
+   "returned": 3,
+   "verified": 3,
+   "rejected": {},
+   "finish_reason": "stop",
+   "read_on": "2026-12-13"
+  },
+  {
+   "request": 14,
+   "works": [
+    "shakespeare",
+    "freud"
+   ],
+   "model": "subq-savant-1.4",
+   "prompt_tokens": 1942256,
+   "completion_tokens": 9982,
+   "seconds": 183.3,
+   "asked": 4,
+   "returned": 4,
+   "verified": 3,
+   "rejected": {
+    "span mismatch": 1
+   },
+   "finish_reason": "stop",
+   "read_on": "2026-12-13"
+  },
+  {
+   "request": 15,
+   "works": [
+    "darwin",
+    "dostoevsky"
+   ],
+   "model": "subq-savant-1.4",
+   "prompt_tokens": 2321228,
+   "completion_tokens": 8733,
+   "seconds": 140.4,
+   "asked": 4,
+   "returned": 3,
+   "verified": 2,
+   "rejected": {
+    "span mismatch": 1
+   },
+   "finish_reason": "stop",
+   "read_on": "2026-12-13"
+  },
+  {
+   "request": 16,
+   "works": [
+    "herodotus",
+    "aquinas"
+   ],
+   "model": "subq-savant-1.4",
+   "prompt_tokens": 1110367,
+   "completion_tokens": 10458,
+   "seconds": 171.1,
+   "asked": 4,
+   "returned": 4,
+   "verified": 4,
+   "rejected": {},
+   "finish_reason": "stop",
+   "read_on": "2026-12-13"
+  },
+  {
+   "request": 17,
+   "works": [
+    "james",
+    "tocqueville"
+   ],
+   "model": "subq-savant-1.4",
+   "prompt_tokens": 968342,
+   "completion_tokens": 7985,
+   "seconds": 109.9,
+   "asked": 4,
+   "returned": 4,
+   "verified": 4,
+   "rejected": {},
+   "finish_reason": "stop",
+   "read_on": "2026-12-13"
+  },
+  {
+   "request": 18,
+   "works": [
+    "leonardo",
+    "aquinas"
+   ],
+   "model": "subq-savant-1.4",
+   "prompt_tokens": 1062856,
+   "completion_tokens": 11877,
+   "seconds": 144.5,
+   "asked": 4,
+   "returned": 3,
+   "verified": 1,
+   "rejected": {
+    "span mismatch": 2
+   },
+   "finish_reason": "stop",
+   "read_on": "2026-12-13"
+  },
+  {
+   "request": "shelf",
+   "works": [
+    "quran",
+    "zhuangzi",
+    "aquinas",
+    "poincare",
+    "hippocrates",
+    "smith",
+    "melville",
+    "freud"
+   ],
+   "model": "subq-savant-1.4",
+   "prompt_tokens": 2787979,
+   "completion_tokens": 12109,
+   "seconds": 190.5,
+   "asked": 5,
+   "returned": 4,
+   "verified": 1,
+   "rejected": {
+    "span mismatch": 3
+   },
+   "finish_reason": "stop",
+   "read_on": "2026-12-13"
+  },
+  {
+   "request": "shelf2",
+   "works": [
+    "plato",
+    "homer",
+    "faraday",
+    "hobbes",
+    "thucydides",
+    "james",
+    "gita",
+    "dostoevsky"
+   ],
+   "model": "subq-savant-1.4",
+   "prompt_tokens": 2768448,
+   "completion_tokens": 10972,
+   "seconds": 229.6,
+   "asked": 5,
+   "returned": 5,
+   "verified": 4,
+   "rejected": {
+    "span mismatch": 1
+   },
+   "finish_reason": "stop",
+   "read_on": "2026-12-13"
+  }
+ ],
+ "totals": {
+  "requests": 20,
+  "prompt_tokens": 32865077,
+  "completion_tokens": 170155,
+  "returned": 74,
+  "verified": 54
+ }
+}

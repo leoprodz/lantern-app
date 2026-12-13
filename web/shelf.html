@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lantern · Ideas you didn't know to look for</title>
+<meta name="description" content="Lantern reads whole works from different fields in a single pass and brings back the places where they unexpectedly meet, with every line quoted exactly.">
+<meta name="theme-color" content="#141411">
+<link rel="icon" href="data:,">
+<style>/* SHELF_STYLES */</style>
+</head>
+<body>
+<header>
+<a href="/" class="brand" aria-label="Lantern, the shelf"><svg width="30" height="38" viewBox="0 0 32 42" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M11 11V8a5 5 0 0 1 10 0v3M6 15l5-5h10l5 5zM9 16l-2 15h18l-2-15M6 35l2-4h16l2 4z"/><path fill="currentColor" d="M16 28q-5-1 0-9 5 8 0 9"/></svg>Lantern</a>
+<a class="stories" href="/trail">Stories</a>
+</header>
+<main id="main">
+<section class="hero" aria-labelledby="h1">
+<h1 id="h1">Ideas you didn't know to look for.</h1>
+<p class="lede">Lantern reads whole works from different fields in a single pass, millions of words at once, and brings back the places where they unexpectedly meet. Every line is quoted exactly, so you can check it, argue with it and follow it.</p>
+<p class="lede">A chatbot answers the question you bring. Lantern is for the question you don't have yet.</p>
+<figure class="map" id="mapbox" aria-label="Map of ideas" hidden>
+<a class="skip" href="#shelf-title">Skip the map</a>
+<svg id="map" viewBox="-60 36 760 428" role="group" aria-label="Works on a circle, one line for each connection between two works"></svg>
+<p id="maptip" class="maptip" aria-live="polite">&nbsp;</p>
+<figcaption>Each line is a connection found by reading both works whole, in one request. Pick one.</figcaption>
+<p id="depthkey" class="depthkey" hidden>Brighter line = further out of reach of search</p>
+<div id="legend" class="legend"></div>
+</figure>
+</section>
+<section class="shelf" aria-labelledby="shelf-title">
+<h2 id="shelf-title">The shelf</h2>
+<div class="controls">
+<label class="field"><span>Field</span><select id="field"><option value="">All fields</option></select></label>
+<button type="button" id="surprise" class="primary">Surprise me</button>
+<a class="quiet" href="/trail">Stories</a>
+<p id="count" role="status" aria-live="polite"></p>
+</div>
+<div id="cards" aria-busy="true"><p class="note">Loading the shelf.</p></div>
+</section>
+<section class="how" aria-labelledby="how-title">
+<h2 id="how-title">How it works</h2>
+<ol>
+<li>Lantern sends the complete works to one model request. Nothing is pre-searched or summarized.</li>
+<li>The model returns connections with exact quotes.</li>
+<li>Code checks every quote against the source before you see it.</li>
+</ol>
+</section>
+</main>
+<script>/* SHELF_SCRIPT */</script>
+</body>
+</html>

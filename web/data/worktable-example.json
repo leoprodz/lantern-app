@@ -1,0 +1,141 @@
+{
+  "status": "ready",
+  "cards": [
+    {
+      "pairing": "Scattered marks and private aims are read as a larger order that the maker did not intend.",
+      "user_quote": {
+        "quote": "And these appear on such walls confusedly, like the sound of bells in whose jangle you may find any name or word you choose to imagine.",
+        "source": "Your text, characters 3,759 to 3,893",
+        "position_pct": 2.8
+      },
+      "world1_quote": {
+        "unit_id": "100.7840",
+        "work": "shakespeare",
+        "title": "Complete Works",
+        "label": "The Tragedy Of Hamlet, Prince Of Denmark · ¶7841",
+        "quote": "Our thoughts are ours, their ends none of our own.",
+        "position_pct": 19.0
+      },
+      "world2_quote": {
+        "unit_id": "3300.1120",
+        "work": "smith",
+        "title": "The Wealth of Nations",
+        "label": "The Wealth of Nations · ¶1121",
+        "quote": "led by an invisible hand to promote an end which was no part of his intention",
+        "position_pct": 45.3
+      },
+      "breaks": {
+        "unit_id": "100.7616",
+        "work": "shakespeare",
+        "title": "Complete Works",
+        "label": "The Tragedy Of Hamlet, Prince Of Denmark · ¶7617",
+        "quote": "there is nothing either good or bad but thinking makes it so",
+        "position_pct": 18.3
+      },
+      "question": "When your stains resolve into landscapes, who is doing the resolving: the wall, the eye, or the economy you hope is hidden there?",
+      "moves": [
+        "Reverse the test: name a scene first, then find the stain that could support it.",
+        "Scale one blot until it becomes a landscape, then shrink it back to a mark.",
+        "Remove the interpreting eye and describe what the wall still shows."
+      ],
+      "id": "95e6c98ad0b8"
+    },
+    {
+      "pairing": "A reflected or substituted image can outperform the direct object, while estimation attaches to exchange rather than use.",
+      "user_quote": {
+        "quote": "Why are paintings seen more correctly in a mirror than out of it?",
+        "source": "Your text, characters 14,545 to 14,609",
+        "position_pct": 10.7
+      },
+      "world1_quote": {
+        "unit_id": "100.24417",
+        "work": "shakespeare",
+        "title": "Complete Works",
+        "label": "A Midsummer Night’s Dream · ¶24418",
+        "quote": "The best in this kind are but shadows; and the worst are no worse, if imagination amend them.",
+        "position_pct": 60.1
+      },
+      "world2_quote": {
+        "unit_id": "3300.65",
+        "work": "smith",
+        "title": "The Wealth of Nations",
+        "label": "The Wealth of Nations · ¶66",
+        "quote": "A diamond, on the contrary, has scarce any value in use; but a very great quantity of other goods may frequently be had in exchange for it.",
+        "position_pct": 2.8
+      },
+      "breaks": {
+        "unit_id": "100.18077",
+        "work": "shakespeare",
+        "title": "Complete Works",
+        "label": "The Tragedy Of King Lear · ¶18078",
+        "quote": "I have no way, and therefore want no eyes; I stumbled when I saw.",
+        "position_pct": 46.1
+      },
+      "question": "What changes when the mirror is not a corrective but a market that teaches you what your face is worth?",
+      "moves": [
+        "Swap the mirror for a price list and paint the same object twice.",
+        "Keep the reflection and remove the original; note what still persuades.",
+        "Invert use and exchange: make the most useful thing the least wanted."
+      ],
+      "id": "89a199ca48a3"
+    },
+    {
+      "pairing": "A shared body supplies many differentiated roles, so the visible variety of professions is produced by partition rather than by native difference.",
+      "user_quote": {
+        "quote": "for all terrestrial animals resemble each other as to their limbs, that is in their muscles, sinews and bones",
+        "source": "Your text, characters 233 to 341",
+        "position_pct": 0.2
+      },
+      "world1_quote": {
+        "unit_id": "100.3350",
+        "work": "shakespeare",
+        "title": "Complete Works",
+        "label": "As You Like It · ¶3351",
+        "quote": "And one man in his time plays many parts",
+        "position_pct": 8.1
+      },
+      "world2_quote": {
+        "unit_id": "3300.40",
+        "work": "smith",
+        "title": "The Wealth of Nations",
+        "label": "The Wealth of Nations · ¶41",
+        "quote": "is not upon many occasions so much the cause, as the effect of the division of labour",
+        "position_pct": 1.6
+      },
+      "breaks": {
+        "unit_id": "100.3801",
+        "work": "shakespeare",
+        "title": "Complete Works",
+        "label": "As You Like It · ¶3802",
+        "quote": "The fool doth think he is wise, but the wise man knows himself to be a fool.",
+        "position_pct": 9.1
+      },
+      "question": "If the same frame can play all parts, what makes a profession stick to you rather than pass through you?",
+      "moves": [
+        "List every part you play in a day, then cross out those your body alone explains.",
+        "Take one profession and assign it to a different body, keeping only its gestures.",
+        "Remove the division of labour and see which difference of talent survives."
+      ],
+      "id": "65723340ab1d"
+    }
+  ],
+  "dropped": 0,
+  "dropped_reasons": {},
+  "tokens": 2169598,
+  "seconds": 141.7,
+  "works": [
+    {
+      "id": "shakespeare",
+      "title": "Complete Works"
+    },
+    {
+      "id": "smith",
+      "title": "The Wealth of Nations"
+    }
+  ],
+  "note": "Example material: a passage from The Notebooks of Leonardo da Vinci (translated by Jean Paul Richter, 1888, public domain), 25,032 words, read together with the complete works of Shakespeare and Adam Smith's The Wealth of Nations. Your own text works the same way.",
+  "object_a": {
+    "title": "Leonardo da Vinci, Notebooks",
+    "words": 25032
+  }
+}

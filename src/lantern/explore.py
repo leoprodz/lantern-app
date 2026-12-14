@@ -15,7 +15,7 @@ from fastapi import FastAPI, HTTPException
 from fastapi.responses import FileResponse, HTMLResponse
 from pydantic import BaseModel, Field
 
-from . import catalog, detours, ideas, reading_store, saved, shelf
+from . import catalog, detours, ideas, reading_store, saved, shelf, worktable
 from .answer import ask
 from .detours import choose
 from .questions import Question
@@ -436,3 +436,96 @@ def result(key: str):
     if not record:
         raise HTTPException(404, "Reading expired")
     return reading_store.public(record)
+
+
+# ---- Worktable: bring your own material -------------------------------------------------
+worktable_busy = False
+
+
+class WorktableRequest(BaseModel):
+    text: str = Field(max_length=worktable.MAX_CHARS * 2)
+    works: list[str] = Field(min_length=2, max_length=2)
+
+
+def worktable_example():
+    path = ROOT / "data" / "worktable-example.json"
+    return json.loads(path.read_text()) if path.exists() else None
+
+
+@app.get("/worktable", response_class=HTMLResponse)
+def worktable_page():
+    parts = {
+        name: (ROOT / name).read_text()
+        for name in ("worktable.html", "shelf.css", "worktable.css", "worktable.js")
+    }
+    return (
+        parts["worktable.html"]
+        .replace("/* SHELF_STYLES */", parts["shelf.css"] + "\n" + parts["worktable.css"])
+        .replace("/* WORKTABLE_SCRIPT */", parts["worktable.js"])
+    )
+
+
+@app.get("/api/worktable/example")
+def worktable_example_route():
+    return worktable_example() or {}
+
+
+@app.get("/api/worktable/surprise")
+def worktable_surprise(seed: str = ""):
+    seed = seed[:64]
+    if not seed:
+        seed = secrets.token_hex(4)
+    return {"seed": seed, "works": worktable.surprise(seed, CATALOG)}
+
+
+@app.post("/api/worktable")
+def worktable_run(request: WorktableRequest):
+    global worktable_busy
+    if len(set(request.works)) != len(request.works) or not set(request.works) <= set(WORLDS):
+        raise HTTPException(422, "Pick two different works from the shelf.")
+    try:
+        text = worktable.check_input(request.text)
+    except worktable.WorktableError as error:
+        raise HTTPException(422, str(error))
+    if not saved.live_enabled() or billing_tripped:
+        raise HTTPException(
+            503,
+            dict(
+                live=False,
+                message="Live reads are paused right now. Here is the saved example.",
+                example=worktable_example(),
+            ),
+        )
+    tokens = {k: CATALOG[k]["tokens"] for k in request.works}
+    if len(text) // worktable.CHARS_PER_TOKEN + sum(tokens.values()) > worktable.CONTEXT_LIMIT_TOKENS:
+        raise HTTPException(422, "These works and your text may exceed the context window. Pick a shorter work.")
+    now = time.monotonic()
+    with lock:
+        while starts and now - starts[0] >= 86400:
+            starts.popleft()
+        if len(starts) >= LIMIT or worktable_busy or any(j["status"] == "reading" for j in jobs.values()):
+            raise HTTPException(
+                429,
+                dict(live=False, message="Live reads are full right now. Here is the saved example.", example=worktable_example()),
+            )
+        worktable_busy = True
+        starts.append(now)
+    try:
+        try:
+            works = [edition(k) for k in request.works]
+        except (FileNotFoundError, ValueError):
+            raise HTTPException(503, dict(live=False, message="The texts of these works are not installed on this server.", example=worktable_example()))
+        try:
+            return worktable.run(text, works)
+        except worktable.WorktableError as error:
+            raise HTTPException(422, str(error))
+        except Exception as error:
+            if saved.is_billing_failure(error):
+                globals()["billing_tripped"] = True
+                raise HTTPException(
+                    503,
+                    dict(live=False, message="Live reads are paused right now. Here is the saved example.", example=worktable_example()),
+                )
+            raise HTTPException(502, "The reading could not finish. Your text was not stored.")
+    finally:
+        worktable_busy = False

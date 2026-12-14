@@ -149,6 +149,14 @@ The key is read only from the environment or from `.env`, on the server. It is n
 
 `make reach` re-measures the search ranks. It needs the texts and extra packages (`numpy`, `sentence-transformers`). The full set of 79 used mining files that are not in this repository, so this command measures only the discoveries kept in `web/data`.
 
+## Worktable: bring your own material
+
+The worktable is for the pairing only you could make. You paste something of your own (notes, a draft, lyrics, a brief, a scene; 200 to 1,500,000 characters), pick two complete works far from each other (or press "Surprise me" for two large works from two different fields), and Lantern reads all three together in one request. A three-way pairing needs your text and both works in view at the same moment, and nobody knows in advance which page of each will meet, so nothing is cut beforehand.
+
+Each card has: the pairing (one exact quote from your text, one from each world), where it breaks (an exact quote that resists it), the question it leaves you, and three moves you can make yourself. The model does not write your piece or give you the idea. Code checks every quote exactly and drops any card that fails; the page shows how many were dropped, how many tokens were read, and how deep into each source every quote sits.
+
+Run locally with your own key (`SUBQ_API_KEY`, see above): your text is sent to the SubQ model API with your key for that one request, and the server stores nothing. The hosted demo does the same with the demo's key, is limited by the same daily cap and live-reads switch (`LANTERN_LIVE_READS=0` shows a "live reads are paused" message and the saved example), and needs the work texts on the server. The saved example (`web/data/worktable-example.json`) is public-domain material, a passage of Leonardo da Vinci's notebooks, read with two complete works; rebuild it with `scripts/make_worktable_example.py`.
+
 ## Corpus and credits
 
 What is included: the code, the catalogue of the 100 works (`library/index.tsv`: titles, authors, Project Gutenberg ebook numbers, sizes, digests), the saved discoveries (`web/data`), and the results files (`results/`). What is not included: the text of the works. They are public-domain editions from Project Gutenberg, and the repository does not redistribute them. Public-domain status here is for the United States and can differ in other countries. See `CORPUS_RIGHTS.md` and `docs/methods.md` for editions and translators. The 100 works sit in `library/index.tsv`; the Gutenberg ebook numbers are in its `sources` column.

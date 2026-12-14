@@ -1,0 +1,15 @@
+.wt .step { max-width: 860px; border-top: 1px solid var(--line); padding-top: 24px; margin-top: 16px; }
+.wt textarea { width: 100%; min-height: 260px; padding: 14px; background: var(--card); color: var(--paper); border: 1px solid var(--line); border-radius: 8px; font: 17px/1.5 Georgia, serif; resize: vertical; }
+.wt textarea:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.wt .controls { align-items: end; }
+.wt h2 { margin-top: 20px; }
+.wt .primary:disabled { opacity: .5; cursor: wait; }
+.wt .wcard { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 4px 20px 20px; margin-bottom: 14px; }
+.wt .wcard h4 { margin: 22px 0 8px; color: var(--gold); font: 600 12px/1.4 system-ui; letter-spacing: .12em; text-transform: uppercase; }
+.wt .wcard .pairing { font: 20px/1.45 Georgia, serif; }
+.wt .wcard .asked { font: 21px/1.4 Georgia, serif; color: var(--gold); }
+.wt .wcard ol { padding-left: 22px; margin: 0; }
+.wt .wcard li { margin-bottom: 8px; }
+.wt .err { color: #ff9c8a; }
+.wt .bigtokens { font: 26px/1.2 Georgia, serif; color: var(--gold); margin: 6px 0 8px; }
+.wt .where { color: var(--muted); font-size: 13px; }

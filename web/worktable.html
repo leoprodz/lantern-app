@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Worktable · Lantern</title>
+<meta name="description" content="Bring your own material. Lantern crosses it with a distant whole work and hands you a pairing, where it breaks, and a question. You stay the author.">
+<meta name="theme-color" content="#141411">
+<link rel="icon" href="data:,">
+<style>/* SHELF_STYLES */</style>
+</head>
+<body>
+<header>
+<a href="/" class="brand" aria-label="Lantern, the shelf"><svg width="30" height="38" viewBox="0 0 32 42" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M11 11V8a5 5 0 0 1 10 0v3M6 15l5-5h10l5 5zM9 16l-2 15h18l-2-15M6 35l2-4h16l2 4z"/><path fill="currentColor" d="M16 28q-5-1 0-9 5 8 0 9"/></svg>Lantern</a>
+<a class="stories" href="/">The shelf</a>
+</header>
+<main id="main" class="wt">
+<section class="hero" aria-labelledby="h1">
+<h1 id="h1">The worktable.</h1>
+<p class="lede">Bring something of your own. Lantern reads it together with two complete works from far away, and shows you where all three meet, where they break, and the question that is left. It does not write your piece and it does not give you the idea. You are the author.</p>
+<p class="lede">Why one request: a three-way pairing needs your text and both works in view at the same moment. Nobody knows in advance which page of each will meet, so nothing can be cut beforehand. Lantern sends all three whole.</p>
+<p class="lede">Your text is sent to the model for this one request and is not stored on the server.</p>
+</section>
+
+<section id="example-box" class="step" aria-labelledby="ex-title" hidden>
+<h2 id="ex-title">Example</h2>
+<p id="example-tokens" class="bigtokens"></p>
+<p id="example-note" class="note"></p>
+<div id="example-cards"></div>
+</section>
+
+<form id="form" class="step" novalidate>
+<h2>1. Your object</h2>
+<label for="text" class="note">Paste anything that pulls you: notes, a draft, lyrics, a brief, a scene. Describe it, do not explain it.</label>
+<textarea id="text" rows="12" maxlength="1500000" spellcheck="false"></textarea>
+<p id="counter" class="note" role="status" aria-live="polite">0 characters. Minimum 200, maximum 1,500,000.</p>
+
+<h2>2. Two worlds far away</h2>
+<p class="note">Pick two different works from the shelf, or let Lantern pick two large works from two different fields.</p>
+<div class="controls">
+<label class="field"><span>World 1</span><select id="w1"></select></label>
+<label class="field"><span>World 2</span><select id="w2"></select></label>
+<button type="button" id="surprise" class="primary">Surprise me</button>
+</div>
+<p id="seedline" class="note" role="status" aria-live="polite"></p>
+
+<h2>3. Read them together</h2>
+<div class="controls">
+<button type="submit" id="go" class="primary">Read them together</button>
+<p id="status" class="note" role="status" aria-live="polite"></p>
+</div>
+</form>
+
+<section id="result" class="step" aria-labelledby="res-title" hidden>
+<h2 id="res-title">Your cards</h2>
+<p id="tokens" class="bigtokens"></p>
+<p id="meta" class="note"></p>
+<div id="cards"></div>
+</section>
+<p class="note"><a class="quiet" href="/">Back to the shelf</a></p>
+</main>
+<script>/* WORKTABLE_SCRIPT */</script>
+</body>
+</html>

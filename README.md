@@ -17,13 +17,31 @@ Lantern is the worktable. Every card has three parts: the connection, where it b
 
 **Who it is for.** People who make things: writers, designers, filmmakers, musicians, strategists, anyone who publishes. You need ideas that are your own when everyone has the same AI. Lantern is a worktable, not a ghostwriter. The AI is a sparring partner that brings the pairing, and you are the author.
 
-**What reading everything at once gives, measured.** Lantern sends complete works together to Savant, SubQ's long-context model, about 1 to 3.5 million tokens per request, with nothing chosen in advance. We measured what that buys, including two results that did not favor the whole read. See "What reading everything at once gives you, measured" below. On the search side: for 56 of 79 connections the partner passage is outside the top 10 of both a keyword search (BM25) and one small embedding model (bge-small-en-v1.5).
+**What reading everything at once gives, measured.** Lantern sends complete works together to Savant, SubQ's long-context model, about 1 to 3.5 million tokens per request, with nothing chosen in advance. For the Worktable the reason is stricter: your text and both works must be in view at the same moment, and nobody knows in advance which page of each will meet, so nothing can be cut beforehand. We measured what that buys, including two results that did not favor the whole read. See "What reading everything at once gives you, measured" below. On the search side: for 56 of 79 connections the partner passage is outside the top 10 of both a keyword search (BM25) and one small embedding model (bge-small-en-v1.5).
 
 **What a chat window would not give you.** Code checks every quote against the source text and drops what fails: 54 of 74 passed in the last run. Each card shows how a keyword search (BM25) and one small embedding model ranked its two passages. And you browse a map of connections. You do not have to think of a question first.
 
 Landing page: https://lantern-showcase-production.up.railway.app/
 For researchers (experiment): https://lantern-showcase-production.up.railway.app/researchers/
 Live app: https://lantern-production-61d8abac.up.railway.app/
+
+## Worktable: your object, World 1, World 2
+
+The Worktable reads three parts together in one request: your object (your own notes, draft or manuscript), World 1 and World 2 (two complete, distant works). Each card is a three-way pairing with one exact quote from each of the three, checked by code. Then it shows where the pairing breaks, the question it leaves you, and three moves to push it further. The AI is a sparring partner. You stay the author.
+
+Why this needs a very long context: a three-way pairing needs your text and both works in view at the same moment. Nobody knows in advance which page of each will meet, so nothing can be cut beforehand without deciding the answer.
+
+**Example, card one.** 25,032 words of Leonardo da Vinci's notebooks as your object, read with the complete works of Shakespeare and The Wealth of Nations: 2,169,598 prompt tokens in one request, 141.7 seconds, 3 cards, all quotes verified.
+
+- Your object (Leonardo): "like the sound of bells in whose jangle you may find any name or word you choose to imagine"
+- World 1 (Hamlet, 19.0% into the complete works): "Our thoughts are ours, their ends none of our own."
+- World 2 (Adam Smith, 45.3% into the book): "led by an invisible hand to promote an end which was no part of his intention"
+- Where it breaks (Hamlet): "there is nothing either good or bad but thinking makes it so"
+- Question: When your stains resolve into landscapes, who is doing the resolving: the wall, the eye, or the economy you hope is hidden there?
+
+**Control.** The same object with only the first 60,000 tokens of each world (151,594 tokens) also returned 3 verified cards. So a short read still makes cards, but only from the opening pages it was given. The whole read drew on passages 19.0%, 45.3%, 46.1% and 60.1% of the way into the works (Hamlet, the invisible hand, King Lear, A Midsummer Night's Dream), which the short read never saw. This is not "better": the whole shelf is in play, not the first pages. One example, one run each.
+
+**How to run it.** Hosted demo (shows a saved example; live reads need your own key locally): https://lantern-production-61d8abac.up.railway.app/worktable . Locally, set `SUBQ_API_KEY` (see "Run it" below), run `make fetch` and `make run`, then open `/worktable`. Paste your text (200 to 1,500,000 characters), pick two complete works far from each other (or press "Surprise me"), and Lantern reads all three together. Code drops any card whose quote fails the check; the page shows how many were dropped, how many tokens were read, and how deep into each source every quote sits. Your text is sent to the SubQ model API with your key for that one request, and the server stores nothing. The saved example is `web/data/worktable-example.json`; rebuild it with `scripts/make_worktable_example.py`.
 
 ## What you see
 
@@ -148,14 +166,6 @@ The key is read only from the environment or from `.env`, on the server. It is n
 `make fetch` rebuilds a work only if its text matches the digest in `library/index.tsv`. It rebuilds 18 of the 100 works (including the Bible, the Federalist Papers, Holmes and Darwin). The other 82 were edited by hand for the original shelf, so a fresh download does not match and is refused. Live reads work on the works that were rebuilt. The saved shelf does not need any text.
 
 `make reach` re-measures the search ranks. It needs the texts and extra packages (`numpy`, `sentence-transformers`). The full set of 79 used mining files that are not in this repository, so this command measures only the discoveries kept in `web/data`.
-
-## Worktable: bring your own material
-
-The worktable is for the pairing only you could make. You paste something of your own (notes, a draft, lyrics, a brief, a scene; 200 to 1,500,000 characters), pick two complete works far from each other (or press "Surprise me" for two large works from two different fields), and Lantern reads all three together in one request. A three-way pairing needs your text and both works in view at the same moment, and nobody knows in advance which page of each will meet, so nothing is cut beforehand.
-
-Each card has: the pairing (one exact quote from your text, one from each world), where it breaks (an exact quote that resists it), the question it leaves you, and three moves you can make yourself. The model does not write your piece or give you the idea. Code checks every quote exactly and drops any card that fails; the page shows how many were dropped, how many tokens were read, and how deep into each source every quote sits.
-
-Run locally with your own key (`SUBQ_API_KEY`, see above): your text is sent to the SubQ model API with your key for that one request, and the server stores nothing. The hosted demo does the same with the demo's key, is limited by the same daily cap and live-reads switch (`LANTERN_LIVE_READS=0` shows a "live reads are paused" message and the saved example), and needs the work texts on the server. The saved example (`web/data/worktable-example.json`) is public-domain material, a passage of Leonardo da Vinci's notebooks, read with two complete works; rebuild it with `scripts/make_worktable_example.py`.
 
 ## Corpus and credits
 

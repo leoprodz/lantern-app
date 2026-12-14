@@ -3,6 +3,8 @@
 
 Lantern reads whole works from different fields in a single pass, millions of words at once, and brings back the places where they unexpectedly meet. Every line is quoted exactly, so you can check it, argue with it and follow it.
 
+![A worktable with a notebook and two distant books joined by a thread of light](docs/hero-lantern-creatives.jpg)
+
 A chatbot answers the question you bring. Lantern is for the question you don't have yet.
 
 ## Why cross two worlds?

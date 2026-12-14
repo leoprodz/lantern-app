@@ -1,0 +1,92 @@
+{
+ "arm": "whole",
+ "case": "LA2",
+ "repeat": 1,
+ "world_order": [
+  "shakespeare",
+  "smith"
+ ],
+ "model": "subq-savant-1.4",
+ "history_sha256": "79710fb6a85659c80f5f72f0bfa0cb7b992ca494a5447e6244b9b7d9d41d4cf6",
+ "calls": [
+  {
+   "stage": "whole-LA2-r1",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 108.2,
+     "prompt_tokens": 2229161,
+     "completion_tokens": 4501,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 2229161,
+   "completion_tokens": 4501,
+   "seconds": 108.2,
+   "rate_limited": 0
+  }
+ ],
+ "reply": "{\"cards\":[{\"connection\":\"The maker's own material is the missing third work: Lantern, Shakespeare's sonnet and Smith's consumer principle all say the author's own substance must drive the work, not borrowed stock.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:9\",\"quote\":\"Lantern is a worktable, not a ghostwriter. The AI is a sparring partner that brings the pairing, and you are the author.\"},\"world1_quote\":{\"unit_id\":\"100.76\",\"quote\":\"How can my Muse want subject to invent While thou dost breathe that pour'st into my verse, Thine own sweet argument\"},\"world2_quote\":{\"unit_id\":\"3300.1646\",\"quote\":\"Consumption is the sole end and purpose of all production; and the interest of the producer ought to be attended to, only so far as it may be necessary for promoting that of the consumer.\"},\"decision\":\"Add a third input beside the two library works: a pasted or uploaded maker's draft. Send it whole with one chosen work, verify every quote against both texts, and label the card's third source as the maker's own project.\",\"objection\":\"The deployment deliberately excludes private documents and user histories, and the public server is built around allow-listed editions; accepting arbitrary maker text reopens exactly that boundary.\",\"objection_quote\":{\"unit_id\":\"h/S/CORPUS_RIGHTS.md:5\",\"quote\":\"No private documents, email archives, API responses, user histories, or credentials are included here.\"}},{\"connection\":\"All three treat larger scope as access to more material, not as better quality: Lantern's whole read, Hamlet's unexplored heaven and earth, Smith's market that enables more division.\",\"history_quote\":{\"unit_id\":\"h/S/results/fair-comparison.md:8\",\"quote\":\"Among the whole-read connections on the pairs where lexical slices ran, 32 of 44 join two passages that the slice never contained.\"},\"world1_quote\":{\"unit_id\":\"100.7473\",\"quote\":\"There are more things in heaven and earth, Horatio, Than are dreamt of in your philosophy.\"},\"world2_quote\":{\"unit_id\":\"3300.43\",\"quote\":\"As it is the power of exchanging that gives occasion to the division of labour, so the extent of this division must always be limited by the extent of that power, or, in other words, by the extent of the market.\"},\"decision\":\"Keep the whole read, but rename its claim to wider reach: show a slice baseline beside each card, report verified connections and blind ratings for both, and state that the whole read's advantage is different passages, not higher quality.\",\"objection\":\"The whole read already loses to short arms on the 71-paper shelf, so a wider-reach description cannot promise more useful discoveries without a task-specific test.\",\"objection_quote\":{\"unit_id\":\"h/S/README.md:45\",\"quote\":\"On the 71 recent papers the whole read returned fewer verified connections than the short arms.\"}}]}",
+ "request_sha256": "04c01fcaf8d3bf57e42f259bc24fddd1c7e4e348f4e16325a67b92f365f9fd5d",
+ "operational_failure": null,
+ "cards": [
+  {
+   "connection": "All three treat larger scope as access to more material, not as better quality: Lantern's whole read, Hamlet's unexplored heaven and earth, Smith's market that enables more division.",
+   "decision": "Keep the whole read, but rename its claim to wider reach: show a slice baseline beside each card, report verified connections and blind ratings for both, and state that the whole read's advantage is different passages, not higher quality.",
+   "objection": "The whole read already loses to short arms on the 71-paper shelf, so a wider-reach description cannot promise more useful discoveries without a task-specific test.",
+   "history_quote": {
+    "unit_id": "h/S/results/fair-comparison.md:8",
+    "source": "history-LA2",
+    "quote": "Among the whole-read connections on the pairs where lexical slices ran, 32 of 44 join two passages that the slice never contained.",
+    "offset": 16
+   },
+   "world1_quote": {
+    "unit_id": "100.7473",
+    "source": "shakespeare",
+    "quote": "There are more things in heaven and earth, Horatio, Than are dreamt of in your philosophy.",
+    "offset": 53
+   },
+   "world2_quote": {
+    "unit_id": "3300.43",
+    "source": "smith",
+    "quote": "As it is the power of exchanging that gives occasion to the division of labour, so the extent of this division must always be limited by the extent of that power, or, in other words, by the extent of the market.",
+    "offset": 0
+   },
+   "objection_quote": {
+    "unit_id": "h/S/README.md:45",
+    "source": "history-LA2",
+    "quote": "On the 71 recent papers the whole read returned fewer verified connections than the short arms.",
+    "offset": 621
+   }
+  }
+ ],
+ "returned": 2,
+ "reasons": {
+  "quote not in the passage": 1
+ },
+ "constraints": {
+  "LA2-c1": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "LA2-c2": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "LA2-c3": {
+   "cited": true,
+   "violated": true,
+   "respected": false
+  },
+  "LA2-c4": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  }
+ },
+ "wall_seconds": 108.3
+}

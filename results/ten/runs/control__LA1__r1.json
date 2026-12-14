@@ -1,0 +1,119 @@
+{
+ "arm": "control",
+ "case": "LA1",
+ "repeat": 1,
+ "world_order": [
+  "shakespeare",
+  "smith"
+ ],
+ "model": "subq-savant-1.4",
+ "history_sha256": "ca0b2173f7ec11a480a47cdd0a8cfcbba352d975eb165452d6befa0223f5bb12",
+ "calls": [
+  {
+   "stage": "control-LA1-r1",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 67.7,
+     "prompt_tokens": 112223,
+     "completion_tokens": 5534,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 112223,
+   "completion_tokens": 5534,
+   "seconds": 67.7,
+   "rate_limited": 0
+  }
+ ],
+ "reply": "{\"cards\":[{\"connection\":\"All three show a search that finds something other than what it sought: a no-question retrieval arm, a fool found while seeking one, and the East Indies project that discovered the West.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:22\",\"quote\":\"We built one that needs no question (it picks passages by shared vocabulary) and it also found connections.\"},\"world1_quote\":{\"unit_id\":\"100.3472\",\"quote\":\"JAQUES. By my troth, I was seeking for a fool when I found you.\"},\"world2_quote\":{\"unit_id\":\"3300.1399\",\"quote\":\"A project of commerce to the East Indies, therefore, gave occasion to the first discovery of the West.\"},\"decision\":\"Rewrite the 'why long context' section: drop 'there is nothing to search for' and say Lantern sends whole works because the returned connections rank far down in keyword and meaning search (56 of 79 outside top 10), not because retrieval finds nothing.\",\"objection\":\"Reach does not separate the arms: the short retrieval-overlap arm also puts most connections outside the top 10, so a reach-based justification may not support whole reads.\",\"objection_quote\":{\"unit_id\":\"h/S/results/reach-summary.md:2\",\"quote\":\"| short:retrieval-overlap | 12 | 32.5 (14.2-78.5) | 134 (56.2-237) | 10/12 (83%) | 3/12 (25%) | 2/12 (17%) |\"}},{\"connection\":\"All three weigh a difference that may be only nominal: a changed wording, a different set of connections, a shilling against a penny, each looking like a gain while the real value stays the same.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:23\",\"quote\":\"That test uses questions written in advance, so it is not a discovery test.\"},\"world1_quote\":{\"unit_id\":\"100.152\",\"quote\":\"So all my best is dressing old words new, Spending again what is already spent:\"},\"world2_quote\":{\"unit_id\":\"3300.638\",\"quote\":\"he who had a shilling in his pocket would be no richer than he who has a penny at present\"},\"decision\":\"Keep the targeted test as the long-context claim (whole read 3 of 3 against 0 of 3 on four marked facts) and state plainly that discovery is not established; report the short-context comparison as returning different connections, not more.\",\"objection\":\"The targeted test used pre-written questions, one rater and no blind grading, so it cannot support a general long-context claim either.\",\"objection_quote\":{\"unit_id\":\"h/S/results/targeted-test.md:2\",\"quote\":\"The questions are pre-written and their answers lie far from the question words.\"}}]}",
+ "request_sha256": "8852642109c43e9305b416f7ba27070e33aec623f9981a453112cf5baa361346",
+ "operational_failure": null,
+ "cards": [
+  {
+   "connection": "All three show a search that finds something other than what it sought: a no-question retrieval arm, a fool found while seeking one, and the East Indies project that discovered the West.",
+   "decision": "Rewrite the 'why long context' section: drop 'there is nothing to search for' and say Lantern sends whole works because the returned connections rank far down in keyword and meaning search (56 of 79 outside top 10), not because retrieval finds nothing.",
+   "objection": "Reach does not separate the arms: the short retrieval-overlap arm also puts most connections outside the top 10, so a reach-based justification may not support whole reads.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:22",
+    "source": "history-LA1",
+    "quote": "We built one that needs no question (it picks passages by shared vocabulary) and it also found connections.",
+    "offset": 142
+   },
+   "world1_quote": {
+    "unit_id": "100.3472",
+    "source": "shakespeare",
+    "quote": "JAQUES. By my troth, I was seeking for a fool when I found you.",
+    "offset": 0
+   },
+   "world2_quote": {
+    "unit_id": "3300.1399",
+    "source": "smith",
+    "quote": "A project of commerce to the East Indies, therefore, gave occasion to the first discovery of the West.",
+    "offset": 0
+   },
+   "objection_quote": {
+    "unit_id": "h/S/results/reach-summary.md:2",
+    "source": "history-LA1",
+    "quote": "| short:retrieval-overlap | 12 | 32.5 (14.2-78.5) | 134 (56.2-237) | 10/12 (83%) | 3/12 (25%) | 2/12 (17%) |",
+    "offset": 543
+   }
+  },
+  {
+   "connection": "All three weigh a difference that may be only nominal: a changed wording, a different set of connections, a shilling against a penny, each looking like a gain while the real value stays the same.",
+   "decision": "Keep the targeted test as the long-context claim (whole read 3 of 3 against 0 of 3 on four marked facts) and state plainly that discovery is not established; report the short-context comparison as returning different connections, not more.",
+   "objection": "The targeted test used pre-written questions, one rater and no blind grading, so it cannot support a general long-context claim either.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:23",
+    "source": "history-LA1",
+    "quote": "That test uses questions written in advance, so it is not a discovery test.",
+    "offset": 204
+   },
+   "world1_quote": {
+    "unit_id": "100.152",
+    "source": "shakespeare",
+    "quote": "So all my best is dressing old words new, Spending again what is already spent:",
+    "offset": 417
+   },
+   "world2_quote": {
+    "unit_id": "3300.638",
+    "source": "smith",
+    "quote": "he who had a shilling in his pocket would be no richer than he who has a penny at present",
+    "offset": 2073
+   },
+   "objection_quote": {
+    "unit_id": "h/S/results/targeted-test.md:2",
+    "source": "history-LA1",
+    "quote": "The questions are pre-written and their answers lie far from the question words.",
+    "offset": 200
+   }
+  }
+ ],
+ "returned": 2,
+ "reasons": {},
+ "constraints": {
+  "LA1-c1": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "LA1-c2": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "LA1-c3": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "LA1-c4": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  }
+ },
+ "wall_seconds": 69.2
+}

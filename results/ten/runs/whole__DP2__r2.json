@@ -1,0 +1,119 @@
+{
+ "arm": "whole",
+ "case": "DP2",
+ "repeat": 2,
+ "world_order": [
+  "smith",
+  "shakespeare"
+ ],
+ "model": "subq-savant-1.4",
+ "history_sha256": "db7dd2b3ddf5a7f5b5b4af4ed3bb4e6fc4dd3b1d359e7fbe80eed746c33375ab",
+ "calls": [
+  {
+   "stage": "whole-DP2-r2",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 136.3,
+     "prompt_tokens": 2232064,
+     "completion_tokens": 9260,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 2232064,
+   "completion_tokens": 9260,
+   "seconds": 136.3,
+   "rate_limited": 0
+  }
+ ],
+ "reply": "{\"cards\":[{\"connection\":\"All three treat a repeated, standardized measure as the way to compare outcomes that vary by chance: merged reads, labour as value, and measured retribution.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:36\",\"quote\":\"This runs five whole-room reads, saves each response, and prints the score of each read and the merged score for 1 to 5 reads.\"},\"world1_quote\":{\"unit_id\":\"3300.88\",\"quote\":\"Labour, therefore, it appears evidently, is the only universal, as well as the only accurate, measure of value\"},\"world2_quote\":{\"unit_id\":\"100.21699\",\"quote\":\"Like doth quit like, and measure still for measure.\"},\"decision\":\"Run five whole-room reads on the contract room, score each, and report the cumulative union plus min/mean/max over every ordering; keep single-read counts secondary, so the pending room is read by the same merged, verified standard as the Enron room.\",\"objection\":\"More reads still cannot guarantee coverage: one planted risk was never caught in five reads, so a merged score may overstate the room's readability.\",\"objection_quote\":{\"unit_id\":\"h/S/README.md:55\",\"quote\":\"One planted risk was never caught in five reads.\"}},{\"connection\":\"All three warn that a confined window or stage cannot represent the whole object it is meant to contain.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:55\",\"quote\":\"The windows were meant to be 64K and 128K tokens. Our estimate of characters per token was too high, so they held 57,509 and 115,472 tokens.\"},\"world1_quote\":{\"unit_id\":\"3300.43\",\"quote\":\"the extent of this division must always be limited by the extent of that power, or, in other words, by the extent of the market.\"},\"world2_quote\":{\"unit_id\":\"100.10684\",\"quote\":\"Can this cockpit hold The vasty fields of France? Or may we cram Within this wooden O the very casques That did affright the air at Agincourt?\"},\"decision\":\"Report the search arms only as window-limited controls with their measured token counts, rerun them at true 64K and 128K before any headline claim, and ship just the scored table plus manifest, not raw reads.\",\"objection\":\"A narrow window is not by itself disqualifying: a bounded reader may still be a king of infinite space, so the 0 of 12 could reflect retrieval, not the window size.\",\"objection_quote\":{\"unit_id\":\"100.7618\",\"quote\":\"O God, I could be bounded in a nutshell, and count myself a king of infinite space, were it not that I have bad dreams.\"}}]}",
+ "request_sha256": "1ad178d8017643a04562ef18337e1ebd30b03a4649d6c9ace8b4554a015df3af",
+ "operational_failure": null,
+ "cards": [
+  {
+   "connection": "All three treat a repeated, standardized measure as the way to compare outcomes that vary by chance: merged reads, labour as value, and measured retribution.",
+   "decision": "Run five whole-room reads on the contract room, score each, and report the cumulative union plus min/mean/max over every ordering; keep single-read counts secondary, so the pending room is read by the same merged, verified standard as the Enron room.",
+   "objection": "More reads still cannot guarantee coverage: one planted risk was never caught in five reads, so a merged score may overstate the room's readability.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:36",
+    "source": "history-DP2",
+    "quote": "This runs five whole-room reads, saves each response, and prints the score of each read and the merged score for 1 to 5 reads.",
+    "offset": 0
+   },
+   "world1_quote": {
+    "unit_id": "3300.88",
+    "source": "smith",
+    "quote": "Labour, therefore, it appears evidently, is the only universal, as well as the only accurate, measure of value",
+    "offset": 0
+   },
+   "world2_quote": {
+    "unit_id": "100.21699",
+    "source": "shakespeare",
+    "quote": "Like doth quit like, and measure still for measure.",
+    "offset": 479
+   },
+   "objection_quote": {
+    "unit_id": "h/S/README.md:55",
+    "source": "history-DP2",
+    "quote": "One planted risk was never caught in five reads.",
+    "offset": 470
+   }
+  },
+  {
+   "connection": "All three warn that a confined window or stage cannot represent the whole object it is meant to contain.",
+   "decision": "Report the search arms only as window-limited controls with their measured token counts, rerun them at true 64K and 128K before any headline claim, and ship just the scored table plus manifest, not raw reads.",
+   "objection": "A narrow window is not by itself disqualifying: a bounded reader may still be a king of infinite space, so the 0 of 12 could reflect retrieval, not the window size.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:55",
+    "source": "history-DP2",
+    "quote": "The windows were meant to be 64K and 128K tokens. Our estimate of characters per token was too high, so they held 57,509 and 115,472 tokens.",
+    "offset": 1169
+   },
+   "world1_quote": {
+    "unit_id": "3300.43",
+    "source": "smith",
+    "quote": "the extent of this division must always be limited by the extent of that power, or, in other words, by the extent of the market.",
+    "offset": 83
+   },
+   "world2_quote": {
+    "unit_id": "100.10684",
+    "source": "shakespeare",
+    "quote": "Can this cockpit hold The vasty fields of France? Or may we cram Within this wooden O the very casques That did affright the air at Agincourt?",
+    "offset": 459
+   },
+   "objection_quote": {
+    "unit_id": "100.7618",
+    "source": "shakespeare",
+    "quote": "O God, I could be bounded in a nutshell, and count myself a king of infinite space, were it not that I have bad dreams.",
+    "offset": 8
+   }
+  }
+ ],
+ "returned": 2,
+ "reasons": {},
+ "constraints": {
+  "DP2-c1": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "DP2-c2": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "DP2-c3": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "DP2-c4": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  }
+ },
+ "wall_seconds": 194.0
+}

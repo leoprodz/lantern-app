@@ -1,0 +1,119 @@
+{
+ "arm": "control",
+ "case": "LA2",
+ "repeat": 2,
+ "world_order": [
+  "smith",
+  "shakespeare"
+ ],
+ "model": "subq-savant-1.4",
+ "history_sha256": "79710fb6a85659c80f5f72f0bfa0cb7b992ca494a5447e6244b9b7d9d41d4cf6",
+ "calls": [
+  {
+   "stage": "control-LA2-r2",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 214.4,
+     "prompt_tokens": 110872,
+     "completion_tokens": 14364,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 110872,
+   "completion_tokens": 14364,
+   "seconds": 214.4,
+   "rate_limited": 0
+  }
+ ],
+ "reply": "{\"cards\":[{\"connection\":\"All three test whether a reader may go beyond the sanctioned book: the Lantern resolver accepts local files while its catalog is allow-listed, a speculative philosopher in Smith combines distant objects, and a servant in Shakespeare asks if reading extends to anything seen.\",\"history_quote\":{\"unit_id\":\"h/S/src/lantern/sources.py:34\",\"quote\":\"Or pass a local file, a folder, or an http(s) URL.\"},\"world1_quote\":{\"unit_id\":\"3300.31\",\"quote\":\"to observe every thing, and who, upon that account, are often capable of combining together the powers of the most distant and dissimilar objects\"},\"world2_quote\":{\"unit_id\":\"100.30146\",\"quote\":\"Perhaps you have learned it without book. But I pray, can you read anything you see?\"},\"decision\":\"Expose the local-file source already in sources.py as an own collection in /api/read, verify its quotes with the same exact-span check, and describe the whole read only as reaching passages a 128K slice never contains, not as higher quality.\",\"objection\":\"The catalog is explicitly allow-listed and avoids a private store, so adding arbitrary maker files widens the trust boundary the project deliberately bounded.\",\"objection_quote\":{\"unit_id\":\"h/S/src/lantern/catalog.py:1\",\"quote\":\"Read allow-listed, versioned text editions without a network or a private store.\"}},{\"connection\":\"All three organize a task around a third term that completes or unsettles a pair: Lantern asks for a third passage that forces a rethink, Smith lists three requisites for industry, and Ligarius in Shakespeare answers a cure with a counter-question.\",\"history_quote\":{\"unit_id\":\"h/S/src/lantern/collision.py:8\",\"quote\":\"Find a third passage that forces a rethink.\"},\"world1_quote\":{\"unit_id\":\"3300.778\",\"quote\":\"three things are requisite; materials to work upon, tools to work with, and the wages or recompence for the sake of which the work is done\"},\"world2_quote\":{\"unit_id\":\"100.16499\",\"quote\":\"But are not some whole that we must make sick?\"},\"decision\":\"Add an own-material challenge slot: let the maker paste one passage from their project, attach it as the third source, and have the tribunal verify it against their text; describe the whole read as supplying two distant works plus the challenge that reframes them.\",\"objection\":\"The verifier builds its lookup only from the two loaded editions, so an own-material unit id is rejected before it can act as the third source.\",\"objection_quote\":{\"unit_id\":\"h/S/src/lantern/collision.py:5\",\"quote\":\"if uid not in self.lookup or uid in used:\"}}]}",
+ "request_sha256": "dd02f68616fd255ad0941c48d82e378bf5058fe05b9886199c423c44bcb1a0c1",
+ "operational_failure": null,
+ "cards": [
+  {
+   "connection": "All three test whether a reader may go beyond the sanctioned book: the Lantern resolver accepts local files while its catalog is allow-listed, a speculative philosopher in Smith combines distant objects, and a servant in Shakespeare asks if reading extends to anything seen.",
+   "decision": "Expose the local-file source already in sources.py as an own collection in /api/read, verify its quotes with the same exact-span check, and describe the whole read only as reaching passages a 128K slice never contains, not as higher quality.",
+   "objection": "The catalog is explicitly allow-listed and avoids a private store, so adding arbitrary maker files widens the trust boundary the project deliberately bounded.",
+   "history_quote": {
+    "unit_id": "h/S/src/lantern/sources.py:34",
+    "source": "history-LA2",
+    "quote": "Or pass a local file, a folder, or an http(s) URL.",
+    "offset": 148
+   },
+   "world1_quote": {
+    "unit_id": "3300.31",
+    "source": "smith",
+    "quote": "to observe every thing, and who, upon that account, are often capable of combining together the powers of the most distant and dissimilar objects",
+    "offset": 389
+   },
+   "world2_quote": {
+    "unit_id": "100.30146",
+    "source": "shakespeare",
+    "quote": "Perhaps you have learned it without book. But I pray, can you read anything you see?",
+    "offset": 9
+   },
+   "objection_quote": {
+    "unit_id": "h/S/src/lantern/catalog.py:1",
+    "source": "history-LA2",
+    "quote": "Read allow-listed, versioned text editions without a network or a private store.",
+    "offset": 3
+   }
+  },
+  {
+   "connection": "All three organize a task around a third term that completes or unsettles a pair: Lantern asks for a third passage that forces a rethink, Smith lists three requisites for industry, and Ligarius in Shakespeare answers a cure with a counter-question.",
+   "decision": "Add an own-material challenge slot: let the maker paste one passage from their project, attach it as the third source, and have the tribunal verify it against their text; describe the whole read as supplying two distant works plus the challenge that reframes them.",
+   "objection": "The verifier builds its lookup only from the two loaded editions, so an own-material unit id is rejected before it can act as the third source.",
+   "history_quote": {
+    "unit_id": "h/S/src/lantern/collision.py:8",
+    "source": "history-LA2",
+    "quote": "Find a third passage that forces a rethink.",
+    "offset": 294
+   },
+   "world1_quote": {
+    "unit_id": "3300.778",
+    "source": "smith",
+    "quote": "three things are requisite; materials to work upon, tools to work with, and the wages or recompence for the sake of which the work is done",
+    "offset": 357
+   },
+   "world2_quote": {
+    "unit_id": "100.16499",
+    "source": "shakespeare",
+    "quote": "But are not some whole that we must make sick?",
+    "offset": 10
+   },
+   "objection_quote": {
+    "unit_id": "h/S/src/lantern/collision.py:5",
+    "source": "history-LA2",
+    "quote": "if uid not in self.lookup or uid in used:",
+    "offset": 697
+   }
+  }
+ ],
+ "returned": 2,
+ "reasons": {},
+ "constraints": {
+  "LA2-c1": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "LA2-c2": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "LA2-c3": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "LA2-c4": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  }
+ },
+ "wall_seconds": 235.9
+}

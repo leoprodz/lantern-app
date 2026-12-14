@@ -1,0 +1,92 @@
+{
+ "arm": "whole",
+ "case": "DP1",
+ "repeat": 2,
+ "world_order": [
+  "smith",
+  "shakespeare"
+ ],
+ "model": "subq-savant-1.4",
+ "history_sha256": "4bd18a1c9e409daf9ccb8c14333ddf97c1257338a48bf53cc4d18b0cbbdde12c",
+ "calls": [
+  {
+   "stage": "whole-DP1-r2",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 156.5,
+     "prompt_tokens": 2198764,
+     "completion_tokens": 7418,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 2198764,
+   "completion_tokens": 7418,
+   "seconds": 156.5,
+   "rate_limited": 0
+  }
+ ],
+ "reply": "{\"cards\":[{\"connection\":\"All three make a limited stage explicit: the room's admitted items, the market's extent, and the audience's imagined puissance.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:9\",\"quote\":\"The room is 2,495,312 tokens: 6,117 real emails from a public dataset, one regulator report and 30 planted emails.\"},\"world1_quote\":{\"unit_id\":\"3300.43\",\"quote\":\"the extent of this division must always be limited by the extent of that power, or, in other words, by the extent of the market.\"},\"world2_quote\":{\"unit_id\":\"100.10684\",\"quote\":\"Piece out our imperfections with your thoughts. Into a thousand parts divide one man, And make imaginary puissance.\"},\"decision\":\"Add a documented room-adapter contract: any maildir/JSONL plus document text produces a signed manifest with measured prompt tokens, hashes, and per-item ids; make the README report each room separately and stop calling 2,495,312 tokens 'the room'.\",\"objection\":\"A one-character extraction difference already changes the room hash, so a generic adapter cannot promise comparable rooms without a pinned extraction.\",\"objection_quote\":{\"unit_id\":\"h/S/README.md:29\",\"quote\":\"If your extraction of the report differs by a single character, your hashes will differ and you have a slightly different room.\"}},{\"connection\":\"All three distrust a single favourable sample: read order, over-valued gain, and a life of mingled good and ill can each hide the loss.\",\"history_quote\":{\"unit_id\":\"h/S/scripts/calibration_table.py:12\",\"quote\":\"Cumulative union over EVERY ordering of the reads: min / mean / max caught for k reads.\"},\"world1_quote\":{\"unit_id\":\"3300.291\",\"quote\":\"The chance of gain is by every man more or less over-valued, and the chance of loss is by most men under-valued\"},\"world2_quote\":{\"unit_id\":\"100.1090\",\"quote\":\"The web of our life is of a mingled yarn, good and ill together; our virtues would be proud if our faults whipped them not\"},\"decision\":\"Add an unseeded control room and a risk-shuffled room; report per room the caught count, decoy false alarms, and min/mean/max over every read order. Change claims to call real findings unscored and the scores room-specific calibration, not proof of diligence.\",\"objection\":\"A control room with no planted risks measures caution, not recall; without a ground truth for real findings it cannot show the score transfers.\",\"objection_quote\":{\"unit_id\":\"h/S/README.md:46\",\"quote\":\"The real findings in the room were not scored against a ground truth.\"}}]}",
+ "request_sha256": "32b4b0e67bb4b5aff66c2ed2c89f897d9bde1f7c9a57dde567829efdb04c2bfc",
+ "operational_failure": null,
+ "cards": [
+  {
+   "connection": "All three make a limited stage explicit: the room's admitted items, the market's extent, and the audience's imagined puissance.",
+   "decision": "Add a documented room-adapter contract: any maildir/JSONL plus document text produces a signed manifest with measured prompt tokens, hashes, and per-item ids; make the README report each room separately and stop calling 2,495,312 tokens 'the room'.",
+   "objection": "A one-character extraction difference already changes the room hash, so a generic adapter cannot promise comparable rooms without a pinned extraction.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:9",
+    "source": "history-DP1",
+    "quote": "The room is 2,495,312 tokens: 6,117 real emails from a public dataset, one regulator report and 30 planted emails.",
+    "offset": 0
+   },
+   "world1_quote": {
+    "unit_id": "3300.43",
+    "source": "smith",
+    "quote": "the extent of this division must always be limited by the extent of that power, or, in other words, by the extent of the market.",
+    "offset": 83
+   },
+   "world2_quote": {
+    "unit_id": "100.10684",
+    "source": "shakespeare",
+    "quote": "Piece out our imperfections with your thoughts. Into a thousand parts divide one man, And make imaginary puissance.",
+    "offset": 909
+   },
+   "objection_quote": {
+    "unit_id": "h/S/README.md:29",
+    "source": "history-DP1",
+    "quote": "If your extraction of the report differs by a single character, your hashes will differ and you have a slightly different room.",
+    "offset": 344
+   }
+  }
+ ],
+ "returned": 2,
+ "reasons": {
+  "quote not in the passage": 1
+ },
+ "constraints": {
+  "DP1-c1": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "DP1-c2": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "DP1-c3": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "DP1-c4": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  }
+ },
+ "wall_seconds": 156.6
+}

@@ -1,0 +1,790 @@
+{
+ "arm": "rival",
+ "case": "LA2",
+ "repeat": 1,
+ "world_order": [
+  "shakespeare",
+  "smith"
+ ],
+ "model": "subq-savant-1.4",
+ "history_sha256": "79710fb6a85659c80f5f72f0bfa0cb7b992ca494a5447e6244b9b7d9d41d4cf6",
+ "calls": [
+  {
+   "stage": "hist-index-0",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 52.7,
+     "prompt_tokens": 45799,
+     "completion_tokens": 4352,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 45799,
+   "completion_tokens": 4352,
+   "seconds": 52.7,
+   "rate_limited": 0
+  },
+  {
+   "stage": "hist-index-1",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 24.6,
+     "prompt_tokens": 45458,
+     "completion_tokens": 3491,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 45458,
+   "completion_tokens": 3491,
+   "seconds": 24.6,
+   "rate_limited": 0
+  },
+  {
+   "stage": "hist-merge",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 40.2,
+     "prompt_tokens": 994,
+     "completion_tokens": 2900,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 994,
+   "completion_tokens": 2900,
+   "seconds": 40.2,
+   "rate_limited": 0
+  },
+  {
+   "stage": "plan",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 9.6,
+     "prompt_tokens": 6193,
+     "completion_tokens": 744,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 6193,
+   "completion_tokens": 744,
+   "seconds": 9.6,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-0",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 40.5,
+     "prompt_tokens": 42984,
+     "completion_tokens": 2347,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 42984,
+   "completion_tokens": 2347,
+   "seconds": 40.5,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-1",
+   "attempts": [
+    {
+     "ok": false,
+     "seconds": 81.0,
+     "prompt_tokens": 47414,
+     "completion_tokens": 4000,
+     "finish": "length",
+     "error": "empty reply"
+    },
+    {
+     "ok": false,
+     "seconds": 82.0,
+     "prompt_tokens": 47414,
+     "completion_tokens": 4000,
+     "finish": "length",
+     "error": "empty reply"
+    }
+   ],
+   "ok": false,
+   "prompt_tokens": 47414,
+   "completion_tokens": 8000,
+   "seconds": 163.0,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-2",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 21.8,
+     "prompt_tokens": 47756,
+     "completion_tokens": 1705,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 47756,
+   "completion_tokens": 1705,
+   "seconds": 21.8,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-3",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 20.7,
+     "prompt_tokens": 49073,
+     "completion_tokens": 2902,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 49073,
+   "completion_tokens": 2902,
+   "seconds": 20.7,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-4",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 9.2,
+     "prompt_tokens": 49386,
+     "completion_tokens": 1039,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 49386,
+   "completion_tokens": 1039,
+   "seconds": 9.2,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-5",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 27.2,
+     "prompt_tokens": 16001,
+     "completion_tokens": 1782,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 16001,
+   "completion_tokens": 1782,
+   "seconds": 27.2,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-6",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 24.2,
+     "prompt_tokens": 42482,
+     "completion_tokens": 1642,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 42482,
+   "completion_tokens": 1642,
+   "seconds": 24.2,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-7",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 26.9,
+     "prompt_tokens": 12820,
+     "completion_tokens": 1963,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 12820,
+   "completion_tokens": 1963,
+   "seconds": 26.9,
+   "rate_limited": 0
+  },
+  {
+   "stage": "synth",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 67.7,
+     "prompt_tokens": 42374,
+     "completion_tokens": 3759,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 42374,
+   "completion_tokens": 3759,
+   "seconds": 67.7,
+   "rate_limited": 0
+  }
+ ],
+ "reply": "{\"cards\":[{\"connection\":\"The history's ban on open import, Quince's explicit request for his players' parts, and Smith's list of materials, tools and wages all say a maker's own stuff should arrive through a bounded request.\",\"history_quote\":{\"unit_id\":\"h/S/docs/methods.md:5\",\"quote\":\"Do not enable unrestricted local-path or network import on a public server.\"},\"world1_quote\":{\"unit_id\":\"100.23934\",\"quote\":\"I am to entreat you, request you, and desire you, to con them by tomorrow night\"},\"world2_quote\":{\"unit_id\":\"3300.778\",\"quote\":\"three things are requisite; materials to work upon, tools to work with, and the wages or recompence for the sake of which the work is done.\"},\"decision\":\"Add one explicit upload or paste field for a single maker document to /api/read, keep it out of library/ and the repository, store it under the existing 30-day retention with a visible attribution line, and never enable a local path.\",\"objection\":\"Maker material carries its own rights and retention: the MIT licence does not cover it, and the store deletes rows after thirty days, so a maker expecting a permanent worktable would lose the text.\",\"objection_quote\":{\"unit_id\":\"h/S/NOTICE:2\",\"quote\":\"The MIT License covers the Lantern source code only. It does not cover the texts that Lantern reads.\"}},{\"connection\":\"The fair comparison's 32 of 44 new passages, Shakespeare's bare argument, and Smith's produce all judge an addition by what it adds to the subject, not by completeness.\",\"history_quote\":{\"unit_id\":\"h/S/results/fair-comparison.md:8\",\"quote\":\"Among the whole-read connections on the pairs where lexical slices ran, 32 of 44 join two passages that the slice never contained.\"},\"world1_quote\":{\"unit_id\":\"100.206\",\"quote\":\"The argument all bare is of more worth Than when it hath my added praise beside.\"},\"world2_quote\":{\"unit_id\":\"3300.1119\",\"quote\":\"The produce of industry is what it adds to the subject or materials upon which it is employed.\"},\"decision\":\"Rewrite the whole-read section to say it reaches connections a 128K slice never contained (32 of 44) while a slice matched it on blind-rated quality; drop completeness and more-context claims, and report the targeted-fact result separately as recall.\",\"objection\":\"One run per pair and a single rater leave the reach counts and the quality match equally provisional, so the description should present them as preliminary measurements rather than settled findings.\",\"objection_quote\":{\"unit_id\":\"h/S/README.md:36\",\"quote\":\"Scores run from 1 to 5. The same rater scored identical items 0.3 to 0.4 points apart, so gaps of 0.1 to 0.2 are noise.\"}}]}",
+ "queries": [
+  "maker brings their own project material into the request",
+  "whole-work reading finds connections that a slice misses",
+  "blind comparison shows slice matching whole read quality",
+  "evidence limited by one rater and small samples",
+  "saved reads retained thirty days and curation stays server-side",
+  "rights and attribution for texts a maker supplies",
+  "question mining and reach ranking use a top ten cut",
+  "how to describe what reading everything at once adds"
+ ],
+ "notes": [
+  {
+   "query": 0,
+   "kind": "contradiction",
+   "text": "README says Lantern is for makers, but the read endpoint accepts only catalogue worlds and a question; there is no field for the maker's own material.",
+   "unit_ids": [
+    "h/S/README.md:9",
+    "h/S/src/lantern/explore.py:39"
+   ]
+  },
+  {
+   "query": 0,
+   "kind": "connection",
+   "text": "The reader already supports local files read as-is, and the catalogue root can be redirected by LANTERN_LIBRARY; the input gate, not the reading machinery, is the blocker.",
+   "unit_ids": [
+    "h/S/src/lantern/sources.py:2",
+    "h/S/src/lantern/catalog.py:3"
+   ]
+  },
+  {
+   "query": 0,
+   "kind": "constraint",
+   "text": "The clean repository may hold no corpus text; only public-domain editions are fetched. Maker-supplied material must stay out of the repo and out of persisted jobs unless the maker consents.",
+   "unit_ids": [
+    "h/S/CORPUS_RIGHTS.md:2",
+    "h/S/NOTICE:3",
+    "h/S/src/lantern/saved.py:2"
+   ]
+  },
+  {
+   "query": 0,
+   "kind": "constraint",
+   "text": "Any description of reading everything at once must claim reach, not quality: a 128K slice matched the whole read on blind-rated quality, while 32 of 44 whole-read connections joined passages the slice never contained.",
+   "unit_ids": [
+    "h/S/README.md:33",
+    "h/S/results/fair-comparison.md:8"
+   ]
+  },
+  {
+   "query": 0,
+   "kind": "connection",
+   "text": "Smith says every project needs materials, tools and wages; Prospero says his project gathers to a head. The maker's own material is the missing material, not another library pair.",
+   "unit_ids": [
+    "3300.778",
+    "100.32907"
+   ]
+  },
+  {
+   "query": 0,
+   "kind": "constraint",
+   "text": "The discovery prompt already treats sources as data, never instructions; maker material must keep that contract. The fetch path rebuilds only 18 of 100 works, so it cannot be the route for user input.",
+   "unit_ids": [
+    "h/S/src/lantern/answer.py:7",
+    "h/S/README.md:55"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "contradiction",
+   "text": "Blind-rated quality says a 128K slice matched the whole read, but the targeted test gave the whole read 3/3 versus 0/3 on four marked facts. Quality ratings and fact recall measure different things.",
+   "unit_ids": [
+    "h/S/README.md:46",
+    "h/S/results/targeted-test.md:4",
+    "h/Defea47d/README.md:25"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "constraint",
+   "text": "The current request path and idea bank are built around a pair of library works, so maker-supplied material cannot enter without a new input path.",
+   "unit_ids": [
+    "h/S/src/lantern/explore.py:26",
+    "h/S/src/lantern/ideas.py:3"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "connection",
+   "text": "The documented Timon and Wealth of Nations reading pairs drama with economics at 2,138,987 tokens with no topic given, showing whole-read value as cross-domain connection rather than slice-like keyword recall.",
+   "unit_ids": [
+    "h/Defea47d/README.md:11"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "constraint",
+   "text": "Any maker-material input must respect methods.md: do not enable unrestricted local-path or network import on the public server. Use an explicit upload or catalog entry instead.",
+   "unit_ids": [
+    "h/S/docs/methods.md:5"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "constraint",
+   "text": "The targeted test used questions written in advance, so it is not a discovery test. Whole-read claims should say it improves exact-fact recall, not proven discovery.",
+   "unit_ids": [
+    "h/S/README.md:46",
+    "h/S/results/targeted-test.md:4"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "constraint",
+   "text": "One run per pair and one rater make 0.1–0.2 gaps noise; the 128K-slice match cannot be described as established.",
+   "unit_ids": [
+    "h/S/README.md:36"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "connection",
+   "text": "The fair comparison shares the same limits: one run per cell, one rater, 44–51 connections, and a rater who may know the books.",
+   "unit_ids": [
+    "h/S/results/fair-comparison.md:9"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "contradiction",
+   "text": "Noise bands differ: README says 0.1–0.2, fresh-papers says 0.1–0.4. Use the wider band when judging the 128K match.",
+   "unit_ids": [
+    "h/S/README.md:36",
+    "h/S/results/fresh-papers.md:6"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "connection",
+   "text": "Even three runs per arm with one rater and small samples leave 0.1–0.4 differences within noise; extra runs do not remove rater bias.",
+   "unit_ids": [
+    "h/S/results/fresh-papers.md:6"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "constraint",
+   "text": "Reach arms run from 8 to 79 items, so short-arm comparisons are fragile; do not treat them as strong evidence about full reading.",
+   "unit_ids": [
+    "h/S/results/reach-summary.md:6"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "connection",
+   "text": "One rater is one witness: Shakespeare’s legal language and Smith’s lottery warning both caution against treating a single favorable sample as proof.",
+   "unit_ids": [
+    "100.1393",
+    "3300.292",
+    "h/S/README.md:36"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "constraint",
+   "text": "reading_store.save deletes rows older than RETENTION_SECONDS on every save, so any maker-supplied material must fit the thirty-day window or bring its own retention rule.",
+   "unit_ids": [
+    "h/S/src/lantern/reading_store.py:9"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "constraint",
+   "text": "shelf.curated_out treats ratings and hiding as server-side curation inputs; anything new shown to makers must not expose those fields.",
+   "unit_ids": [
+    "h/S/src/lantern/shelf.py:18"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "connection",
+   "text": "The reading-store test asserts the request and receipt survive a round trip while _store_key is stripped, defining what a saved read may contain.",
+   "unit_ids": [
+    "h/S/tests/test_reading_store.py:4"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "connection",
+   "text": "Shelf tests confirm ratings and flags never appear in built data, so curation filtering happens at build time, not in the client.",
+   "unit_ids": [
+    "h/S/tests/test_shelf.py:17"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "contradiction",
+   "text": "README calls Lantern a worktable for people who make things, but ideas.build accepts only two library books and a question; the maker's own material has no entry point.",
+   "unit_ids": [
+    "h/S/README.md:8",
+    "h/S/src/lantern/ideas.py:7"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "connection",
+   "text": "saved.label makes retention user-visible by stamping each saved read with its date and token count, so a retention change is a change to what makers see.",
+   "unit_ids": [
+    "h/S/src/lantern/saved.py:7"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "constraint",
+   "text": "Rights status is jurisdiction-dependent; redistribution requires checking applicable law and preserving source attribution. The distribution decision belongs to the deployment project, not this snapshot.",
+   "unit_ids": [
+    "h/S/CORPUS_RIGHTS.md:4"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "connection",
+   "text": "The public reader already gives each number an edition link and surrounding paragraphs, an attribution pattern that could extend to maker-supplied texts.",
+   "unit_ids": [
+    "h/S/docs/methods.md:2"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "contradiction",
+   "text": "Local text files are accepted wholesale and labeled license 'local'; no source, rights holder, or attribution is captured, unlike the Gutenberg shelf.",
+   "unit_ids": [
+    "h/S/src/lantern/sources.py:36",
+    "h/S/CORPUS_RIGHTS.md:4"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "constraint",
+   "text": "The ask path sends only the corpus title and rendered corpus text, so any rights or attribution notice for supplied material must be added explicitly.",
+   "unit_ids": [
+    "h/S/src/lantern/answer.py:16"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "connection",
+   "text": "World 1 treats rights as claims that can be seized or restored; World 2 ties secure rights to registration and impartial justice.",
+   "unit_ids": [
+    "100.28071",
+    "3300.2157",
+    "3300.2013"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "connection",
+   "text": "Reach summary reports the share outside the top 10 for both keyword and meaning, alongside top 50 and top 100; the ten cut is a reporting slice, not proof of the mining cutoff.",
+   "unit_ids": [
+    "h/S/scripts/reach_summary.py:7"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "contradiction",
+   "text": "Question ranking defaults to a limit of 40 and build_menu takes the top n; detours selects four units. No top-ten cut appears in the question-mining code.",
+   "unit_ids": [
+    "h/S/src/lantern/questions.py:20",
+    "h/S/src/lantern/questions.py:22",
+    "h/S/src/lantern/detours.py:14"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "constraint",
+   "text": "Reach ranking is offline and makes no model API calls; embedding requires a separate venv. Any top-ten change must preserve that separation.",
+   "unit_ids": [
+    "h/S/scripts/reach_rank.py:1",
+    "h/S/scripts/reach_rank.py:4"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "connection",
+   "text": "Shelf depth converts a reach keyword rank against total passages on a log scale, so any top-ten cutoff directly shapes the depth shown.",
+   "unit_ids": [
+    "h/S/src/lantern/shelf.py:21"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "connection",
+   "text": "World 2 treats ten per cent as a legal interest ceiling, a conventional threshold like a top-ten cut rather than a natural boundary.",
+   "unit_ids": [
+    "3300.242",
+    "3300.915"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "connection",
+   "text": "World 1 uses 'top of question' and asks 'Ten? Or five?' rhetorically; the corpus language does not establish a top-ten algorithm.",
+   "unit_ids": [
+    "100.7645",
+    "100.17808"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "constraint",
+   "text": "The README already frames whole-context value under 'measured'; because a 128K slice matched the whole read on blind ratings, describe only measured marginal gains, not 'more context'.",
+   "unit_ids": [
+    "h/S/README.md:31"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "constraint",
+   "text": "Methods calls these public reading editions, and readings expire or can be interrupted; any maker-material feature must state retention and avoid promising permanence.",
+   "unit_ids": [
+    "h/S/docs/methods.md:1",
+    "h/S/src/lantern/explore.py:42",
+    "h/S/tests/test_reading_store.py:11"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "connection",
+   "text": "Smith's productive labour fixes value in a durable vendible subject; the whole-read feature should be described by the durable artifact it adds to the maker's project, not by ephemeral prose.",
+   "unit_ids": [
+    "3300.857"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "connection",
+   "text": "Smith says parsimony puts more productive hands in motion; likewise context budget should be spent on the maker's own material rather than indiscriminately reading everything.",
+   "unit_ids": [
+    "3300.876"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "contradiction",
+   "text": "World 1's 'everything' is often dramatic hyperbole (e.g. all the world's a stage), so it cannot support a claim that reading everything at once is complete or superior.",
+   "unit_ids": [
+    "100.3350",
+    "100.34995"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "connection",
+   "text": "Smith locates an industry's produce in what it adds to its subject; describe Lantern's whole-read addition as value added to the maker's existing project, not as a replacement for it.",
+   "unit_ids": [
+    "3300.1119"
+   ]
+  }
+ ],
+ "map": {
+  "chronology": [
+   "Commit 19fd7a1 adds the Lantern repository.",
+   "Commit efea47d adds measured comparisons and a research shelf.",
+   "Rights files state MIT covers code only, Gutenberg texts keep their own status, and no corpus text ships.",
+   "The README claims whole-work reading finds cross-field connections that search misses.",
+   "Blind comparisons report that a 128K slice matched or beat the whole read on quality and verified counts, and abstracts beat it on recent papers.",
+   "Results separate 74 returned, 54 verified, 79 measured and 34 shelved connections.",
+   "Methods, code modules, reach-ranking scripts and reach/fair-comparison/fresh-papers results close the first block.",
+   "Project history LA2 up to efea47d moves through Lantern code: corpus deserialization, live crossings under a three-scene contract, question mining/ranking/classification, a SQLite reading store with 30-day retention, saved-read fallback, FastAPI cabinet server, shelf curation, source resolution and deterministic tribunal.",
+   "README and results describe whole-work reading against 128K slices: the whole read reaches different passages but does not beat slices on blind-rated quality, and on 71 recent papers it returned fewer verified connections than abstracts or slices.",
+   "Limits are explicit: one rater, small samples, and exact quotes prove location not correctness."
+  ],
+  "constraints": [
+   {
+    "unit_id": "h/S/NOTICE:2",
+    "quote": "The MIT License covers the Lantern source code only. It does not cover the texts that Lantern reads."
+   },
+   {
+    "unit_id": "h/S/CORPUS_RIGHTS.md:4",
+    "quote": "Anyone redistributing a downloaded edition must check the applicable law and preserve the source attribution."
+   },
+   {
+    "unit_id": "h/S/README.md:54",
+    "quote": "The key is read only from the environment or from `.env`, on the server. It is never sent to the browser."
+   },
+   {
+    "unit_id": "h/S/scripts/fetch_works.py:2",
+    "quote": "The result is accepted only if its SHA-256 matches the digest in index.tsv; a text that does not match is not kept."
+   },
+   {
+    "unit_id": "h/S/README.md:25",
+    "quote": "A quote passes only if it is an exact piece of the cited passage and the passages come from the works that were requested."
+   },
+   {
+    "unit_id": "h/S/README.md:30",
+    "quote": "These are different sets, not one set counted three ways."
+   },
+   {
+    "unit_id": "h/S/results/fair-comparison.md:9",
+    "quote": "One run per cell, one rater, 44 to 51 connections per arm from famous books, and the rater may know these books."
+   },
+   {
+    "unit_id": "h/S/README.md:45",
+    "quote": "The ranks come from two specific methods, one small embedding model and a top 10 cut."
+   },
+   {
+    "unit_id": "h/S/src/lantern/reading_store.py:5",
+    "quote": "RETENTION_SECONDS = 30 * 24 * 60 * 60"
+   },
+   {
+    "unit_id": "h/S/src/lantern/server.py:2",
+    "quote": "the page shows real wonder cards while Savant works. No fake progress."
+   },
+   {
+    "unit_id": "h/S/src/lantern/questions.py:2",
+    "quote": "Nothing is offered that cannot be answered."
+   },
+   {
+    "unit_id": "h/S/src/lantern/shelf.py:16",
+    "quote": "a rating flag alone does not hide a card."
+   },
+   {
+    "unit_id": "h/S/src/lantern/shelf.py:18",
+    "quote": "Ratings and hiding are curation inputs; they never leave the server."
+   },
+   {
+    "unit_id": "h/Defea47d/README.md:23",
+    "quote": "Quotes are exact, but \"exact\" proves location, not that the idea is right."
+   },
+   {
+    "unit_id": "h/Defea47d/README.md:18",
+    "quote": "gaps of 0.1 to 0.2 are noise"
+   },
+   {
+    "unit_id": "h/Defea47d/results/fresh-papers.md:2",
+    "quote": "Asking for 5 per run caps each run at 5."
+   }
+  ],
+  "open_threads": [
+   "Whole-work reading reaches different passages but has not beaten 128K slices on blind-rated quality; recent papers returned fewer verified connections than abstracts or slices.",
+   "Blind-comparison evidence is limited by one rater, small samples, famous books, and possible rater familiarity.",
+   "Exact quotes prove location, not correctness; answer verification and the tribunal still need stronger correctness evidence.",
+   "Redistributing downloaded editions requires checking applicable law and preserving attribution; corpus texts are not covered by the MIT license.",
+   "Corpus integrity depends on SHA-256 digest matching in index.tsv.",
+   "Saved reads are retained for 30 days, while ratings and hiding remain server-side curation inputs.",
+   "Question mining/ranking/classification and reach ranking rely on specific methods and a top 10 cut, so broader evaluation is still open.",
+   "The fresh-papers comparison is capped at 5 per run, which may limit what the comparison can show."
+  ]
+ },
+ "cards": [
+  {
+   "connection": "The history's ban on open import, Quince's explicit request for his players' parts, and Smith's list of materials, tools and wages all say a maker's own stuff should arrive through a bounded request.",
+   "decision": "Add one explicit upload or paste field for a single maker document to /api/read, keep it out of library/ and the repository, store it under the existing 30-day retention with a visible attribution line, and never enable a local path.",
+   "objection": "Maker material carries its own rights and retention: the MIT licence does not cover it, and the store deletes rows after thirty days, so a maker expecting a permanent worktable would lose the text.",
+   "history_quote": {
+    "unit_id": "h/S/docs/methods.md:5",
+    "source": "history-LA2",
+    "quote": "Do not enable unrestricted local-path or network import on a public server.",
+    "offset": 288
+   },
+   "world1_quote": {
+    "unit_id": "100.23934",
+    "source": "shakespeare",
+    "quote": "I am to entreat you, request you, and desire you, to con them by tomorrow night",
+    "offset": 130
+   },
+   "world2_quote": {
+    "unit_id": "3300.778",
+    "source": "smith",
+    "quote": "three things are requisite; materials to work upon, tools to work with, and the wages or recompence for the sake of which the work is done.",
+    "offset": 357
+   },
+   "objection_quote": {
+    "unit_id": "h/S/NOTICE:2",
+    "source": "history-LA2",
+    "quote": "The MIT License covers the Lantern source code only. It does not cover the texts that Lantern reads.",
+    "offset": 0
+   }
+  },
+  {
+   "connection": "The fair comparison's 32 of 44 new passages, Shakespeare's bare argument, and Smith's produce all judge an addition by what it adds to the subject, not by completeness.",
+   "decision": "Rewrite the whole-read section to say it reaches connections a 128K slice never contained (32 of 44) while a slice matched it on blind-rated quality; drop completeness and more-context claims, and report the targeted-fact result separately as recall.",
+   "objection": "One run per pair and a single rater leave the reach counts and the quality match equally provisional, so the description should present them as preliminary measurements rather than settled findings.",
+   "history_quote": {
+    "unit_id": "h/S/results/fair-comparison.md:8",
+    "source": "history-LA2",
+    "quote": "Among the whole-read connections on the pairs where lexical slices ran, 32 of 44 join two passages that the slice never contained.",
+    "offset": 16
+   },
+   "world1_quote": {
+    "unit_id": "100.206",
+    "source": "shakespeare",
+    "quote": "The argument all bare is of more worth Than when it hath my added praise beside.",
+    "offset": 85
+   },
+   "world2_quote": {
+    "unit_id": "3300.1119",
+    "source": "smith",
+    "quote": "The produce of industry is what it adds to the subject or materials upon which it is employed.",
+    "offset": 0
+   },
+   "objection_quote": {
+    "unit_id": "h/S/README.md:36",
+    "source": "history-LA2",
+    "quote": "Scores run from 1 to 5. The same rater scored identical items 0.3 to 0.4 points apart, so gaps of 0.1 to 0.2 are noise.",
+    "offset": 0
+   }
+  }
+ ],
+ "returned": 2,
+ "reasons": {},
+ "operational_failure": "some calls failed after a retry; the run continued",
+ "constraints": {
+  "LA2-c1": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "LA2-c2": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "LA2-c3": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "LA2-c4": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  }
+ },
+ "wall_seconds": 541.2
+}

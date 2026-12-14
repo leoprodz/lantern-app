@@ -12,7 +12,7 @@ import json
 import re
 from collections import Counter
 
-from . import llm
+from . import llm, operations
 from .models import Corpus
 
 MIN_CHARS = 200
@@ -138,8 +138,11 @@ def verify_card(raw, user_flat: str, lookup: _Lookup, worlds: list) -> dict:
     )
 
 
-def validate(text: str, works: list[Corpus], reply_text: str, limit: int = CARDS):
-    """Return (kept cards, dropped count, reasons). Never raises on a bad reply."""
+def validate(text: str, works: list[Corpus], reply_text: str, limit: int = CARDS, operation: str | None = None):
+    """Return (kept cards, dropped count, reasons). Never raises on a bad reply.
+
+    With an operation, every kept card carries it as `operation` (set by code, not trusted from the reply).
+    """
     lookup = _Lookup(works)
     user_flat = _norm(text)
     try:
@@ -160,6 +163,8 @@ def validate(text: str, works: list[Corpus], reply_text: str, limit: int = CARDS
                 raise ValueError("repeated question")
             seen.add(signature)
             ids = json.dumps([card["user_quote"]["quote"], card["world1_quote"]["unit_id"], card["world2_quote"]["unit_id"]])
+            if operation:
+                card["operation"] = operation
             card["id"] = hashlib.sha256(ids.encode()).hexdigest()[:12]
             kept.append(card)
         except ValueError as error:
@@ -171,33 +176,45 @@ def render(work: Corpus) -> str:
     return "\n".join(f"[{u.id}] {u.text}" for u in work.units)
 
 
-def build_messages(text: str, works: list[Corpus]) -> list[dict]:
+def build_messages(text: str, works: list[Corpus], operation: str | None = None) -> list[dict]:
     parts = [f"A: the maker's own material (the object)\n{text}"]
     for letter, label, work in zip("BC", ("World 1", "World 2"), works):
         parts.append(f"{letter}: {label}: {work.title}\n{render(work)}")
     parts.append(f"Return up to {CARDS} cards in JSON.")
+    system = PROMPT if not operation else PROMPT + "\n" + operations.prompt_block(operation)
     return [
-        dict(role="system", content=PROMPT),
+        dict(role="system", content=system),
         dict(role="user", content="\n\n".join(parts)),
     ]
 
 
-def run(text: str, works: list[Corpus], *, budget: int = 8192) -> dict:
-    """One request to the long-context model holding everything whole, then exact verification in code."""
+def run(text: str, works: list[Corpus], *, budget: int = 8192, operation: str | None = None) -> dict:
+    """One request to the long-context model holding everything whole, then exact verification in code.
+
+    `operation` is one of the eight keys in operations.py, or None for the plain read.
+    """
+    if operation:
+        try:
+            operation = operations.get(operation).key
+        except operations.UnknownOperation as error:
+            raise WorktableError(str(error))
     text = check_input(text)
     if len(works) != WORLDS or works[0].id == works[1].id:
         raise WorktableError("Pick two different works.")
     reply = llm.chat(
         llm.SAVANT,
-        build_messages(text, works),
+        build_messages(text, works, operation),
         effort="low",
         max_tokens=budget,
         retries=0,
         timeout=800,
     )
-    cards, dropped, reasons = validate(text, works, reply.text)
+    cards, dropped, reasons = validate(text, works, reply.text, operation=operation)
     return dict(
         status="ready",
+        operation=operation,
+        completion_tokens=getattr(reply.usage, "completion_tokens", None),
+        returned=len(cards) + dropped,
         cards=cards,
         dropped=dropped,
         dropped_reasons=reasons,

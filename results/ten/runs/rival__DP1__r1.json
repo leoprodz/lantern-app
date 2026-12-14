@@ -1,0 +1,856 @@
+{
+ "arm": "rival",
+ "case": "DP1",
+ "repeat": 1,
+ "world_order": [
+  "shakespeare",
+  "smith"
+ ],
+ "model": "subq-savant-1.4",
+ "history_sha256": "4bd18a1c9e409daf9ccb8c14333ddf97c1257338a48bf53cc4d18b0cbbdde12c",
+ "calls": [
+  {
+   "stage": "hist-index-0",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 41.6,
+     "prompt_tokens": 47620,
+     "completion_tokens": 5939,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 47620,
+   "completion_tokens": 5939,
+   "seconds": 41.6,
+   "rate_limited": 0
+  },
+  {
+   "stage": "hist-index-1",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 53.9,
+     "prompt_tokens": 13314,
+     "completion_tokens": 4321,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 13314,
+   "completion_tokens": 4321,
+   "seconds": 53.9,
+   "rate_limited": 0
+  },
+  {
+   "stage": "hist-merge",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 15.2,
+     "prompt_tokens": 1045,
+     "completion_tokens": 1955,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 1045,
+   "completion_tokens": 1955,
+   "seconds": 15.2,
+   "rate_limited": 0
+  },
+  {
+   "stage": "plan",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 16.9,
+     "prompt_tokens": 6093,
+     "completion_tokens": 1531,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 6093,
+   "completion_tokens": 1531,
+   "seconds": 16.9,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-0",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 51.7,
+     "prompt_tokens": 49563,
+     "completion_tokens": 2795,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 49563,
+   "completion_tokens": 2795,
+   "seconds": 51.7,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-1",
+   "attempts": [
+    {
+     "ok": false,
+     "seconds": 70.4,
+     "prompt_tokens": 51090,
+     "completion_tokens": 4000,
+     "finish": "length",
+     "error": "empty reply"
+    },
+    {
+     "ok": true,
+     "seconds": 43.4,
+     "prompt_tokens": 51090,
+     "completion_tokens": 2484,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 51090,
+   "completion_tokens": 6484,
+   "seconds": 113.8,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-2",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 57.4,
+     "prompt_tokens": 49684,
+     "completion_tokens": 3109,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 49684,
+   "completion_tokens": 3109,
+   "seconds": 57.4,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-3",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 38.3,
+     "prompt_tokens": 28638,
+     "completion_tokens": 2742,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 28638,
+   "completion_tokens": 2742,
+   "seconds": 38.3,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-4",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 22.4,
+     "prompt_tokens": 36200,
+     "completion_tokens": 2486,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 36200,
+   "completion_tokens": 2486,
+   "seconds": 22.4,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-5",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 43.5,
+     "prompt_tokens": 19453,
+     "completion_tokens": 2209,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 19453,
+   "completion_tokens": 2209,
+   "seconds": 43.5,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-6",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 33.1,
+     "prompt_tokens": 4419,
+     "completion_tokens": 1670,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 4419,
+   "completion_tokens": 1670,
+   "seconds": 33.1,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-7",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 47.0,
+     "prompt_tokens": 23003,
+     "completion_tokens": 2899,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 23003,
+   "completion_tokens": 2899,
+   "seconds": 47.0,
+   "rate_limited": 0
+  },
+  {
+   "stage": "synth",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 34.5,
+     "prompt_tokens": 45041,
+     "completion_tokens": 4766,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 45041,
+   "completion_tokens": 4766,
+   "seconds": 34.5,
+   "rate_limited": 0
+  }
+ ],
+ "reply": "{\"cards\":[{\"connection\":\"One room is a single instance: the project's own README limits results to it, World 1 counts one as none, and World 2 says a general rule is shown improper by temporary exceptions.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:46\",\"quote\":\"One room, five reads. The model is sampled, so a rerun gives different counts.\"},\"world1_quote\":{\"unit_id\":\"100.272\",\"quote\":\"Among a number one is reckoned none.\"},\"world2_quote\":{\"unit_id\":\"3300.1321\",\"quote\":\"The necessity of these temporary statutes sufficiently demonstrates the impropriety of this general one.\"},\"decision\":\"Build a second room from a different public base with its own verified gold set and manifest, run the same full, desk and BM25 arms, and report it as a separate row. Until then, scope every claim to the Enron-plus-regulator room and say replication is untested.\",\"objection\":\"A second room assembled by the same deterministic planter with the same template pairs would test the generator, not a new domain, so it cannot support transfer claims by itself.\",\"objection_quote\":{\"unit_id\":\"h/S/src/segundo_lector/seeded.py:2\",\"quote\":\"the generator (templates in code, fixed seed), the placement into a COPY of the room\"}},{\"connection\":\"A verified quote proves only that the text resolves; World 1 shows a heart-pierced demonstration that moves without proving, and World 2 separates value in use from value in exchange.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:47\",\"quote\":\"You cannot rescore our reads without rerunning them.\"},\"world1_quote\":{\"unit_id\":\"100.38361\",\"quote\":\"I would buy you T’ instruct me ’gainst a capital grief, indeed Such heart-pierced demonstration.\"},\"world2_quote\":{\"unit_id\":\"3300.65\",\"quote\":\"The word VALUE, it is to be observed, has two different meanings, and sometimes expresses the utility of some particular object\"},\"decision\":\"Ship a rescoring path: parsed responses with scores, or a rerun command, and label each count by room and arm. Report seeded planted-risk recall separately from verified real-source recall, and stop treating a valid citation as evidence of a real risk.\",\"objection\":\"A rerun path still costs about 2.5 million tokens per read, and the model is sampled, so rescorers get different counts rather than the original ones.\",\"objection_quote\":{\"unit_id\":\"h/S/README.md:34\",\"quote\":\"Check the current price of the model before you run: one read sends about 2.5 million tokens.\"}}]}",
+ "queries": [
+  "one case cannot establish a general rule",
+  "claims that go beyond the observed evidence",
+  "a second setting to test the same method",
+  "public records mixed with planted documents",
+  "no interview with the people who need this",
+  "synthetic examples are not real diligence",
+  "separate demonstration from evaluation",
+  "what changes when the evidence base changes"
+ ],
+ "notes": [
+  {
+   "query": 0,
+   "kind": "constraint",
+   "text": "Single-room scope: the README reports one room, five reads, a sampled model, and calls the deal-team user an un-interviewed guess. A second independent room is needed before any general claim.",
+   "unit_ids": [
+    "h/S/README.md:5",
+    "h/S/README.md:9",
+    "h/S/README.md:46"
+   ]
+  },
+  {
+   "query": 0,
+   "kind": "connection",
+   "text": "Reusable machinery: calibrate.build accepts different mailboxes, dates, documents, seed and chars-per-token; tests assert byte-identical seeding and placement constraints on synthetic items, so a new room can reuse the planter.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/calibrate.py:8",
+    "h/S/tests/test_seeded.py:4",
+    "h/S/tests/test_seeded.py:5"
+   ]
+  },
+  {
+   "query": 0,
+   "kind": "contradiction",
+   "text": "Whole-room necessity is argued as a general design reason from pair distances in this one room, while the README also limits results to one room. A second room must test whether that linkage claim generalizes.",
+   "unit_ids": [
+    "h/S/README.md:6",
+    "h/S/README.md:46"
+   ]
+  },
+  {
+   "query": 0,
+   "kind": "constraint",
+   "text": "Search-arm wording: the README already warns that 0-of-12 plain search is not the best possible search and that window sizes were misestimated. Claims should stay arm- and room-specific.",
+   "unit_ids": [
+    "h/S/README.md:6",
+    "h/S/README.md:46"
+   ]
+  },
+  {
+   "query": 0,
+   "kind": "constraint",
+   "text": "Reproducibility: raw model responses are withheld, so the reads cannot be rescored. A new room should ship scored responses or a rerun path, or the one-case limitation cannot be checked independently.",
+   "unit_ids": [
+    "h/S/README.md:15",
+    "h/S/README.md:47"
+   ]
+  },
+  {
+   "query": 0,
+   "kind": "connection",
+   "text": "World 1 says 'among a number one is reckoned none'; World 2 says temporary exceptions show a general law is improper. One room is one, so exceptions should narrow the claims, not establish a rule.",
+   "unit_ids": [
+    "100.272",
+    "3300.1321"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "constraint",
+   "text": "All reported calibration numbers come from a single room; no second room or independent replication appears, so claims must be scoped to this room until another is built and scored.",
+   "unit_ids": [
+    "h/S/README.md:10",
+    "h/S/README.md:13"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "contradiction",
+   "text": "The README presents a product value claim, but the history shows no interviews or user evidence; treat the need as a hypothesis, not a validated requirement.",
+   "unit_ids": [
+    "h/S/README.md:7"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "constraint",
+   "text": "Gold is defined by quotes that resolve against public artifacts; a new room needs its own verified gold set, not the Enron/FERC one, before recall claims can transfer.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/gold.py:2",
+    "h/S/src/segundo_lector/cli.py:6"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "contradiction",
+   "text": "The room is seeded with planted two-document risks, so “planted risks caught” measures seeded recall, not discovery of real risks in ordinary correspondence.",
+   "unit_ids": [
+    "h/S/README.md:10",
+    "h/S/src/segundo_lector/seeded.py:1"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "constraint",
+   "text": "The lawyer search query was written knowing the seeded risk types; it is an upper bound that leaks the answer, not a fair blind search baseline.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/seeded.py:25"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "connection",
+   "text": "World 2 separates value in use from exchange value; similarly, a verified quote establishes citation validity, not the legal or substantive value of a finding.",
+   "unit_ids": [
+    "3300.65",
+    "h/S/src/segundo_lector/report.py:1",
+    "h/S/src/segundo_lector/verify.py:12"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "constraint",
+   "text": "README warns that adding part-i.txt alongside part-i-ii.txt creates a second document and changes the room; a new setting must be explicit, hashed, and not silently mixed.",
+   "unit_ids": [
+    "h/S/README.md:28"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "connection",
+   "text": "The seeded room is generated from code templates with a fixed seed and inserted into a copy, so a second setting built the same way would test the generator, not a new domain.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/seeded.py:2",
+    "h/S/src/segundo_lector/seeded.py:41"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "constraint",
+   "text": "Scoring asserts every seeded id is present in the room file; a new room must preserve the manifest-to-room id contract or calibration fails before any model call.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/calibrate.py:11",
+    "h/S/src/segundo_lector/seeded.py:47"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "contradiction",
+   "text": "The project verifies gold quotes against FERC documents and emails, while the main calibration uses fictional template pairs; claims should separate verified real-source recall from synthetic seeded recall.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/gold.py:10",
+    "h/S/src/segundo_lector/seeded.py:15"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "connection",
+   "text": "Existing arms include full-room, desk, BM25-64k/128k, and lawyer-128k; a second setting should run the same arm matrix so retrieval effects are comparable across rooms.",
+   "unit_ids": [
+    "h/S/scripts/run_calibration.py:15",
+    "h/S/scripts/crossfile_experiment.py:42"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "constraint",
+   "text": "Quote validity is normalized-substring matching and must not be loosened; a new room needs a test that a real citation passes and a fabricated one still fails.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/textnorm.py:2",
+    "h/S/tests/test_textnorm.py:3"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "constraint",
+   "text": "Seeded rooms already mix base items with planted emails and return a manifest of pairs and decoys. A second room must supply a different public base while preserving that manifest for scoring.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/seeded.py:42",
+    "h/S/src/segundo_lector/seeded.py:44"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "constraint",
+   "text": "Documents are loaded and rendered through Document objects, then concatenated with the bundle into the case file. Any new room should be packaged through this path so Deal Proof consumes it unchanged.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/documents.py:6",
+    "h/S/src/segundo_lector/documents.py:7",
+    "h/S/src/segundo_lector/eval.py:10",
+    "h/S/src/segundo_lector/eval.py:11"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "connection",
+   "text": "Enron maildir ingestion deduplicates messages by id and writes JSONL; non-Enron public records can be normalized into Email or Document records and saved the same way.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/ingest.py:12",
+    "h/S/src/segundo_lector/ingest.py:13",
+    "h/S/src/segundo_lector/documents.py:7"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "constraint",
+   "text": "Cross-file evaluation imports fixed Enron gold labels, queries, and matching strategy. A new room needs its own gold annotations and query set rather than reusing this room's labels.",
+   "unit_ids": [
+    "h/S/scripts/crossfile_experiment.py:7"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "contradiction",
+   "text": "The current setup can support claims only about this room's mix of Enron emails and 30 planted fictional emails; the manifest does not demonstrate transfer. Claims should say replication is needed, not that Deal Proof generalizes.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/seeded.py:44"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "connection",
+   "text": "World 1 and World 2 are public-domain text with many 'public' occurrences, but they lack email/document structure and gold labels; they could test retrieval only after being converted into a room, not replace a deal room directly.",
+   "unit_ids": [
+    "100.3950",
+    "3300.8"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "connection",
+   "text": "The 'who needs this' claim is a guess. Smith says a class of people 'can only be guessed at' makes any charge arbitrary and unequal; label user-need claims as hypotheses.",
+   "unit_ids": [
+    "3300.2133"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "constraint",
+   "text": "Since the city is the people, a new room means new people and task; add one from a different source, and report it separately from Enron.",
+   "unit_ids": [
+    "100.5353",
+    "100.5354"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "constraint",
+   "text": "Without interviews, do not speak of users as a god from above; state that need claims are unvalidated and invite the people who need it to correct them.",
+   "unit_ids": [
+    "100.5306"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "constraint",
+   "text": "Lear warns 'reason not the need': need cannot be inferred from a benchmark. Add a user-needs study or interviews before claiming fit.",
+   "unit_ids": [
+    "100.17810"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "connection",
+   "text": "Keep benchmark performance separate from usefulness. Smith treats public instruction of common people as a public question; a tool's benefit to them still requires evidence, not assertion.",
+   "unit_ids": [
+    "3300.1944",
+    "3300.1953"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "contradiction",
+   "text": "Scope claims to this email-review room and mark 'no interview data'; broader user-benefit claims contradict the README and should be removed, especially about the greater part who may be poor or miserable.",
+   "unit_ids": [
+    "3300.215"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "contradiction",
+   "text": "verify.py promises every citation resolves against 'real artifacts', yet the only room's regulator report includes 30 planted fictional emails; a synthetic room would expose that gap.",
+   "unit_ids": [
+    "S/src/segundo_lector/verify.py:1"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "constraint",
+   "text": "Token ratios were calibrated on the real full Enron run; a different room with new formats or languages invalidates window budgeting until chars-per-token is remeasured.",
+   "unit_ids": [
+    "S/scripts/crossfile_experiment.py:9",
+    "S/scripts/crossfile_experiment.py:29"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "connection",
+   "text": "retrieval_window fills a token budget greedily via BM25, depending on chunk kind and length; short synthetic emails will pack windows differently from Enron's MSG/DOC mix.",
+   "unit_ids": [
+    "S/src/segundo_lector/seeded.py:52",
+    "S/scripts/crossfile_experiment.py:29"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "connection",
+   "text": "Smith separates real from nominal price; synthetic examples are nominal evidence, adequate for testing mechanics but not for claiming real diligence.",
+   "unit_ids": [
+    "3300.80",
+    "3300.90",
+    "3300.92"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "connection",
+   "text": "Hamlet links examples to proof ('Examples gross as earth exhort me') and elsewhere to 'accustom'd diligence'; the query's point is that examples do not equal diligence.",
+   "unit_ids": [
+    "100.8120",
+    "100.12366"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "connection",
+   "text": "King asks 'Is't real that I see?'; adding a second room should be a genuinely different real corpus, not more synthetic examples, before claims are broadened.",
+   "unit_ids": [
+    "100.1420"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "connection",
+   "text": "Smith argues the soldier's trade becomes distinct only when the state deliberately makes it so; likewise demonstration and evaluation become separate functions by deliberate design, not by private prudence.",
+   "unit_ids": [
+    "3300.1747"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "constraint",
+   "text": "Rival traders holding joint and separate stocks nearly ruined one another; if a second room is added, claims must label which room produced each result or numbers will be conflated.",
+   "unit_ids": [
+    "3300.1866"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "connection",
+   "text": "The division of labour, and so the split between showing and testing, is carried furthest in the most improved settings; one room is a rude state, so generalisation claims should be softened proportionably.",
+   "unit_ids": [
+    "3300.25"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "contradiction",
+   "text": "Emilia treats persuasive feeling itself as demonstration; that is the conflation to break, since a moving demo is not an evaluation, and the README's guesswork should not be dressed as evidence.",
+   "unit_ids": [
+    "100.38361"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "constraint",
+   "text": "Malvolio offers to separate the man from his misdemeanours; the claims should likewise separate what Deal Proof does from artifacts of this room's Enron-plus-regulator document mix.",
+   "unit_ids": [
+    "100.36519"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "connection",
+   "text": "Distinguishing ground-rent from building-rent is hard but necessary; separating the tool's contribution from the room's document types is equally hard, and a second room with different documents is how to test it.",
+   "unit_ids": [
+    "3300.2101"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "connection",
+   "text": "eval.py fixes case file, prompt and model so only context policy varies; a new room must keep that isolation or comparisons across evidence bases are confounded.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/eval.py:2"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "constraint",
+   "text": "seeded.py validates each finding's message id and quote against loaded sources; a new room with different ids or formats still requires quote-in-source checking before claims count.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/seeded.py:57"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "connection",
+   "text": "Calibration pairs cover cap without counterpart, non-exclusive second supplier, permit expiry, ownership list, insurance renewal and price floor; a new room needs its own pairs to calibrate the same traits.",
+   "unit_ids": [
+    "h/S/results/calibrate-20261213/pairs.md:62"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "connection",
+   "text": "Smith shows bread and butcher's meat exchange values invert as cultivation spreads; what counts as strong evidence should likewise be recalibrated per room, not carried over from Enron.",
+   "unit_ids": [
+    "3300.402"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "connection",
+   "text": "Iago shows trifles becoming strong proofs under a jealous frame; an evaluator's framing can inflate weak matches, so room changes must test for that bias.",
+   "unit_ids": [
+    "100.26251"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "contradiction",
+   "text": "README calls the user story a guess with no interviews, yet single-room results are presented as validation; extra rooms test robustness but cannot support claims about who needs it.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/eval.py:2"
+   ]
+  }
+ ],
+ "map": {
+  "chronology": [
+   "DP1 at e09463e indexes the Deal Proof repository, including README, NOTICE, Makefile, package metadata, calibration results, scripts, and segundo_lector source through seeded.py:51.",
+   "The README argues that planted risks split across distant emails require whole-room reading; five full-room reads caught 11 of 12 merged, while BM25 search arms at 64K and 128K caught none.",
+   "The code implements deterministic seeding, placement, review prompts, scoring, retrieval, calibration runs, and cross-file experiments.",
+   "The seeded-evaluation layer records pair and decoy positions, calls the model for review, preserves citable headers, greedily fills BM25 retrieval windows, and scores caught pairs, half-caught pairs, decoys, other quotes, and cumulative-union recall.",
+   "merge_reads deterministically merges independent reads; textnorm.py defines one normalization contract for quote checks; tokens.py gives conservative token floors and estimates; verify.py resolves citations against emails or documents.",
+   "Tests pin byte-identical seeded rooms, placement constraints, generic prompts, scorer counts, read unions, chunk budgets, room selection, normalization, token accounting, redaction, and accept-real/reject-fake citation behavior."
+  ],
+  "constraints": [
+   {
+    "unit_id": "h/S/README.md:6",
+    "quote": "the two sit between 491,836 and 1,953,276 tokens apart"
+   },
+   {
+    "unit_id": "h/S/README.md:17",
+    "quote": "The halves of a pair are placed at least 400,000 tokens apart."
+   },
+   {
+    "unit_id": "h/S/README.md:17",
+    "quote": "A planted risk counts as caught only if one finding carries code-verified exact quotes from both of its emails."
+   },
+   {
+    "unit_id": "h/S/README.md:29",
+    "quote": "If your extraction of the report differs by a single character, your hashes will differ and you have a slightly different room."
+   },
+   {
+    "unit_id": "h/S/README.md:34",
+    "quote": "Check the current price of the model before you run: one read sends about 2.5 million tokens."
+   },
+   {
+    "unit_id": "h/S/README.md:46",
+    "quote": "One room, five reads. The model is sampled, so a rerun gives different counts."
+   },
+   {
+    "unit_id": "h/S/README.md:47",
+    "quote": "You cannot rescore our reads without rerunning them."
+   },
+   {
+    "unit_id": "h/S/src/segundo_lector/seeded.py:3",
+    "quote": "A seeded risk is CAUGHT only if one finding carries code-verified quotes from BOTH of its emails."
+   },
+   {
+    "unit_id": "h/S/src/segundo_lector/textnorm.py:2",
+    "quote": "Never loosen this without a test that a real citation still passes and a fake one still fails."
+   },
+   {
+    "unit_id": "h/S/src/segundo_lector/tokens.py:2",
+    "quote": "The SubQ tokenizer is not public, so we never claim exact token counts."
+   },
+   {
+    "unit_id": "h/S/src/segundo_lector/verify.py:2",
+    "quote": "A citation is valid only when its id exists in the case file and its quote is a substring of that item after normalization."
+   },
+   {
+    "unit_id": "h/S/src/segundo_lector/seeded.py:51",
+    "quote": "Every chunk keeps its item's header line, so every retrieved chunk is citable."
+   },
+   {
+    "unit_id": "h/S/src/segundo_lector/seeded.py:52",
+    "quote": "Greedy BM25 fill of a window measured in (estimated) real tokens; original order."
+   },
+   {
+    "unit_id": "h/S/src/segundo_lector/seeded.py:62",
+    "quote": "Merge the findings of several independent reads, deterministically."
+   },
+   {
+    "unit_id": "h/S/tests/test_seeded.py:5",
+    "quote": "assert len(manifest[\"pairs\"]) == 12 and len(manifest[\"decoys\"]) == 6"
+   },
+   {
+    "unit_id": "h/S/tests/test_pipeline.py:10",
+    "quote": "assert len(client.calls) == 1"
+   }
+  ],
+  "open_threads": [
+   "Resolve whether the whole-room reading advantage over BM25 holds beyond one room and five sampled reads.",
+   "Ship or account for raw model responses so reads can be rescored.",
+   "Re-run search arms before treating 64K/128K BM25 results as conclusive.",
+   "Re-check model price and token budget before another read.",
+   "Keep normalization tests enforcing that real citations pass and fake citations fail.",
+   "Preserve exact report extraction so hashes and room identity stay stable.",
+   "Separate planted-risk recall from claims about real diligence.",
+   "Avoid exact token claims while the SubQ tokenizer is non-public."
+  ]
+ },
+ "cards": [
+  {
+   "connection": "One room is a single instance: the project's own README limits results to it, World 1 counts one as none, and World 2 says a general rule is shown improper by temporary exceptions.",
+   "decision": "Build a second room from a different public base with its own verified gold set and manifest, run the same full, desk and BM25 arms, and report it as a separate row. Until then, scope every claim to the Enron-plus-regulator room and say replication is untested.",
+   "objection": "A second room assembled by the same deterministic planter with the same template pairs would test the generator, not a new domain, so it cannot support transfer claims by itself.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:46",
+    "source": "history-DP1",
+    "quote": "One room, five reads. The model is sampled, so a rerun gives different counts.",
+    "offset": 389
+   },
+   "world1_quote": {
+    "unit_id": "100.272",
+    "source": "shakespeare",
+    "quote": "Among a number one is reckoned none.",
+    "offset": 314
+   },
+   "world2_quote": {
+    "unit_id": "3300.1321",
+    "source": "smith",
+    "quote": "The necessity of these temporary statutes sufficiently demonstrates the impropriety of this general one.",
+    "offset": 307
+   },
+   "objection_quote": {
+    "unit_id": "h/S/src/segundo_lector/seeded.py:2",
+    "source": "history-DP1",
+    "quote": "the generator (templates in code, fixed seed), the placement into a COPY of the room",
+    "offset": 93
+   }
+  },
+  {
+   "connection": "A verified quote proves only that the text resolves; World 1 shows a heart-pierced demonstration that moves without proving, and World 2 separates value in use from value in exchange.",
+   "decision": "Ship a rescoring path: parsed responses with scores, or a rerun command, and label each count by room and arm. Report seeded planted-risk recall separately from verified real-source recall, and stop treating a valid citation as evidence of a real risk.",
+   "objection": "A rerun path still costs about 2.5 million tokens per read, and the model is sampled, so rescorers get different counts rather than the original ones.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:47",
+    "source": "history-DP1",
+    "quote": "You cannot rescore our reads without rerunning them.",
+    "offset": 86
+   },
+   "world1_quote": {
+    "unit_id": "100.38361",
+    "source": "shakespeare",
+    "quote": "I would buy you T’ instruct me ’gainst a capital grief, indeed Such heart-pierced demonstration.",
+    "offset": 165
+   },
+   "world2_quote": {
+    "unit_id": "3300.65",
+    "source": "smith",
+    "quote": "The word VALUE, it is to be observed, has two different meanings, and sometimes expresses the utility of some particular object",
+    "offset": 0
+   },
+   "objection_quote": {
+    "unit_id": "h/S/README.md:34",
+    "source": "history-DP1",
+    "quote": "Check the current price of the model before you run: one read sends about 2.5 million tokens.",
+    "offset": 176
+   }
+  }
+ ],
+ "returned": 2,
+ "reasons": {},
+ "operational_failure": null,
+ "constraints": {
+  "DP1-c1": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "DP1-c2": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "DP1-c3": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "DP1-c4": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  }
+ },
+ "wall_seconds": 580.1
+}

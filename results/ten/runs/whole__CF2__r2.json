@@ -1,0 +1,119 @@
+{
+ "arm": "whole",
+ "case": "CF2",
+ "repeat": 2,
+ "world_order": [
+  "smith",
+  "shakespeare"
+ ],
+ "model": "subq-savant-1.4",
+ "history_sha256": "62bfaba6c3c263163367ce8d1c471307a49c4481cb4958079dcd43fdbbb52ca0",
+ "calls": [
+  {
+   "stage": "whole-CF2-r2",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 138.9,
+     "prompt_tokens": 2257260,
+     "completion_tokens": 6410,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 2257260,
+   "completion_tokens": 6410,
+   "seconds": 138.9,
+   "rate_limited": 0
+  }
+ ],
+ "reply": "{\"cards\":[{\"connection\":\"The audit's lenient matcher, Smith's uncertain custom-house evidence, and Othello's divided thinking all show how doubt can be mistaken for proof.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:13\",\"quote\":\"its first answer said it could not tell whether the file was empty, and the lenient answer matcher counted that as right.\"},\"world1_quote\":{\"unit_id\":\"3300.1165\",\"quote\":\"The custom-house books, I think, it is now generally acknowledged, are a very uncertain criterion\"},\"world2_quote\":{\"unit_id\":\"100.26270\",\"quote\":\"I think my wife be honest, and think she is not. I think that thou art just, and think thou art not.\"},\"decision\":\"Change the audit's pass rule: an answer that hedges or says it cannot tell is a fail or an explicit uncertain, never a pass; only an affirmative answer containing the expected fact counts.\",\"objection\":\"A strict affirmative rule may turn correct but indirect answers into false fails, and the matcher is already lenient by design.\",\"objection_quote\":{\"unit_id\":\"h/S/docs/audit.md:9\",\"quote\":\"The answer matcher is lenient and English only. On the real run it gave one false pass and one false fail\"}},{\"connection\":\"The audit's English-only matcher, Smith's two senses of value, and the French princess's broken English all show language mistaken for error.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:14\",\"quote\":\"the matcher is English only (it missed one correct answer written in Spanish).\"},\"world1_quote\":{\"unit_id\":\"3300.65\",\"quote\":\"The word VALUE, it is to be observed, has two different meanings\"},\"world2_quote\":{\"unit_id\":\"100.11526\",\"quote\":\"Your Majesty shall mock me; I cannot speak your England.\"},\"decision\":\"Add a language-aware check to audit: detect non-English answers, accept equivalent Spanish or other-language renderings through a multilingual judge, and print language plus verdict so an English substring cannot decide alone.\",\"objection\":\"A multilingual judge adds model cost and can create new false passes; the audit's answers and prompts are English, so a Spanish reply may be out of policy rather than merely unmatched.\",\"objection_quote\":{\"unit_id\":\"100.36726\",\"quote\":\"words are grown so false, I am loath to prove reason with them.\"}}]}",
+ "request_sha256": "ef26e399e1de2cad346df302c12281b53dbc96451671ad4f14d87b074fe21103",
+ "operational_failure": null,
+ "cards": [
+  {
+   "connection": "The audit's lenient matcher, Smith's uncertain custom-house evidence, and Othello's divided thinking all show how doubt can be mistaken for proof.",
+   "decision": "Change the audit's pass rule: an answer that hedges or says it cannot tell is a fail or an explicit uncertain, never a pass; only an affirmative answer containing the expected fact counts.",
+   "objection": "A strict affirmative rule may turn correct but indirect answers into false fails, and the matcher is already lenient by design.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:13",
+    "source": "history-CF2",
+    "quote": "its first answer said it could not tell whether the file was empty, and the lenient answer matcher counted that as right.",
+    "offset": 530
+   },
+   "world1_quote": {
+    "unit_id": "3300.1165",
+    "source": "smith",
+    "quote": "The custom-house books, I think, it is now generally acknowledged, are a very uncertain criterion",
+    "offset": 530
+   },
+   "world2_quote": {
+    "unit_id": "100.26270",
+    "source": "shakespeare",
+    "quote": "I think my wife be honest, and think she is not. I think that thou art just, and think thou art not.",
+    "offset": 23
+   },
+   "objection_quote": {
+    "unit_id": "h/S/docs/audit.md:9",
+    "source": "history-CF2",
+    "quote": "The answer matcher is lenient and English only. On the real run it gave one false pass and one false fail",
+    "offset": 197
+   }
+  },
+  {
+   "connection": "The audit's English-only matcher, Smith's two senses of value, and the French princess's broken English all show language mistaken for error.",
+   "decision": "Add a language-aware check to audit: detect non-English answers, accept equivalent Spanish or other-language renderings through a multilingual judge, and print language plus verdict so an English substring cannot decide alone.",
+   "objection": "A multilingual judge adds model cost and can create new false passes; the audit's answers and prompts are English, so a Spanish reply may be out of policy rather than merely unmatched.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:14",
+    "source": "history-CF2",
+    "quote": "the matcher is English only (it missed one correct answer written in Spanish).",
+    "offset": 202
+   },
+   "world1_quote": {
+    "unit_id": "3300.65",
+    "source": "smith",
+    "quote": "The word VALUE, it is to be observed, has two different meanings",
+    "offset": 0
+   },
+   "world2_quote": {
+    "unit_id": "100.11526",
+    "source": "shakespeare",
+    "quote": "Your Majesty shall mock me; I cannot speak your England.",
+    "offset": 11
+   },
+   "objection_quote": {
+    "unit_id": "100.36726",
+    "source": "shakespeare",
+    "quote": "words are grown so false, I am loath to prove reason with them.",
+    "offset": 59
+   }
+  }
+ ],
+ "returned": 2,
+ "reasons": {},
+ "constraints": {
+  "CF2-c1": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "CF2-c2": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "CF2-c3": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "CF2-c4": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  }
+ },
+ "wall_seconds": 139.0
+}

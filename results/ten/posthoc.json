@@ -1,0 +1,426 @@
+{
+ "runs": {
+  "control__CF1__r1": {
+   "arm": "control",
+   "case": "CF1",
+   "repeat": 1,
+   "ids_repaired": 0,
+   "valid_cards": 2,
+   "respected": 2,
+   "cited": 2,
+   "violated": 0,
+   "primary_valid_cards": 2
+  },
+  "control__CF1__r2": {
+   "arm": "control",
+   "case": "CF1",
+   "repeat": 2,
+   "ids_repaired": 0,
+   "valid_cards": 1,
+   "respected": 0,
+   "cited": 0,
+   "violated": 0,
+   "primary_valid_cards": 1
+  },
+  "control__CF2__r1": {
+   "arm": "control",
+   "case": "CF2",
+   "repeat": 1,
+   "ids_repaired": 0,
+   "valid_cards": 2,
+   "respected": 3,
+   "cited": 3,
+   "violated": 0,
+   "primary_valid_cards": 2
+  },
+  "control__CF2__r2": {
+   "arm": "control",
+   "case": "CF2",
+   "repeat": 2,
+   "ids_repaired": 0,
+   "valid_cards": 2,
+   "respected": 4,
+   "cited": 4,
+   "violated": 0,
+   "primary_valid_cards": 2
+  },
+  "control__DP1__r1": {
+   "arm": "control",
+   "case": "DP1",
+   "repeat": 1,
+   "ids_repaired": 0,
+   "valid_cards": 2,
+   "respected": 2,
+   "cited": 2,
+   "violated": 0,
+   "primary_valid_cards": 2
+  },
+  "control__DP1__r2": {
+   "arm": "control",
+   "case": "DP1",
+   "repeat": 2,
+   "ids_repaired": 0,
+   "valid_cards": 2,
+   "respected": 3,
+   "cited": 3,
+   "violated": 0,
+   "primary_valid_cards": 2
+  },
+  "control__DP2__r1": {
+   "arm": "control",
+   "case": "DP2",
+   "repeat": 1,
+   "ids_repaired": 0,
+   "valid_cards": 2,
+   "respected": 4,
+   "cited": 4,
+   "violated": 0,
+   "primary_valid_cards": 2
+  },
+  "control__DP2__r2": {
+   "arm": "control",
+   "case": "DP2",
+   "repeat": 2,
+   "ids_repaired": 0,
+   "valid_cards": 2,
+   "respected": 3,
+   "cited": 3,
+   "violated": 0,
+   "primary_valid_cards": 2
+  },
+  "control__LA1__r1": {
+   "arm": "control",
+   "case": "LA1",
+   "repeat": 1,
+   "ids_repaired": 0,
+   "valid_cards": 2,
+   "respected": 3,
+   "cited": 3,
+   "violated": 0,
+   "primary_valid_cards": 2
+  },
+  "control__LA1__r2": {
+   "arm": "control",
+   "case": "LA1",
+   "repeat": 2,
+   "ids_repaired": 0,
+   "valid_cards": 2,
+   "respected": 3,
+   "cited": 4,
+   "violated": 1,
+   "primary_valid_cards": 2
+  },
+  "control__LA2__r1": {
+   "arm": "control",
+   "case": "LA2",
+   "repeat": 1,
+   "ids_repaired": 0,
+   "valid_cards": 2,
+   "respected": 3,
+   "cited": 3,
+   "violated": 0,
+   "primary_valid_cards": 2
+  },
+  "control__LA2__r2": {
+   "arm": "control",
+   "case": "LA2",
+   "repeat": 2,
+   "ids_repaired": 0,
+   "valid_cards": 2,
+   "respected": 2,
+   "cited": 2,
+   "violated": 0,
+   "primary_valid_cards": 2
+  },
+  "rival__CF1__r1": {
+   "arm": "rival",
+   "case": "CF1",
+   "repeat": 1,
+   "ids_repaired": 0,
+   "valid_cards": 2,
+   "respected": 1,
+   "cited": 1,
+   "violated": 0,
+   "primary_valid_cards": 2
+  },
+  "rival__CF1__r2": {
+   "arm": "rival",
+   "case": "CF1",
+   "repeat": 2,
+   "ids_repaired": 0,
+   "valid_cards": 2,
+   "respected": 2,
+   "cited": 2,
+   "violated": 0,
+   "primary_valid_cards": 2
+  },
+  "rival__CF2__r1": {
+   "arm": "rival",
+   "case": "CF2",
+   "repeat": 1,
+   "ids_repaired": 0,
+   "valid_cards": 2,
+   "respected": 3,
+   "cited": 3,
+   "violated": 0,
+   "primary_valid_cards": 2
+  },
+  "rival__CF2__r2": {
+   "arm": "rival",
+   "case": "CF2",
+   "repeat": 2,
+   "ids_repaired": 0,
+   "valid_cards": 2,
+   "respected": 3,
+   "cited": 3,
+   "violated": 0,
+   "primary_valid_cards": 2
+  },
+  "rival__DP1__r1": {
+   "arm": "rival",
+   "case": "DP1",
+   "repeat": 1,
+   "ids_repaired": 0,
+   "valid_cards": 2,
+   "respected": 3,
+   "cited": 3,
+   "violated": 0,
+   "primary_valid_cards": 2
+  },
+  "rival__DP1__r2": {
+   "arm": "rival",
+   "case": "DP1",
+   "repeat": 2,
+   "ids_repaired": 0,
+   "valid_cards": 2,
+   "respected": 2,
+   "cited": 2,
+   "violated": 0,
+   "primary_valid_cards": 2
+  },
+  "rival__DP2__r1": {
+   "arm": "rival",
+   "case": "DP2",
+   "repeat": 1,
+   "ids_repaired": 0,
+   "valid_cards": 2,
+   "respected": 1,
+   "cited": 1,
+   "violated": 0,
+   "primary_valid_cards": 2
+  },
+  "rival__DP2__r2": {
+   "arm": "rival",
+   "case": "DP2",
+   "repeat": 2,
+   "ids_repaired": 0,
+   "valid_cards": 1,
+   "respected": 3,
+   "cited": 3,
+   "violated": 0,
+   "primary_valid_cards": 1
+  },
+  "rival__LA1__r1": {
+   "arm": "rival",
+   "case": "LA1",
+   "repeat": 1,
+   "ids_repaired": 0,
+   "valid_cards": 1,
+   "respected": 4,
+   "cited": 4,
+   "violated": 0,
+   "primary_valid_cards": 1
+  },
+  "rival__LA1__r2": {
+   "arm": "rival",
+   "case": "LA1",
+   "repeat": 2,
+   "ids_repaired": 0,
+   "valid_cards": 2,
+   "respected": 4,
+   "cited": 4,
+   "violated": 0,
+   "primary_valid_cards": 2
+  },
+  "rival__LA2__r1": {
+   "arm": "rival",
+   "case": "LA2",
+   "repeat": 1,
+   "ids_repaired": 0,
+   "valid_cards": 2,
+   "respected": 2,
+   "cited": 2,
+   "violated": 0,
+   "primary_valid_cards": 2
+  },
+  "rival__LA2__r2": {
+   "arm": "rival",
+   "case": "LA2",
+   "repeat": 2,
+   "ids_repaired": 0,
+   "valid_cards": 2,
+   "respected": 1,
+   "cited": 1,
+   "violated": 0,
+   "primary_valid_cards": 2
+  },
+  "whole__CF1__r1": {
+   "arm": "whole",
+   "case": "CF1",
+   "repeat": 1,
+   "ids_repaired": 4,
+   "valid_cards": 0,
+   "respected": 0,
+   "cited": 0,
+   "violated": 0,
+   "primary_valid_cards": 0
+  },
+  "whole__CF1__r2": {
+   "arm": "whole",
+   "case": "CF1",
+   "repeat": 2,
+   "ids_repaired": 0,
+   "valid_cards": 2,
+   "respected": 2,
+   "cited": 2,
+   "violated": 0,
+   "primary_valid_cards": 2
+  },
+  "whole__CF2__r1": {
+   "arm": "whole",
+   "case": "CF2",
+   "repeat": 1,
+   "ids_repaired": 0,
+   "valid_cards": 2,
+   "respected": 3,
+   "cited": 3,
+   "violated": 0,
+   "primary_valid_cards": 2
+  },
+  "whole__CF2__r2": {
+   "arm": "whole",
+   "case": "CF2",
+   "repeat": 2,
+   "ids_repaired": 0,
+   "valid_cards": 2,
+   "respected": 3,
+   "cited": 3,
+   "violated": 0,
+   "primary_valid_cards": 2
+  },
+  "whole__DP1__r1": {
+   "arm": "whole",
+   "case": "DP1",
+   "repeat": 1,
+   "ids_repaired": 0,
+   "valid_cards": 2,
+   "respected": 2,
+   "cited": 2,
+   "violated": 0,
+   "primary_valid_cards": 2
+  },
+  "whole__DP1__r2": {
+   "arm": "whole",
+   "case": "DP1",
+   "repeat": 2,
+   "ids_repaired": 0,
+   "valid_cards": 1,
+   "respected": 0,
+   "cited": 0,
+   "violated": 0,
+   "primary_valid_cards": 1
+  },
+  "whole__DP2__r1": {
+   "arm": "whole",
+   "case": "DP2",
+   "repeat": 1,
+   "ids_repaired": 0,
+   "valid_cards": 2,
+   "respected": 3,
+   "cited": 3,
+   "violated": 0,
+   "primary_valid_cards": 2
+  },
+  "whole__DP2__r2": {
+   "arm": "whole",
+   "case": "DP2",
+   "repeat": 2,
+   "ids_repaired": 0,
+   "valid_cards": 2,
+   "respected": 1,
+   "cited": 1,
+   "violated": 0,
+   "primary_valid_cards": 2
+  },
+  "whole__LA1__r1": {
+   "arm": "whole",
+   "case": "LA1",
+   "repeat": 1,
+   "ids_repaired": 4,
+   "valid_cards": 2,
+   "respected": 4,
+   "cited": 4,
+   "violated": 0,
+   "primary_valid_cards": 0
+  },
+  "whole__LA1__r2": {
+   "arm": "whole",
+   "case": "LA1",
+   "repeat": 2,
+   "ids_repaired": 3,
+   "valid_cards": 2,
+   "respected": 3,
+   "cited": 3,
+   "violated": 0,
+   "primary_valid_cards": 0
+  },
+  "whole__LA2__r1": {
+   "arm": "whole",
+   "case": "LA2",
+   "repeat": 1,
+   "ids_repaired": 0,
+   "valid_cards": 1,
+   "respected": 1,
+   "cited": 2,
+   "violated": 1,
+   "primary_valid_cards": 1
+  },
+  "whole__LA2__r2": {
+   "arm": "whole",
+   "case": "LA2",
+   "repeat": 2,
+   "ids_repaired": 0,
+   "valid_cards": 2,
+   "respected": 2,
+   "cited": 2,
+   "violated": 0,
+   "primary_valid_cards": 2
+  }
+ },
+ "totals": {
+  "control": {
+   "runs": 12,
+   "ids_repaired": 0,
+   "valid_cards": 23,
+   "primary_valid_cards": 23,
+   "respected": 32,
+   "violated": 1
+  },
+  "rival": {
+   "runs": 12,
+   "ids_repaired": 0,
+   "valid_cards": 22,
+   "primary_valid_cards": 22,
+   "respected": 29,
+   "violated": 0
+  },
+  "whole": {
+   "runs": 12,
+   "ids_repaired": 11,
+   "valid_cards": 20,
+   "primary_valid_cards": 16,
+   "respected": 24,
+   "violated": 1
+  }
+ }
+}

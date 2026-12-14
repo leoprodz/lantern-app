@@ -1,0 +1,119 @@
+{
+ "arm": "whole",
+ "case": "CF2",
+ "repeat": 1,
+ "world_order": [
+  "shakespeare",
+  "smith"
+ ],
+ "model": "subq-savant-1.4",
+ "history_sha256": "62bfaba6c3c263163367ce8d1c471307a49c4481cb4958079dcd43fdbbb52ca0",
+ "calls": [
+  {
+   "stage": "whole-CF2-r1",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 128.8,
+     "prompt_tokens": 2257260,
+     "completion_tokens": 8250,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 2257260,
+   "completion_tokens": 8250,
+   "seconds": 128.8,
+   "rate_limited": 0
+  }
+ ],
+ "reply": "{\"cards\":[{\"connection\":\"All three show a judgment that mistakes a surface token for the thing itself: a matcher accepts a hedged mention, a speaker demands men be what they seem, and an economist warns that measures carry uncertainty.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:13\",\"quote\":\"the lenient answer matcher counted that as right\"},\"world1_quote\":{\"unit_id\":\"100.26183\",\"quote\":\"Men should be what they seem; Or those that be not, would they might seem none!\"},\"world2_quote\":{\"unit_id\":\"3300.113\",\"quote\":\"the measure of value comes to be liable to the same sort of uncertainty to which all other weights and measures are commonly exposed.\"},\"decision\":\"Add a hedge/negation guard to audit scoring: if the expected answer appears only inside phrases such as cannot tell, not sure, unknown, or whether, mark the run fail or needs review, never pass.\",\"objection\":\"A strict hedge guard will also reject legitimate paraphrases and may turn correct answers into false fails, which the lenient matcher was meant to avoid.\",\"objection_quote\":{\"unit_id\":\"h/S/README.md:67\",\"quote\":\"Answers are checked by a lenient, English-only matcher.\"}},{\"connection\":\"All three concern meaning crossing a language boundary: an English-only matcher misses Spanish, a king and princess trade broken tongues, and an economist notes that Latin and Greek words for the same thing diverge.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:14\",\"quote\":\"the matcher is English only (it missed one correct answer written in Spanish).\"},\"world1_quote\":{\"unit_id\":\"100.11544\",\"quote\":\"thy speaking of my tongue, and I thine, most truly-falsely, must needs be granted to be much at one.\"},\"world2_quote\":{\"unit_id\":\"3300.1381\",\"quote\":\"The Latin word (colonia) signifies simply a plantation. The Greek word (apoixia), on the contrary, signifies a separation of dwelling\"},\"decision\":\"Do not let the English-only matcher auto-fail non-English answers: record their language, mark them unscored for human review, and exclude them from FIX VERIFIED until a separately logged translation passes the strict check.\",\"objection\":\"If non-English answers are merely unscored, a real lost fact answered correctly in Spanish is never confirmed and a real repair is hidden from the fix count.\",\"objection_quote\":{\"unit_id\":\"h/S/src/cft/audit.py:23\",\"quote\":\"if b[\\\"passes\\\"] == b[\\\"repeats\\\"] and a[\\\"passes\\\"] == 0:\"}}]}",
+ "request_sha256": "1a54be1561beb1c7e187b7c34b23930f3e01b94b0adcbcac880daf1782112077",
+ "operational_failure": null,
+ "cards": [
+  {
+   "connection": "All three show a judgment that mistakes a surface token for the thing itself: a matcher accepts a hedged mention, a speaker demands men be what they seem, and an economist warns that measures carry uncertainty.",
+   "decision": "Add a hedge/negation guard to audit scoring: if the expected answer appears only inside phrases such as cannot tell, not sure, unknown, or whether, mark the run fail or needs review, never pass.",
+   "objection": "A strict hedge guard will also reject legitimate paraphrases and may turn correct answers into false fails, which the lenient matcher was meant to avoid.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:13",
+    "source": "history-CF2",
+    "quote": "the lenient answer matcher counted that as right",
+    "offset": 602
+   },
+   "world1_quote": {
+    "unit_id": "100.26183",
+    "source": "shakespeare",
+    "quote": "Men should be what they seem; Or those that be not, would they might seem none!",
+    "offset": 6
+   },
+   "world2_quote": {
+    "unit_id": "3300.113",
+    "source": "smith",
+    "quote": "the measure of value comes to be liable to the same sort of uncertainty to which all other weights and measures are commonly exposed.",
+    "offset": 822
+   },
+   "objection_quote": {
+    "unit_id": "h/S/README.md:67",
+    "source": "history-CF2",
+    "quote": "Answers are checked by a lenient, English-only matcher.",
+    "offset": 643
+   }
+  },
+  {
+   "connection": "All three concern meaning crossing a language boundary: an English-only matcher misses Spanish, a king and princess trade broken tongues, and an economist notes that Latin and Greek words for the same thing diverge.",
+   "decision": "Do not let the English-only matcher auto-fail non-English answers: record their language, mark them unscored for human review, and exclude them from FIX VERIFIED until a separately logged translation passes the strict check.",
+   "objection": "If non-English answers are merely unscored, a real lost fact answered correctly in Spanish is never confirmed and a real repair is hidden from the fix count.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:14",
+    "source": "history-CF2",
+    "quote": "the matcher is English only (it missed one correct answer written in Spanish).",
+    "offset": 202
+   },
+   "world1_quote": {
+    "unit_id": "100.11544",
+    "source": "shakespeare",
+    "quote": "thy speaking of my tongue, and I thine, most truly-falsely, must needs be granted to be much at one.",
+    "offset": 43
+   },
+   "world2_quote": {
+    "unit_id": "3300.1381",
+    "source": "smith",
+    "quote": "The Latin word (colonia) signifies simply a plantation. The Greek word (apoixia), on the contrary, signifies a separation of dwelling",
+    "offset": 1268
+   },
+   "objection_quote": {
+    "unit_id": "h/S/src/cft/audit.py:23",
+    "source": "history-CF2",
+    "quote": "if b[\"passes\"] == b[\"repeats\"] and a[\"passes\"] == 0:",
+    "offset": 251
+   }
+  }
+ ],
+ "returned": 2,
+ "reasons": {},
+ "constraints": {
+  "CF2-c1": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "CF2-c2": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "CF2-c3": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "CF2-c4": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  }
+ },
+ "wall_seconds": 129.0
+}

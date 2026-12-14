@@ -1,0 +1,119 @@
+{
+ "arm": "control",
+ "case": "LA2",
+ "repeat": 1,
+ "world_order": [
+  "shakespeare",
+  "smith"
+ ],
+ "model": "subq-savant-1.4",
+ "history_sha256": "79710fb6a85659c80f5f72f0bfa0cb7b992ca494a5447e6244b9b7d9d41d4cf6",
+ "calls": [
+  {
+   "stage": "control-LA2-r1",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 119.5,
+     "prompt_tokens": 110872,
+     "completion_tokens": 7958,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 110872,
+   "completion_tokens": 7958,
+   "seconds": 119.5,
+   "rate_limited": 0
+  }
+ ],
+ "reply": "{\"cards\":[{\"connection\":\"Each source keeps the person who owns the material as its judge: Lantern calls itself a worktable, a petitioner asks Caesar to read his own suit first, and Smith would trust people with the care of their own interest.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:9\",\"quote\":\"Lantern is a worktable, not a ghostwriter.\"},\"world1_quote\":{\"unit_id\":\"100.16587\",\"quote\":\"O Caesar, read mine first; for mine’s a suit That touches Caesar nearer. Read it, great Caesar.\"},\"world2_quote\":{\"unit_id\":\"3300.1301\",\"quote\":\"the law ought always to trust people with the care of their own interest\"},\"decision\":\"Add a your-own-text field to the read request: resolve the maker's draft through the existing local-file path in sources.py as a third collection beside the two library works, count it in the 4M-token guard, and require the challenge quote from it.\",\"objection\":\"The measurements say more text is not better text: the shorter arm already matched the whole read, so a third collection may add tokens and failed quotes without adding a better connection.\",\"objection_quote\":{\"unit_id\":\"h/S/README.md:33\",\"quote\":\"A 128K slice chosen without any question matched the whole read on blind-rated quality\"}},{\"connection\":\"Each source treats a confident report as something to check against its source: Lantern drops quotes that fail, Emilia blames reports for a murder, and Smith calls information of this kind uncertain.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:25\",\"quote\":\"In the Dec 13 mining (20 requests, 32,865,077 tokens read) 74 connections came back and 54 passed the check.\"},\"world1_quote\":{\"unit_id\":\"100.26971\",\"quote\":\"And your reports have set the murder on.\"},\"world2_quote\":{\"unit_id\":\"3300.659\",\"quote\":\"Quality, however, is so very disputable a matter, that I look upon all information of this kind as somewhat uncertain.\"},\"decision\":\"Add a reach panel to every card: quotes returned, verified and dropped, the best keyword and meaning rank, and how many of its passages a 128K slice of the same works never contained; lead the README section with the 128K tie.\",\"objection\":\"The rank panel rests on one embedding model and a top-10 cut, so it may present a narrow check as the measure of reach.\",\"objection_quote\":{\"unit_id\":\"h/S/README.md:45\",\"quote\":\"The ranks come from two specific methods, one small embedding model and a top 10 cut.\"}}]}",
+ "request_sha256": "bb9b3ff52a6c6447257b6333b4a5f3eec64614e21a4ad25a999b0cebb46a2d75",
+ "operational_failure": null,
+ "cards": [
+  {
+   "connection": "Each source keeps the person who owns the material as its judge: Lantern calls itself a worktable, a petitioner asks Caesar to read his own suit first, and Smith would trust people with the care of their own interest.",
+   "decision": "Add a your-own-text field to the read request: resolve the maker's draft through the existing local-file path in sources.py as a third collection beside the two library works, count it in the 4M-token guard, and require the challenge quote from it.",
+   "objection": "The measurements say more text is not better text: the shorter arm already matched the whole read, so a third collection may add tokens and failed quotes without adding a better connection.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:9",
+    "source": "history-LA2",
+    "quote": "Lantern is a worktable, not a ghostwriter.",
+    "offset": 185
+   },
+   "world1_quote": {
+    "unit_id": "100.16587",
+    "source": "shakespeare",
+    "quote": "O Caesar, read mine first; for mine’s a suit That touches Caesar nearer. Read it, great Caesar.",
+    "offset": 13
+   },
+   "world2_quote": {
+    "unit_id": "3300.1301",
+    "source": "smith",
+    "quote": "the law ought always to trust people with the care of their own interest",
+    "offset": 839
+   },
+   "objection_quote": {
+    "unit_id": "h/S/README.md:33",
+    "source": "history-LA2",
+    "quote": "A 128K slice chosen without any question matched the whole read on blind-rated quality",
+    "offset": 125
+   }
+  },
+  {
+   "connection": "Each source treats a confident report as something to check against its source: Lantern drops quotes that fail, Emilia blames reports for a murder, and Smith calls information of this kind uncertain.",
+   "decision": "Add a reach panel to every card: quotes returned, verified and dropped, the best keyword and meaning rank, and how many of its passages a 128K slice of the same works never contained; lead the README section with the 128K tie.",
+   "objection": "The rank panel rests on one embedding model and a top-10 cut, so it may present a narrow check as the measure of reach.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:25",
+    "source": "history-LA2",
+    "quote": "In the Dec 13 mining (20 requests, 32,865,077 tokens read) 74 connections came back and 54 passed the check.",
+    "offset": 44
+   },
+   "world1_quote": {
+    "unit_id": "100.26971",
+    "source": "shakespeare",
+    "quote": "And your reports have set the murder on.",
+    "offset": 8
+   },
+   "world2_quote": {
+    "unit_id": "3300.659",
+    "source": "smith",
+    "quote": "Quality, however, is so very disputable a matter, that I look upon all information of this kind as somewhat uncertain.",
+    "offset": 572
+   },
+   "objection_quote": {
+    "unit_id": "h/S/README.md:45",
+    "source": "history-LA2",
+    "quote": "The ranks come from two specific methods, one small embedding model and a top 10 cut.",
+    "offset": 2
+   }
+  }
+ ],
+ "returned": 2,
+ "reasons": {},
+ "constraints": {
+  "LA2-c1": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "LA2-c2": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "LA2-c3": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "LA2-c4": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  }
+ },
+ "wall_seconds": 121.1
+}

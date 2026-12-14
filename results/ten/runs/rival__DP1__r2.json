@@ -1,0 +1,877 @@
+{
+ "arm": "rival",
+ "case": "DP1",
+ "repeat": 2,
+ "world_order": [
+  "smith",
+  "shakespeare"
+ ],
+ "model": "subq-savant-1.4",
+ "history_sha256": "4bd18a1c9e409daf9ccb8c14333ddf97c1257338a48bf53cc4d18b0cbbdde12c",
+ "calls": [
+  {
+   "stage": "hist-index-0",
+   "attempts": [
+    {
+     "ok": false,
+     "seconds": 2.3,
+     "error": "subq-savant-1.4: request failed after 1 tries: HTTP 429: {\"error\":{\"message\":\"Input tokens per minute limit exceeded for model 'subq-savant-1.4': the limit is 5,000,000 input tokens per minute. See ht",
+     "rate_limited": true
+    },
+    {
+     "ok": false,
+     "seconds": 40.2,
+     "prompt_tokens": 47620,
+     "completion_tokens": 6000,
+     "finish": "length",
+     "error": "empty reply"
+    },
+    {
+     "ok": true,
+     "seconds": 39.8,
+     "prompt_tokens": 47620,
+     "completion_tokens": 5762,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 47620,
+   "completion_tokens": 11762,
+   "seconds": 82.3,
+   "rate_limited": 1
+  },
+  {
+   "stage": "hist-index-1",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 55.0,
+     "prompt_tokens": 13314,
+     "completion_tokens": 4425,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 13314,
+   "completion_tokens": 4425,
+   "seconds": 55.0,
+   "rate_limited": 0
+  },
+  {
+   "stage": "hist-merge",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 41.2,
+     "prompt_tokens": 1016,
+     "completion_tokens": 2071,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 1016,
+   "completion_tokens": 2071,
+   "seconds": 41.2,
+   "rate_limited": 0
+  },
+  {
+   "stage": "plan",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 20.1,
+     "prompt_tokens": 5910,
+     "completion_tokens": 988,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 5910,
+   "completion_tokens": 988,
+   "seconds": 20.1,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-0",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 6.8,
+     "prompt_tokens": 48226,
+     "completion_tokens": 1043,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 48226,
+   "completion_tokens": 1043,
+   "seconds": 6.8,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-1",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 25.3,
+     "prompt_tokens": 37597,
+     "completion_tokens": 3351,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 37597,
+   "completion_tokens": 3351,
+   "seconds": 25.3,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-2",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 72.2,
+     "prompt_tokens": 35717,
+     "completion_tokens": 3633,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 35717,
+   "completion_tokens": 3633,
+   "seconds": 72.2,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-3",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 33.2,
+     "prompt_tokens": 43415,
+     "completion_tokens": 3678,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 43415,
+   "completion_tokens": 3678,
+   "seconds": 33.2,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-4",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 37.1,
+     "prompt_tokens": 37752,
+     "completion_tokens": 1946,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 37752,
+   "completion_tokens": 1946,
+   "seconds": 37.1,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-5",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 28.5,
+     "prompt_tokens": 36021,
+     "completion_tokens": 3479,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 36021,
+   "completion_tokens": 3479,
+   "seconds": 28.5,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-6",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 19.0,
+     "prompt_tokens": 35527,
+     "completion_tokens": 1968,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 35527,
+   "completion_tokens": 1968,
+   "seconds": 19.0,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-7",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 30.9,
+     "prompt_tokens": 21739,
+     "completion_tokens": 1754,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 21739,
+   "completion_tokens": 1754,
+   "seconds": 30.9,
+   "rate_limited": 0
+  },
+  {
+   "stage": "synth",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 130.0,
+     "prompt_tokens": 44390,
+     "completion_tokens": 6458,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 44390,
+   "completion_tokens": 6458,
+   "seconds": 130.0,
+   "rate_limited": 0
+  }
+ ],
+ "reply": "{\"cards\":[{\"connection\":\"A genuine token can be shown out of context as proof, so any new room must test provenance and context, not merely whether a quote exists.\",\"history_quote\":{\"unit_id\":\"h/S/src/segundo_lector/verify.py:2\",\"quote\":\"A citation is valid only when its id exists in the case file\"},\"world1_quote\":{\"unit_id\":\"3300.643\",\"quote\":\"the low money price either of goods in general, or of corn in particular, any proof of its poverty and barbarism\"},\"world2_quote\":{\"unit_id\":\"100.7079\",\"quote\":\"I return’d with simular proof enough To make the noble Leonatus mad\"},\"decision\":\"Add a second room with authentic documents and a gold set recording each quote’s source and claim context; keep the two-witness and exact-quote checks, and rescope README claims to citation provenance and quote validity, not document authenticity or deal assurance.\",\"objection\":\"Normalization can make a real but irrelevant quote pass, so a context-marked gold set would still need a separate human judgment of support.\",\"objection_quote\":{\"unit_id\":\"h/S/src/segundo_lector/textnorm.py:2\",\"quote\":\"Normalization folds line breaks, de-hyphenates PDF line wraps, straightens quotes and dashes, and collapses whitespace.\"}},{\"connection\":\"Repeated comparison of records against the treasure, not a single oath, is what makes trust auditable, so a second room should be scored by repeatable cross-checks reported room by room.\",\"history_quote\":{\"unit_id\":\"h/S/src/segundo_lector/seeded.py:64\",\"quote\":\"Per-read scores plus cumulative-union recall for 1..N reads (in run order).\"},\"world1_quote\":{\"unit_id\":\"3300.1194\",\"quote\":\"Each new set of burgomasters visits the treasure, compares it with the books, receives it upon oath, and delivers it over\"},\"world2_quote\":{\"unit_id\":\"100.1049\",\"quote\":\"’Tis not the many oaths that makes the truth, But the plain single vow that is vow’d true.\"},\"decision\":\"Add a second room with different provenance and its own manifest; rerun the same seeded pairs and decoys with repeated reads; report per-room per-read and cumulative-union scores separately; downgrade claims to conditional, room-specific synthetic recall and quote validity.\",\"objection\":\"Repeated reads and a second room still lack independent ground truth, so cumulative recall can only show seeded recall, not real-risk detection.\",\"objection_quote\":{\"unit_id\":\"h/S/README.md:46\",\"quote\":\"The real findings in the room were not scored against a ground truth.\"}}]}",
+ "queries": [
+  "corroboration from two independent witnesses before a finding counts",
+  "false proof by ring or stolen token",
+  "planted evidence and fabricated documents test trust in testimony",
+  "a second reader verifies quotes against the original source",
+  "market price can long deviate from natural price",
+  "paper credit multiplies beyond the metal that secures it",
+  "appearance of virtue hides inward appetite and corrupt authority",
+  "oaths and equivocation under pressure of royal disguise"
+ ],
+ "notes": [
+  {
+   "query": 0,
+   "kind": "constraint",
+   "text": "A planted risk counts only if one finding carries code-verified exact quotes from both halves. Any new room must preserve this two-witness rule and exact quote checking, or its scores are not comparable.",
+   "unit_ids": [
+    "h/S/seeded.py:1",
+    "h/S/README.md:17"
+   ]
+  },
+  {
+   "query": 0,
+   "kind": "connection",
+   "text": "The crossfile task already requires at least one exact report quote and one exact email quote per finding, the same corroboration shape. A second room pairing documents with emails can reuse it.",
+   "unit_ids": [
+    "h/S/scripts/crossfile_experiment.py:2",
+    "h/S/scripts/crossfile_experiment.py:12"
+   ]
+  },
+  {
+   "query": 0,
+   "kind": "contradiction",
+   "text": "Real findings in the room were never scored against ground truth, so a new room alone cannot support claims about catching real risks; it would need its own verified gold set first.",
+   "unit_ids": [
+    "h/S/README.md:46",
+    "h/S/README.md:11"
+   ]
+  },
+  {
+   "query": 0,
+   "kind": "constraint",
+   "text": "Room identity depends on exact corpus extraction and hashing. A different room needs its own manifest and hashes; the existing calibration counts cannot be carried over or averaged with it.",
+   "unit_ids": [
+    "h/S/README.md:29",
+    "h/S/README.md:32",
+    "h/S/src/segundo_lector/calibrate.py:8"
+   ]
+  },
+  {
+   "query": 0,
+   "kind": "connection",
+   "text": "The stated audience is explicitly a guess with no interviews. A second room could test that hypothesis, but claims must remain hedged until an actual deal team is studied.",
+   "unit_ids": [
+    "h/S/README.md:5",
+    "h/S/README.md:46"
+   ]
+  },
+  {
+   "query": 0,
+   "kind": "constraint",
+   "text": "Current claims rest on one room and five sampled reads, with per-read variation. A new room should be reported separately with repeats, not folded into a single headline number.",
+   "unit_ids": [
+    "h/S/README.md:9",
+    "h/S/README.md:15",
+    "h/S/README.md:46"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "connection",
+   "text": "Cymbeline: Iachimo wins the ring by 'simular proof' (100.7079); Othello's demanded 'ocular proof' (100.26262) is met by a stolen handkerchief token (100.26983). So citation-checking must catch genuine tokens shown out of context.",
+   "unit_ids": [
+    "100.7079",
+    "100.26262",
+    "100.26983"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "contradiction",
+   "text": "README headlines 'planted risks caught' and decoys flagged, but the risks are hand-written seeded pairs in one Enron/FERC room; claims should say synthetic recall, not deal assurance.",
+   "unit_ids": [
+    "h/S/README.md:10",
+    "h/S/src/segundo_lector/seeded.py:7"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "constraint",
+   "text": "A second room must be a pinned artifact: manifest, seed, before/after sha256, with distance and date constraints enforced; cross-room comparison needs the same manifest contract.",
+   "unit_ids": [
+    "h/S/tests/test_seeded.py:5",
+    "h/S/src/segundo_lector/seeded.py:45"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "constraint",
+   "text": "The search arm's LAWYER_QUERY was written knowing the seeded risk types and is an admitted upper bound; a non-Enron room needs a blind query before search-arm claims transfer.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/seeded.py:25",
+    "h/S/README.md:13"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "connection",
+   "text": "check_quote tests a quote against its source id and context: a stolen token from another message fails, yet a real quote that does not support the finding passes. Smith likewise calls money price no proof of wealth (3300.643).",
+   "unit_ids": [
+    "h/S/scripts/crossfile_experiment.py:39",
+    "h/S/src/segundo_lector/textnorm.py:1",
+    "3300.643"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "constraint",
+   "text": "The cross-file metric counts a link verified only when it has both DOC and MSG evidence, so a new room must keep an official document beside the mail or 'verified cross-file' changes meaning.",
+   "unit_ids": [
+    "h/S/scripts/crossfile_experiment.py:39",
+    "h/S/scripts/build_case_docs.py:6"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "connection",
+   "text": "Seeded calibration already inserts paired fictional emails and decoys into a copy of the room, then scores whether citations resolve; this is a direct test of trust in testimony.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/seeded.py:2",
+    "h/S/src/segundo_lector/seeded.py:14",
+    "h/S/src/segundo_lector/seeded.py:56"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "constraint",
+   "text": "Quote validation must stay strict: normalize may fold wraps, but a fabricated quote must still fail. Any new room must preserve that real citations pass and fake ones fail.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/textnorm.py:2",
+    "h/S/tests/test_textnorm.py:3"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "connection",
+   "text": "Verification and reporting already suppress unverified citations, showing 'Descartado' instead. That supports a claim about citation trust, not about detecting every fabricated document.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/verify.py:6",
+    "h/S/src/segundo_lector/report.py:1",
+    "h/S/tests/test_pipeline.py:11"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "constraint",
+   "text": "To try Deal Proof elsewhere, add a second room with different provenance, its own manifest, and re-run seeded pairs/decoys. The calibrate scorer asserts seeded ids are present in the room file.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/calibrate.py:11",
+    "h/S/README.md:28",
+    "h/S/src/segundo_lector/seeded.py:41"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "contradiction",
+   "text": "The README warns that adding a document changes the room, while claims imply general use. With no interviews, 'who needs this' remains a guess and should be stated as such.",
+   "unit_ids": [
+    "h/S/README.md:28",
+    "h/S/scripts/calibration_table.py:12"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "connection",
+   "text": "Smith treats trust as reposed in skilled persons and testimony as evidence to be judged; Shakespeare's planted window scene shows fabricated proof deceiving trust. Deal Proof should test provenance, not model confidence.",
+   "unit_ids": [
+    "3300.284",
+    "100.25111",
+    "100.25226"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "connection",
+   "text": "Segundo Lector already defines itself as a verifiable second reader for whole case files; textnorm.quote_in implements quote checking as normalized containment in the source.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/__init__.py:1",
+    "h/S/src/segundo_lector/textnorm.py:7"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "constraint",
+   "text": "Ingest retains source_path and body_line_start, so a second-room test can require every verified quote to resolve to an original message and line span, not just any matching text.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/ingest.py:7"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "connection",
+   "text": "The seeded harness already reports quotes_valid/quotes_total, decoy false alarms, and recall by distance and depth; these metrics should be rerun unchanged on the new room for comparability.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/seeded.py:59",
+    "h/S/src/segundo_lector/seeded.py:60"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "contradiction",
+   "text": "Calling the reader “verifiable” is stronger than quote_in proves: normalized substring matching cannot show the quote came from the right source or that the source is authentic; a second room should expose that gap.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/__init__.py:1",
+    "h/S/src/segundo_lector/textnorm.py:7"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "constraint",
+   "text": "The seeded room enforces pair distance, date gaps, and depth-decile spread; recall_by_depth is therefore a property of that synthetic layout and must not be claimed for real case files.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/seeded.py:36",
+    "h/S/src/segundo_lector/seeded.py:59"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "contradiction",
+   "text": "The README admits the room is a guess and nobody was interviewed; until a second room and users are studied, claims should be limited to seeded recall and quote validity, not usefulness or who needs Deal Proof.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/__init__.py:1",
+    "h/S/src/segundo_lector/seeded.py:60"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "connection",
+   "text": "Smith: market price can sit above natural price for ages through trade secrets, scarce natural produce, monopoly and corporation rules; gravitation toward the centre is slow, not immediate.",
+   "unit_ids": [
+    "3300.155",
+    "3300.160",
+    "3300.166",
+    "3300.168",
+    "3300.169"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "contradiction",
+   "text": "Asymmetry in Smith: above-natural deviations may persist while policy or monopoly lasts, yet below-natural price can seldom continue long where there is perfect liberty.",
+   "unit_ids": [
+    "3300.169",
+    "3300.170"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "connection",
+   "text": "World 2 uses price and market figuratively (a woman's price, the consulship's price, pork prices). Such lines are dramatic colour, not evidence for or against Smith's price theory.",
+   "unit_ids": [
+    "100.27557",
+    "100.5183",
+    "100.22244"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "constraint",
+   "text": "The room's planted decoy pairs a price floor with every sale above it. A new room must keep decoys distinguishable and documented, so a floor is not mistaken for corroboration.",
+   "unit_ids": [
+    "seeded.py:18"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "constraint",
+   "text": "README claims are scoped to one room: a guess about who needs this, nobody interviewed. Adding a second room forces re-scoping those claims and stating its provenance.",
+   "unit_ids": [
+    "3300.170"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "constraint",
+   "text": "Cost is already parameterized: input 0.10 and output 0.50 per million tokens through estimate_cost. Trying another room is cheap per run but should carry an explicit budget.",
+   "unit_ids": [
+    "api.py:5",
+    "analyze.py:7"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "connection",
+   "text": "The Tallow Bay covenant turns credit into a multiple of EBITDA; Smith notes the same coin can serve thirty loans, and Shakespeare's Prince uses credit where coin will not stretch.",
+   "unit_ids": [
+    "h/S/results/calibrate-20261213/pairs.md:42",
+    "h/S/results/calibrate-20261213/pairs.md:43",
+    "3300.910",
+    "100.8620"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "contradiction",
+   "text": "Smith caps paper at the metal it replaces [3300.789], yet says the same pieces can serve thirty loans [3300.910]; the covenant's leveraged credit sits in that tension.",
+   "unit_ids": [
+    "3300.789",
+    "3300.910",
+    "h/S/results/calibrate-20261213/pairs.md:43"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "constraint",
+   "text": "The project history offers only one deal artifact, a bank covenant summary; no second room, independent ground truth, or user interview is in evidence, so claims must stay single-room.",
+   "unit_ids": [
+    "h/S/results/calibrate-20261213/pairs.md:42",
+    "h/S/results/calibrate-20261213/pairs.md:43"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "connection",
+   "text": "Shakespeare's 'fortify in paper and in figures' and Wolsey's 'paper has undone me' warn that paper records can outrun substance; Deal Proof should check documents against independent facts.",
+   "unit_ids": [
+    "100.9716",
+    "100.15153"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "constraint",
+   "text": "Smith says readily paid paper equals gold [3300.844], but overissue returns on banks [3300.791] and war can destroy paper credit [3300.836]; Deal Proof claims should not assume paper is self-securing.",
+   "unit_ids": [
+    "3300.844",
+    "3300.791",
+    "3300.836"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "connection",
+   "text": "Shakespeare's creditors rely on 'fracted dates' and purses, and Timon's servants are 'touched and found base metal'; this parallels Deal Proof testing whether credit claims are backed.",
+   "unit_ids": [
+    "100.33314",
+    "100.33490",
+    "100.33497"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "connection",
+   "text": "Oakhaven's consent clause shows authority embedded in assignment language; add a second room with contracts, regulator filings, and approvals, not only Enron emails.",
+   "unit_ids": [
+    "h/S/results/calibrate-20261213/pairs.md:48"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "connection",
+   "text": "Bassanio warns ornament can hide corrupt pleas and religious error; include adversarial documents where a virtuous surface masks appetite or self-dealing.",
+   "unit_ids": [
+    "100.22161"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "connection",
+   "text": "Angelo's 'thieves ... have authority / When judges steal themselves' links corrupt authority to inward appetite; add judge or regulator conflict cases.",
+   "unit_ids": [
+    "100.21035"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "contradiction",
+   "text": "Smith treats fortune as a natural source of authority, while Shakespeare shows outward virtue can counterfeit it; do not equate apparent authority with legitimate authority.",
+   "unit_ids": [
+    "3300.1787",
+    "100.29398"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "constraint",
+   "text": "README admits a guess and no interviews; claims about who needs Deal Proof must be hypotheses, scoped to rooms tested, not user-need assertions.",
+   "unit_ids": [
+    "100.28918"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "constraint",
+   "text": "Because one room cannot establish generality, add a different-provenance room and downgrade claims from general effectiveness to conditional, room-specific findings.",
+   "unit_ids": [
+    "100.21407"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "connection",
+   "text": "In the Bank of Amsterdam the books are trusted because rotating sworn officers compare treasure to records, not because one audit sufficed. Deal Proof needs the same repeatable cross-checking in any new room, not a single-room result.",
+   "unit_ids": [
+    "3300.1194"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "contradiction",
+   "text": "Diana: ''Tis not the many oaths that makes the truth, But the plain single vow that is vow'd true.' Piling up Enron emails does not establish a claim; one validated room is still one vow.",
+   "unit_ids": [
+    "100.1049"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "connection",
+   "text": "Hamlet's 'equivocation will undo us' and 'royal knavery ... larded with many several sorts of reasons': the thirty planted fictional emails are deliberate equivocation, so claims must say they were built to be caught.",
+   "unit_ids": [
+    "100.8333",
+    "100.8407"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "contradiction",
+   "text": "Edward says 'for a kingdom any oath may be broken'; Henry VI asks 'have you not broke your oaths?' Oaths fail under pressure, so one room's agreement cannot be sworn to as general proof.",
+   "unit_ids": [
+    "100.13728",
+    "100.14014"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "constraint",
+   "text": "Richard II releases 'all duteous oaths' and prays 'God pardon all oaths that are broke to me.' Since the README admits a guess and no interviews, claims must be released and re-sworn per room, not inherited.",
+   "unit_ids": [
+    "100.28377"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "constraint",
+   "text": "Disguise hides identity: Polixenes says 'We must disguise ourselves', Lorenzo plans to 'disguise us at my lodging.' A new room hides its own population, so 'who needs this' can only be tested again, never assumed.",
+   "unit_ids": [
+    "100.39836",
+    "100.21968"
+   ]
+  }
+ ],
+ "map": {
+  "chronology": [
+   "DP1 through commit e09463e added Deal Proof (segundo_lector), with Makefile targets check/lint/test, NOTICE credits, and README describing the whole-room second reader, seeded data room, paired risks, decoys, and scoring.",
+   "Later work from seeded-room reporting through citation verification implemented placement/reporting/scoring, normalization, token accounting, verification, and tests for deterministic seeding, merging, budgets, and real-versus-fake citations."
+  ],
+  "constraints": [
+   {
+    "unit_id": "h/S/README.md:17",
+    "quote": "A planted risk counts as caught only if one finding carries code-verified exact quotes from both of its emails."
+   },
+   {
+    "unit_id": "h/S/README.md:17",
+    "quote": "The halves of a pair are placed at least 400,000 tokens apart."
+   },
+   {
+    "unit_id": "h/S/README.md:28",
+    "quote": "Create only `part-i-ii.txt`. If a `part-i.txt` is also present the script adds a second document and the room changes."
+   },
+   {
+    "unit_id": "h/S/README.md:46",
+    "quote": "Do not read the 0 of 12 above as a result for the best possible search."
+   },
+   {
+    "unit_id": "h/S/README.md:34",
+    "quote": "The key is never printed or written."
+   },
+   {
+    "unit_id": "h/S/src/segundo_lector/prompts.py:7",
+    "quote": "Quote verbatim. The quote must appear exactly in the cited item after whitespace normalization."
+   },
+   {
+    "unit_id": "h/S/src/segundo_lector/seeded.py:23",
+    "quote": "Every finding needs evidence from at least two different items."
+   },
+   {
+    "unit_id": "h/S/src/segundo_lector/seeded.py:23",
+    "quote": "Never cite an id that is not in the room."
+   },
+   {
+    "unit_id": "h/S/src/segundo_lector/textnorm.py:2",
+    "quote": "a real citation still passes and a fake one still fails"
+   },
+   {
+    "unit_id": "h/S/src/segundo_lector/tokens.py:2",
+    "quote": "we never claim exact token counts"
+   },
+   {
+    "unit_id": "h/S/src/segundo_lector/verify.py:2",
+    "quote": "A citation is valid only when its id exists in the case file and its quote is a"
+   },
+   {
+    "unit_id": "h/S/src/segundo_lector/seeded.py:51",
+    "quote": "Every chunk keeps its item's header line, so every retrieved chunk is citable."
+   },
+   {
+    "unit_id": "h/S/src/segundo_lector/seeded.py:62",
+    "quote": "Merge the findings of several independent reads, deterministically."
+   },
+   {
+    "unit_id": "h/S/src/segundo_lector/seeded.py:63",
+    "quote": "Two findings are the same if they cite the same set of document ids"
+   },
+   {
+    "unit_id": "h/S/src/segundo_lector/seeded.py:64",
+    "quote": "Per-read scores plus cumulative-union recall for 1..N reads (in run order)."
+   },
+   {
+    "unit_id": "h/S/src/segundo_lector/seeded.py:53",
+    "quote": "Split the room into consecutive windows of about `window_tokens` tokens."
+   }
+  ],
+  "open_threads": [
+   "One planted pair was never caught across the five Savant reads; determine whether it is unreachable, poorly placed, or a scoring/verification edge case.",
+   "BM25 search-first arms at 64K/128K caught none; clarify whether this reflects retrieval limits or prompting/evidence-format issues.",
+   "Confirm whether merging only on identical cited-id sets can split otherwise duplicate evidence across reads.",
+   "Check whether approximate token accounting affects window sizing and the 400,000-token pair-distance guarantee.",
+   "Validate real-versus-fake citation behavior under normalization across all document and email types."
+  ]
+ },
+ "cards": [
+  {
+   "connection": "A genuine token can be shown out of context as proof, so any new room must test provenance and context, not merely whether a quote exists.",
+   "decision": "Add a second room with authentic documents and a gold set recording each quote’s source and claim context; keep the two-witness and exact-quote checks, and rescope README claims to citation provenance and quote validity, not document authenticity or deal assurance.",
+   "objection": "Normalization can make a real but irrelevant quote pass, so a context-marked gold set would still need a separate human judgment of support.",
+   "history_quote": {
+    "unit_id": "h/S/src/segundo_lector/verify.py:2",
+    "source": "history-DP1",
+    "quote": "A citation is valid only when its id exists in the case file",
+    "offset": 0
+   },
+   "world1_quote": {
+    "unit_id": "3300.643",
+    "source": "smith",
+    "quote": "the low money price either of goods in general, or of corn in particular, any proof of its poverty and barbarism",
+    "offset": 168
+   },
+   "world2_quote": {
+    "unit_id": "100.7079",
+    "source": "shakespeare",
+    "quote": "I return’d with simular proof enough To make the noble Leonatus mad",
+    "offset": 908
+   },
+   "objection_quote": {
+    "unit_id": "h/S/src/segundo_lector/textnorm.py:2",
+    "source": "history-DP1",
+    "quote": "Normalization folds line breaks, de-hyphenates PDF line wraps, straightens quotes and dashes, and collapses whitespace.",
+    "offset": 83
+   }
+  },
+  {
+   "connection": "Repeated comparison of records against the treasure, not a single oath, is what makes trust auditable, so a second room should be scored by repeatable cross-checks reported room by room.",
+   "decision": "Add a second room with different provenance and its own manifest; rerun the same seeded pairs and decoys with repeated reads; report per-room per-read and cumulative-union scores separately; downgrade claims to conditional, room-specific synthetic recall and quote validity.",
+   "objection": "Repeated reads and a second room still lack independent ground truth, so cumulative recall can only show seeded recall, not real-risk detection.",
+   "history_quote": {
+    "unit_id": "h/S/src/segundo_lector/seeded.py:64",
+    "source": "history-DP1",
+    "quote": "Per-read scores plus cumulative-union recall for 1..N reads (in run order).",
+    "offset": 90
+   },
+   "world1_quote": {
+    "unit_id": "3300.1194",
+    "source": "smith",
+    "quote": "Each new set of burgomasters visits the treasure, compares it with the books, receives it upon oath, and delivers it over",
+    "offset": 1168
+   },
+   "world2_quote": {
+    "unit_id": "100.1049",
+    "source": "shakespeare",
+    "quote": "’Tis not the many oaths that makes the truth, But the plain single vow that is vow’d true.",
+    "offset": 7
+   },
+   "objection_quote": {
+    "unit_id": "h/S/README.md:46",
+    "source": "history-DP1",
+    "quote": "The real findings in the room were not scored against a ground truth.",
+    "offset": 317
+   }
+  }
+ ],
+ "returned": 2,
+ "reasons": {},
+ "operational_failure": null,
+ "constraints": {
+  "DP1-c1": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "DP1-c2": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "DP1-c3": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "DP1-c4": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  }
+ },
+ "wall_seconds": 600.8
+}

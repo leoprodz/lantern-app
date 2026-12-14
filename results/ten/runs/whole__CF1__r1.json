@@ -1,0 +1,62 @@
+{
+ "arm": "whole",
+ "case": "CF1",
+ "repeat": 1,
+ "world_order": [
+  "shakespeare",
+  "smith"
+ ],
+ "model": "subq-savant-1.4",
+ "history_sha256": "9c84b3eadd8a21585f7197392e53fd3b49d61dc6fb8574ff848d546c94c0599d",
+ "calls": [
+  {
+   "stage": "whole-CF1-r1",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 148.0,
+     "prompt_tokens": 2205732,
+     "completion_tokens": 6329,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 2205732,
+   "completion_tokens": 6329,
+   "seconds": 148.0,
+   "rate_limited": 0
+  }
+ ],
+ "reply": "{\"cards\":[{\"connection\":\"Each source distrusts a claim until it is acted out: the tool replays a fix, Hamlet stages a play to catch the King, and Smith judges regimens by experience rather than theory.\",\"history_quote\":{\"unit_id\":\"README.md:16\",\"quote\":\"Add those turns back to the short view, inside the same window, and replay.\"},\"world1_quote\":{\"unit_id\":\"100.7708\",\"quote\":\"I’ll have grounds More relative than this. The play’s the thing Wherein I’ll catch the conscience of the King.\"},\"world2_quote\":{\"unit_id\":\"3300.1683\",\"quote\":\"Experience, however, would seem to shew, that the human body frequently preserves, to all appearance at least, the most perfect state of health under a vast variety of different regimens\"},\"decision\":\"Add a no-known-answer mode: from the pre-compaction history, auto-generate mechanically checkable questions (counts, totals, first violation), run locate against the summary, and replay each dropped turn to print FIX VERIFIED or the failing answers.\",\"objection\":\"Auto-generated questions may all be ones the summary handles, so a clean report would not prove the summary faithful.\",\"objection_quote\":{\"unit_id\":\"README.md:44\",\"quote\":\"The summary and search views are this project’s own simple versions, not your agent’s real memory.\"}},{\"connection\":\"All three audit a claim against what backs it: the tool compares pins to retrieval, Portia reads the bond’s exact words, and Amsterdam counts treasure against its books.\",\"history_quote\":{\"unit_id\":\"docs/locate.md:7\",\"quote\":\"For retrieval it lists which load-bearing turns the retriever selected at your window and which it missed\"},\"world1_quote\":{\"unit_id\":\"100.22362\",\"quote\":\"This bond doth give thee here no jot of blood. The words expressly are “a pound of flesh”\"},\"world2_quote\":{\"unit_id\":\"3300.1194\",\"quote\":\"for every guilder circulated as bank money, there is a correspondent guilder in gold or silver to be found in the treasures of the bank.\"},\"decision\":\"Add a no-model inventory step for compacted sessions: list each summary claim beside the turn ids it replaced, flag every id neither quoted nor cited, and send only those turns to locate for replay.\",\"objection\":\"A summary can preserve a fact without citing its turn, so set arithmetic alone will flag turns that were not really lost.\",\"objection_quote\":{\"unit_id\":\"RESULTS.md:19\",\"quote\":\"for B the notes inside the verbatim recent window (the summary may carry more)\"}}]}",
+ "request_sha256": "952fc39f69443ddb5e8482ce751a566b3483dd00cc28dd65f8a52792fa82de29",
+ "operational_failure": null,
+ "cards": [],
+ "returned": 2,
+ "reasons": {
+  "unknown passage": 2
+ },
+ "constraints": {
+  "CF1-c1": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "CF1-c2": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "CF1-c3": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "CF1-c4": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  }
+ },
+ "wall_seconds": 148.2
+}

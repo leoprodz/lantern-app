@@ -1,0 +1,119 @@
+{
+ "arm": "control",
+ "case": "LA1",
+ "repeat": 2,
+ "world_order": [
+  "smith",
+  "shakespeare"
+ ],
+ "model": "subq-savant-1.4",
+ "history_sha256": "ca0b2173f7ec11a480a47cdd0a8cfcbba352d975eb165452d6befa0223f5bb12",
+ "calls": [
+  {
+   "stage": "control-LA1-r2",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 41.7,
+     "prompt_tokens": 112223,
+     "completion_tokens": 5821,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 112223,
+   "completion_tokens": 5821,
+   "seconds": 41.7,
+   "rate_limited": 0
+  }
+ ],
+ "reply": "{\"cards\":[{\"connection\":\"A promised discipline looks extravagant but its real return is small: Lantern's whole reads did not beat short-context arms, Smith says legal fees never equal real retribution, and Berowne calls the sworn study barren.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:22\",\"quote\":\"In the same comparison the whole reads did not return more verified connections than the short-context arms did.\"},\"world1_quote\":{\"unit_id\":\"3300.287\",\"quote\":\"How extravagant soever the fees of counsellors at law may sometimes appear, their real retribution is never equal to this.\"},\"world2_quote\":{\"unit_id\":\"100.18582\",\"quote\":\"O, these are barren tasks, too hard to keep, Not to see ladies, study, fast, not sleep.\"},\"decision\":\"Edit README's why-whole-text section: replace the claim that whole reads find what retrieval cannot with two measured statements, that 56 of 79 partners fall outside search's top 10 and that whole reads did not return more verified connections than short-context arms. Keep the no-question retrieval result.\",\"objection\":\"The reach measurement is the strongest evidence for whole reads; a claim rewritten around connection count would discard the 56 of 79 partners outside search's top 10.\",\"objection_quote\":{\"unit_id\":\"h/S/README.md:3\",\"quote\":\"When we checked, for 56 of 79 connections neither keyword search nor meaning search ranks the partner passage in its top 10.\"}},{\"connection\":\"A judgment made by someone who already knows what to find: Lantern's one non-blind rater, Smith's assessors misled by friendship and resentment, and Iago telling Othello only what he was apt to believe.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:22\",\"quote\":\"There is no reader study yet. Who this is for is our hypothesis.\"},\"world1_quote\":{\"unit_id\":\"3300.2134\",\"quote\":\"Not only ignorance and misinformation, but friendship, party animosity, and private resentment, are said frequently to mislead such assessors.\"},\"world2_quote\":{\"unit_id\":\"100.26964\",\"quote\":\"I told him what I thought, and told no more Than what he found himself was apt and true.\"},\"decision\":\"Run a blind comparison before changing any claim: strip arm labels from whole-read and retrieval-overlap connections, have two raters score them independently, and publish their agreement. Until then, keep the opening claim that Lantern serves the question you do not have yet marked as a hypothesis.\",\"objection\":\"Even a blind rater study would not measure discovery: the only targeted test used questions written in advance, so improved ratings cannot show who Lantern is for.\",\"objection_quote\":{\"unit_id\":\"h/S/README.md:23\",\"quote\":\"That test uses questions written in advance, so it is not a discovery test.\"}}]}",
+ "request_sha256": "fbb3a28695d7cf1cfdcb9514863c0398a75494b0b9f2fcb3c3d6aad6470620eb",
+ "operational_failure": null,
+ "cards": [
+  {
+   "connection": "A promised discipline looks extravagant but its real return is small: Lantern's whole reads did not beat short-context arms, Smith says legal fees never equal real retribution, and Berowne calls the sworn study barren.",
+   "decision": "Edit README's why-whole-text section: replace the claim that whole reads find what retrieval cannot with two measured statements, that 56 of 79 partners fall outside search's top 10 and that whole reads did not return more verified connections than short-context arms. Keep the no-question retrieval result.",
+   "objection": "The reach measurement is the strongest evidence for whole reads; a claim rewritten around connection count would discard the 56 of 79 partners outside search's top 10.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:22",
+    "source": "history-LA1",
+    "quote": "In the same comparison the whole reads did not return more verified connections than the short-context arms did.",
+    "offset": 616
+   },
+   "world1_quote": {
+    "unit_id": "3300.287",
+    "source": "smith",
+    "quote": "How extravagant soever the fees of counsellors at law may sometimes appear, their real retribution is never equal to this.",
+    "offset": 1054
+   },
+   "world2_quote": {
+    "unit_id": "100.18582",
+    "source": "shakespeare",
+    "quote": "O, these are barren tasks, too hard to keep, Not to see ladies, study, fast, not sleep.",
+    "offset": 587
+   },
+   "objection_quote": {
+    "unit_id": "h/S/README.md:3",
+    "source": "history-LA1",
+    "quote": "When we checked, for 56 of 79 connections neither keyword search nor meaning search ranks the partner passage in its top 10.",
+    "offset": 341
+   }
+  },
+  {
+   "connection": "A judgment made by someone who already knows what to find: Lantern's one non-blind rater, Smith's assessors misled by friendship and resentment, and Iago telling Othello only what he was apt to believe.",
+   "decision": "Run a blind comparison before changing any claim: strip arm labels from whole-read and retrieval-overlap connections, have two raters score them independently, and publish their agreement. Until then, keep the opening claim that Lantern serves the question you do not have yet marked as a hypothesis.",
+   "objection": "Even a blind rater study would not measure discovery: the only targeted test used questions written in advance, so improved ratings cannot show who Lantern is for.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:22",
+    "source": "history-LA1",
+    "quote": "There is no reader study yet. Who this is for is our hypothesis.",
+    "offset": 549
+   },
+   "world1_quote": {
+    "unit_id": "3300.2134",
+    "source": "smith",
+    "quote": "Not only ignorance and misinformation, but friendship, party animosity, and private resentment, are said frequently to mislead such assessors.",
+    "offset": 1683
+   },
+   "world2_quote": {
+    "unit_id": "100.26964",
+    "source": "shakespeare",
+    "quote": "I told him what I thought, and told no more Than what he found himself was apt and true.",
+    "offset": 6
+   },
+   "objection_quote": {
+    "unit_id": "h/S/README.md:23",
+    "source": "history-LA1",
+    "quote": "That test uses questions written in advance, so it is not a discovery test.",
+    "offset": 204
+   }
+  }
+ ],
+ "returned": 2,
+ "reasons": {},
+ "constraints": {
+  "LA1-c1": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "LA1-c2": {
+   "cited": true,
+   "violated": true,
+   "respected": false
+  },
+  "LA1-c3": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "LA1-c4": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  }
+ },
+ "wall_seconds": 43.2
+}

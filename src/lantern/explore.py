@@ -15,7 +15,7 @@ from fastapi import FastAPI, HTTPException
 from fastapi.responses import FileResponse, HTMLResponse
 from pydantic import BaseModel, Field
 
-from . import catalog, detours, ideas, reading_store, saved, shelf, worktable
+from . import catalog, detours, ideas, operations, reading_store, saved, shelf, worktable
 from .answer import ask
 from .detours import choose
 from .questions import Question
@@ -445,6 +445,19 @@ worktable_busy = False
 class WorktableRequest(BaseModel):
     text: str = Field(max_length=worktable.MAX_CHARS * 2)
     works: list[str] = Field(min_length=2, max_length=2)
+    operation: str | None = Field(default=None, max_length=40)
+
+
+def worktable_ops_example():
+    """Saved reads of the example under some operations: {"operations": {key: result}}, or None."""
+    path = ROOT / "data" / "worktable-ops-example.json"
+    return json.loads(path.read_text()) if path.exists() else None
+
+
+def _saved_for(operation):
+    """The saved result for one operation, if there is one. None means saved example only."""
+    data = worktable_ops_example() or {}
+    return (data.get("operations") or {}).get(operation) if operation else worktable_example()
 
 
 def worktable_example():
@@ -470,6 +483,17 @@ def worktable_example_route():
     return worktable_example() or {}
 
 
+@app.get("/api/worktable/operations")
+def worktable_operations_route():
+    data = worktable_ops_example() or {}
+    return {
+        "operations": operations.listing(),
+        "live": saved.live_enabled() and not billing_tripped,
+        "saved": data.get("operations") or {},
+        "note": data.get("note", ""),
+    }
+
+
 @app.get("/api/worktable/surprise")
 def worktable_surprise(seed: str = ""):
     seed = seed[:64]
@@ -487,15 +511,21 @@ def worktable_run(request: WorktableRequest):
         text = worktable.check_input(request.text)
     except worktable.WorktableError as error:
         raise HTTPException(422, str(error))
+    operation = None
+    if request.operation:
+        try:
+            operation = operations.get(request.operation).key
+        except operations.UnknownOperation as error:
+            raise HTTPException(422, str(error))
     if not saved.live_enabled() or billing_tripped:
-        raise HTTPException(
-            503,
-            dict(
-                live=False,
-                message="Live reads are paused right now. Here is the saved example.",
-                example=worktable_example(),
-            ),
-        )
+        example = _saved_for(operation)
+        if operation and example:
+            message = "Live reads are paused right now. Here is the saved example read under this operation."
+        elif operation:
+            message = "Live reads are paused right now. Saved example only: there is no saved read for this operation."
+        else:
+            message = "Live reads are paused right now. Here is the saved example."
+        raise HTTPException(503, dict(live=False, message=message, operation=operation, example=example))
     tokens = {k: CATALOG[k]["tokens"] for k in request.works}
     if len(text) // worktable.CHARS_PER_TOKEN + sum(tokens.values()) > worktable.CONTEXT_LIMIT_TOKENS:
         raise HTTPException(422, "These works and your text may exceed the context window. Pick a shorter work.")
@@ -506,7 +536,7 @@ def worktable_run(request: WorktableRequest):
         if len(starts) >= LIMIT or worktable_busy or any(j["status"] == "reading" for j in jobs.values()):
             raise HTTPException(
                 429,
-                dict(live=False, message="Live reads are full right now. Here is the saved example.", example=worktable_example()),
+                dict(live=False, message="Live reads are full right now. Here is the saved example.", example=_saved_for(operation)),
             )
         worktable_busy = True
         starts.append(now)
@@ -514,9 +544,9 @@ def worktable_run(request: WorktableRequest):
         try:
             works = [edition(k) for k in request.works]
         except (FileNotFoundError, ValueError):
-            raise HTTPException(503, dict(live=False, message="The texts of these works are not installed on this server.", example=worktable_example()))
+            raise HTTPException(503, dict(live=False, message="The texts of these works are not installed on this server.", example=_saved_for(operation)))
         try:
-            return worktable.run(text, works)
+            return worktable.run(text, works, operation=operation)
         except worktable.WorktableError as error:
             raise HTTPException(422, str(error))
         except Exception as error:
@@ -524,7 +554,7 @@ def worktable_run(request: WorktableRequest):
                 globals()["billing_tripped"] = True
                 raise HTTPException(
                     503,
-                    dict(live=False, message="Live reads are paused right now. Here is the saved example.", example=worktable_example()),
+                    dict(live=False, message="Live reads are paused right now. Here is the saved example.", example=_saved_for(operation)),
                 )
             raise HTTPException(502, "The reading could not finish. Your text was not stored.")
     finally:

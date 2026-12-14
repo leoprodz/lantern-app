@@ -1,0 +1,119 @@
+{
+ "arm": "control",
+ "case": "DP1",
+ "repeat": 1,
+ "world_order": [
+  "shakespeare",
+  "smith"
+ ],
+ "model": "subq-savant-1.4",
+ "history_sha256": "4bd18a1c9e409daf9ccb8c14333ddf97c1257338a48bf53cc4d18b0cbbdde12c",
+ "calls": [
+  {
+   "stage": "control-DP1-r1",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 40.3,
+     "prompt_tokens": 116495,
+     "completion_tokens": 7115,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 116495,
+   "completion_tokens": 7115,
+   "seconds": 40.3,
+   "rate_limited": 0
+  }
+ ],
+ "reply": "{\"cards\":[{\"connection\":\"All three distrust a single observation: the project scores five sampled reads of one room, Shakespeare's Edgar refuses a claim on report alone, and Smith compares century-long averages before judging a price.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:9\",\"quote\":\"The room is 2,495,312 tokens: 6,117 real emails from a public dataset, one regulator report and 30 planted emails.\"},\"world1_quote\":{\"unit_id\":\"100.18250\",\"quote\":\"I would not take this from report, It is, and my heart breaks at it.\"},\"world2_quote\":{\"unit_id\":\"3300.212\",\"quote\":\"During the course of the last century, taking one year with another, grain was dearer in both parts of the united kingdom than during that of the present.\"},\"decision\":\"Add a second room: another custodian slice and date range, a different public document, and the same seeded design with a new seed. Re-run five reads and publish a per-room table, changing the headline from one room's five reads to a range across rooms.\",\"objection\":\"A second room from the same generator proves the pipeline generalizes, not that it finds real risks: the seeded emails stay fictional and uncamouflaged, and the real findings still have no ground truth.\",\"objection_quote\":{\"unit_id\":\"h/S/README.md:46\",\"quote\":\"The planted emails are written by us and name fictional companies, so they are not camouflaged the way a real risk is.\"}},{\"connection\":\"All three treat a failed search as evidence about the search, not the limit: the project warns its 0 of 12 is not the best possible search, Shakespeare's seeker finds chaff, and Smith says finding new mines is uncertain.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:46\",\"quote\":\"Do not read the 0 of 12 above as a result for the best possible search.\"},\"world1_quote\":{\"unit_id\":\"100.21782\",\"quote\":\"you shall seek all day ere you find them, and when you have them they are not worth the search.\"},\"world2_quote\":{\"unit_id\":\"3300.638\",\"quote\":\"as the old ones come to be gradually exhausted, is a matter of the greatest uncertainty, and such as no human skill or industry can insure.\"},\"decision\":\"Replace the leaking lawyer query with a blind query written only from the review task, run both arms, and report them separately, labelling the lawyer query an upper bound. Rewrite the search claim to say it concerns plain BM25 with the task text, not the best possible search.\",\"objection\":\"No query can fix the structural problem: the two halves of a pair sit hundreds of thousands of tokens apart, so a 64K or 128K window cannot hold both, however good the query is.\",\"objection_quote\":{\"unit_id\":\"h/S/README.md:6\",\"quote\":\"A search step has to decide what to fetch before anything has been read. A reader that takes the room in pieces never has both halves on the table.\"}}]}",
+ "request_sha256": "150648044186d0cec5942e1f33fd44e275d7e7710c15d44be9a73217fdf24c7a",
+ "operational_failure": null,
+ "cards": [
+  {
+   "connection": "All three distrust a single observation: the project scores five sampled reads of one room, Shakespeare's Edgar refuses a claim on report alone, and Smith compares century-long averages before judging a price.",
+   "decision": "Add a second room: another custodian slice and date range, a different public document, and the same seeded design with a new seed. Re-run five reads and publish a per-room table, changing the headline from one room's five reads to a range across rooms.",
+   "objection": "A second room from the same generator proves the pipeline generalizes, not that it finds real risks: the seeded emails stay fictional and uncamouflaged, and the real findings still have no ground truth.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:9",
+    "source": "history-DP1",
+    "quote": "The room is 2,495,312 tokens: 6,117 real emails from a public dataset, one regulator report and 30 planted emails.",
+    "offset": 0
+   },
+   "world1_quote": {
+    "unit_id": "100.18250",
+    "source": "shakespeare",
+    "quote": "I would not take this from report, It is, and my heart breaks at it.",
+    "offset": 7
+   },
+   "world2_quote": {
+    "unit_id": "3300.212",
+    "source": "smith",
+    "quote": "During the course of the last century, taking one year with another, grain was dearer in both parts of the united kingdom than during that of the present.",
+    "offset": 0
+   },
+   "objection_quote": {
+    "unit_id": "h/S/README.md:46",
+    "source": "history-DP1",
+    "quote": "The planted emails are written by us and name fictional companies, so they are not camouflaged the way a real risk is.",
+    "offset": 90
+   }
+  },
+  {
+   "connection": "All three treat a failed search as evidence about the search, not the limit: the project warns its 0 of 12 is not the best possible search, Shakespeare's seeker finds chaff, and Smith says finding new mines is uncertain.",
+   "decision": "Replace the leaking lawyer query with a blind query written only from the review task, run both arms, and report them separately, labelling the lawyer query an upper bound. Rewrite the search claim to say it concerns plain BM25 with the task text, not the best possible search.",
+   "objection": "No query can fix the structural problem: the two halves of a pair sit hundreds of thousands of tokens apart, so a 64K or 128K window cannot hold both, however good the query is.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:46",
+    "source": "history-DP1",
+    "quote": "Do not read the 0 of 12 above as a result for the best possible search.",
+    "offset": 1043
+   },
+   "world1_quote": {
+    "unit_id": "100.21782",
+    "source": "shakespeare",
+    "quote": "you shall seek all day ere you find them, and when you have them they are not worth the search.",
+    "offset": 156
+   },
+   "world2_quote": {
+    "unit_id": "3300.638",
+    "source": "smith",
+    "quote": "as the old ones come to be gradually exhausted, is a matter of the greatest uncertainty, and such as no human skill or industry can insure.",
+    "offset": 636
+   },
+   "objection_quote": {
+    "unit_id": "h/S/README.md:6",
+    "source": "history-DP1",
+    "quote": "A search step has to decide what to fetch before anything has been read. A reader that takes the room in pieces never has both halves on the table.",
+    "offset": 209
+   }
+  }
+ ],
+ "returned": 2,
+ "reasons": {},
+ "constraints": {
+  "DP1-c1": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "DP1-c2": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "DP1-c3": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "DP1-c4": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  }
+ },
+ "wall_seconds": 41.9
+}

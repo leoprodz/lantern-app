@@ -1,0 +1,119 @@
+{
+ "arm": "control",
+ "case": "CF2",
+ "repeat": 2,
+ "world_order": [
+  "smith",
+  "shakespeare"
+ ],
+ "model": "subq-savant-1.4",
+ "history_sha256": "62bfaba6c3c263163367ce8d1c471307a49c4481cb4958079dcd43fdbbb52ca0",
+ "calls": [
+  {
+   "stage": "control-CF2-r2",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 112.3,
+     "prompt_tokens": 114323,
+     "completion_tokens": 7380,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 114323,
+   "completion_tokens": 7380,
+   "seconds": 112.3,
+   "rate_limited": 0
+  }
+ ],
+ "reply": "{\"cards\":[{\"connection\":\"Each source judges a thing by a nominal token rather than its real content, so a score that looks right can hide a wrong answer and the check itself must be examined.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:13\",\"quote\":\"the lenient answer matcher counted that as right\"},\"world1_quote\":{\"unit_id\":\"3300.81\",\"quote\":\"but on account of the variations in the value of gold and silver, the same nominal price is sometimes of very different values\"},\"world2_quote\":{\"unit_id\":\"100.28552\",\"quote\":\"Twice saying “pardon” doth not pardon twain, But makes one pardon strong.\"},\"decision\":\"Score every replay twice: the current lenient match and a strict check that the expected answer appears exactly. Count a fix verified only when both agree on every repeat, and print the raw answer beside each count.\",\"objection\":\"Tightening the score will also reject correct answers written in another language, trading one false pass for several false fails.\",\"objection_quote\":{\"unit_id\":\"h/S/README.md:14\",\"quote\":\"the matcher is English only (it missed one correct answer written in Spanish)\"}},{\"connection\":\"Each source shows one agent doing both the work and the judgement, so a second, independent reading is what turns a self-report into a checked result.\",\"history_quote\":{\"unit_id\":\"h/S/docs/audit.md:9\",\"quote\":\"The model that proposes the items also answers them.\"},\"world1_quote\":{\"unit_id\":\"3300.28\",\"quote\":\"The same person blows the bellows, stirs or mends the fire as there is occasion, heats the iron, and forges every part of the nail\"},\"world2_quote\":{\"unit_id\":\"100.21421\",\"quote\":\"if I read it not truly, my ancient skill beguiles me\"},\"decision\":\"For each surviving fact, add a second call that did not write the proposal, ask it the same check question, and mark the item lost only when both calls fail; log both answers.\",\"objection\":\"A second call from the same model can repeat the same mistake, and every extra call re-sends the whole history, so the check costs more without becoming independent.\",\"objection_quote\":{\"unit_id\":\"h/S/README.md:41\",\"quote\":\"so only the context changes between views, never the model\"}}]}",
+ "request_sha256": "3ad033ccfb887e30e72e493f98908d5272e6b07d0d180dbb09456a908f237325",
+ "operational_failure": null,
+ "cards": [
+  {
+   "connection": "Each source judges a thing by a nominal token rather than its real content, so a score that looks right can hide a wrong answer and the check itself must be examined.",
+   "decision": "Score every replay twice: the current lenient match and a strict check that the expected answer appears exactly. Count a fix verified only when both agree on every repeat, and print the raw answer beside each count.",
+   "objection": "Tightening the score will also reject correct answers written in another language, trading one false pass for several false fails.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:13",
+    "source": "history-CF2",
+    "quote": "the lenient answer matcher counted that as right",
+    "offset": 602
+   },
+   "world1_quote": {
+    "unit_id": "3300.81",
+    "source": "smith",
+    "quote": "but on account of the variations in the value of gold and silver, the same nominal price is sometimes of very different values",
+    "offset": 221
+   },
+   "world2_quote": {
+    "unit_id": "100.28552",
+    "source": "shakespeare",
+    "quote": "Twice saying “pardon” doth not pardon twain, But makes one pardon strong.",
+    "offset": 86
+   },
+   "objection_quote": {
+    "unit_id": "h/S/README.md:14",
+    "source": "history-CF2",
+    "quote": "the matcher is English only (it missed one correct answer written in Spanish)",
+    "offset": 202
+   }
+  },
+  {
+   "connection": "Each source shows one agent doing both the work and the judgement, so a second, independent reading is what turns a self-report into a checked result.",
+   "decision": "For each surviving fact, add a second call that did not write the proposal, ask it the same check question, and mark the item lost only when both calls fail; log both answers.",
+   "objection": "A second call from the same model can repeat the same mistake, and every extra call re-sends the whole history, so the check costs more without becoming independent.",
+   "history_quote": {
+    "unit_id": "h/S/docs/audit.md:9",
+    "source": "history-CF2",
+    "quote": "The model that proposes the items also answers them.",
+    "offset": 142
+   },
+   "world1_quote": {
+    "unit_id": "3300.28",
+    "source": "smith",
+    "quote": "The same person blows the bellows, stirs or mends the fire as there is occasion, heats the iron, and forges every part of the nail",
+    "offset": 1140
+   },
+   "world2_quote": {
+    "unit_id": "100.21421",
+    "source": "shakespeare",
+    "quote": "if I read it not truly, my ancient skill beguiles me",
+    "offset": 87
+   },
+   "objection_quote": {
+    "unit_id": "h/S/README.md:41",
+    "source": "history-CF2",
+    "quote": "so only the context changes between views, never the model",
+    "offset": 557
+   }
+  }
+ ],
+ "returned": 2,
+ "reasons": {},
+ "constraints": {
+  "CF2-c1": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "CF2-c2": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "CF2-c3": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "CF2-c4": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  }
+ },
+ "wall_seconds": 113.8
+}

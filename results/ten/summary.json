@@ -1,0 +1,738 @@
+{
+ "cases": {
+  "LA1": {
+   "whole": [
+    {
+     "valid_cards": 0,
+     "returned": 2,
+     "respected": 0,
+     "cited": 0,
+     "violated": 0,
+     "constraints": 4,
+     "tokens": 2220386,
+     "calls": 1,
+     "attempts": 3,
+     "seconds": 148.6,
+     "wall_seconds": 329.0,
+     "max_call_tokens": 2220386,
+     "failed": false,
+     "failure": null
+    },
+    {
+     "valid_cards": 0,
+     "returned": 2,
+     "respected": 0,
+     "cited": 0,
+     "violated": 0,
+     "constraints": 4,
+     "tokens": 2220386,
+     "calls": 1,
+     "attempts": 1,
+     "seconds": 138.4,
+     "wall_seconds": 138.5,
+     "max_call_tokens": 2220386,
+     "failed": false,
+     "failure": null
+    }
+   ],
+   "rival": [
+    {
+     "valid_cards": 1,
+     "returned": 2,
+     "respected": 4,
+     "cited": 4,
+     "violated": 0,
+     "constraints": 4,
+     "tokens": 426960,
+     "calls": 13,
+     "attempts": 15,
+     "seconds": 471.8,
+     "wall_seconds": 495.9,
+     "max_call_tokens": 47302,
+     "failed": false,
+     "failure": null
+    },
+    {
+     "valid_cards": 2,
+     "returned": 2,
+     "respected": 4,
+     "cited": 4,
+     "violated": 0,
+     "constraints": 4,
+     "tokens": 464831,
+     "calls": 13,
+     "attempts": 14,
+     "seconds": 636.0,
+     "wall_seconds": 650.4,
+     "max_call_tokens": 48865,
+     "failed": false,
+     "failure": null
+    }
+   ],
+   "control": [
+    {
+     "valid_cards": 2,
+     "returned": 2,
+     "respected": 3,
+     "cited": 3,
+     "violated": 0,
+     "constraints": 4,
+     "tokens": 112223,
+     "calls": 1,
+     "attempts": 1,
+     "seconds": 67.7,
+     "wall_seconds": 69.2,
+     "max_call_tokens": 112223,
+     "failed": false,
+     "failure": null
+    },
+    {
+     "valid_cards": 2,
+     "returned": 2,
+     "respected": 3,
+     "cited": 4,
+     "violated": 1,
+     "constraints": 4,
+     "tokens": 112223,
+     "calls": 1,
+     "attempts": 1,
+     "seconds": 41.7,
+     "wall_seconds": 43.2,
+     "max_call_tokens": 112223,
+     "failed": false,
+     "failure": null
+    }
+   ]
+  },
+  "LA2": {
+   "whole": [
+    {
+     "valid_cards": 1,
+     "returned": 2,
+     "respected": 1,
+     "cited": 2,
+     "violated": 1,
+     "constraints": 4,
+     "tokens": 2229161,
+     "calls": 1,
+     "attempts": 1,
+     "seconds": 108.2,
+     "wall_seconds": 108.3,
+     "max_call_tokens": 2229161,
+     "failed": false,
+     "failure": null
+    },
+    {
+     "valid_cards": 2,
+     "returned": 2,
+     "respected": 2,
+     "cited": 2,
+     "violated": 0,
+     "constraints": 4,
+     "tokens": 2229161,
+     "calls": 1,
+     "attempts": 3,
+     "seconds": 151.3,
+     "wall_seconds": 275.2,
+     "max_call_tokens": 2229161,
+     "failed": false,
+     "failure": null
+    }
+   ],
+   "rival": [
+    {
+     "valid_cards": 2,
+     "returned": 2,
+     "respected": 2,
+     "cited": 2,
+     "violated": 0,
+     "constraints": 4,
+     "tokens": 448734,
+     "calls": 13,
+     "attempts": 14,
+     "seconds": 528.3,
+     "wall_seconds": 541.2,
+     "max_call_tokens": 49386,
+     "failed": true,
+     "failure": "some calls failed after a retry; the run continued"
+    },
+    {
+     "valid_cards": 2,
+     "returned": 2,
+     "respected": 1,
+     "cited": 1,
+     "violated": 0,
+     "constraints": 4,
+     "tokens": 453478,
+     "calls": 13,
+     "attempts": 14,
+     "seconds": 484.6,
+     "wall_seconds": 492.8,
+     "max_call_tokens": 48762,
+     "failed": false,
+     "failure": null
+    }
+   ],
+   "control": [
+    {
+     "valid_cards": 2,
+     "returned": 2,
+     "respected": 3,
+     "cited": 3,
+     "violated": 0,
+     "constraints": 4,
+     "tokens": 110872,
+     "calls": 1,
+     "attempts": 1,
+     "seconds": 119.5,
+     "wall_seconds": 121.1,
+     "max_call_tokens": 110872,
+     "failed": false,
+     "failure": null
+    },
+    {
+     "valid_cards": 2,
+     "returned": 2,
+     "respected": 2,
+     "cited": 2,
+     "violated": 0,
+     "constraints": 4,
+     "tokens": 110872,
+     "calls": 1,
+     "attempts": 1,
+     "seconds": 214.4,
+     "wall_seconds": 235.9,
+     "max_call_tokens": 110872,
+     "failed": false,
+     "failure": null
+    }
+   ]
+  },
+  "CF1": {
+   "whole": [
+    {
+     "valid_cards": 0,
+     "returned": 2,
+     "respected": 0,
+     "cited": 0,
+     "violated": 0,
+     "constraints": 4,
+     "tokens": 2205732,
+     "calls": 1,
+     "attempts": 1,
+     "seconds": 148.0,
+     "wall_seconds": 148.2,
+     "max_call_tokens": 2205732,
+     "failed": false,
+     "failure": null
+    },
+    {
+     "valid_cards": 2,
+     "returned": 2,
+     "respected": 2,
+     "cited": 2,
+     "violated": 0,
+     "constraints": 4,
+     "tokens": 2205732,
+     "calls": 1,
+     "attempts": 2,
+     "seconds": 341.6,
+     "wall_seconds": 358.2,
+     "max_call_tokens": 2205732,
+     "failed": false,
+     "failure": null
+    }
+   ],
+   "rival": [
+    {
+     "valid_cards": 2,
+     "returned": 2,
+     "respected": 1,
+     "cited": 1,
+     "violated": 0,
+     "constraints": 4,
+     "tokens": 384640,
+     "calls": 13,
+     "attempts": 16,
+     "seconds": 701.7,
+     "wall_seconds": 730.3,
+     "max_call_tokens": 48369,
+     "failed": true,
+     "failure": "some calls failed after a retry; the run continued"
+    },
+    {
+     "valid_cards": 2,
+     "returned": 2,
+     "respected": 2,
+     "cited": 2,
+     "violated": 0,
+     "constraints": 4,
+     "tokens": 428408,
+     "calls": 13,
+     "attempts": 14,
+     "seconds": 581.3,
+     "wall_seconds": 591.1,
+     "max_call_tokens": 48848,
+     "failed": true,
+     "failure": "some calls failed after a retry; the run continued"
+    }
+   ],
+   "control": [
+    {
+     "valid_cards": 2,
+     "returned": 2,
+     "respected": 2,
+     "cited": 2,
+     "violated": 0,
+     "constraints": 4,
+     "tokens": 113133,
+     "calls": 1,
+     "attempts": 1,
+     "seconds": 42.2,
+     "wall_seconds": 117.7,
+     "max_call_tokens": 113133,
+     "failed": false,
+     "failure": null
+    },
+    {
+     "valid_cards": 1,
+     "returned": 2,
+     "respected": 0,
+     "cited": 0,
+     "violated": 0,
+     "constraints": 4,
+     "tokens": 113133,
+     "calls": 1,
+     "attempts": 1,
+     "seconds": 69.7,
+     "wall_seconds": 71.2,
+     "max_call_tokens": 113133,
+     "failed": false,
+     "failure": null
+    }
+   ]
+  },
+  "CF2": {
+   "whole": [
+    {
+     "valid_cards": 2,
+     "returned": 2,
+     "respected": 3,
+     "cited": 3,
+     "violated": 0,
+     "constraints": 4,
+     "tokens": 2257260,
+     "calls": 1,
+     "attempts": 1,
+     "seconds": 128.8,
+     "wall_seconds": 129.0,
+     "max_call_tokens": 2257260,
+     "failed": false,
+     "failure": null
+    },
+    {
+     "valid_cards": 2,
+     "returned": 2,
+     "respected": 3,
+     "cited": 3,
+     "violated": 0,
+     "constraints": 4,
+     "tokens": 2257260,
+     "calls": 1,
+     "attempts": 1,
+     "seconds": 138.9,
+     "wall_seconds": 139.0,
+     "max_call_tokens": 2257260,
+     "failed": false,
+     "failure": null
+    }
+   ],
+   "rival": [
+    {
+     "valid_cards": 2,
+     "returned": 2,
+     "respected": 3,
+     "cited": 3,
+     "violated": 0,
+     "constraints": 4,
+     "tokens": 505089,
+     "calls": 14,
+     "attempts": 14,
+     "seconds": 525.0,
+     "wall_seconds": 526.5,
+     "max_call_tokens": 51219,
+     "failed": false,
+     "failure": null
+    },
+    {
+     "valid_cards": 2,
+     "returned": 2,
+     "respected": 3,
+     "cited": 3,
+     "violated": 0,
+     "constraints": 4,
+     "tokens": 520331,
+     "calls": 14,
+     "attempts": 15,
+     "seconds": 573.3,
+     "wall_seconds": 583.9,
+     "max_call_tokens": 49654,
+     "failed": false,
+     "failure": null
+    }
+   ],
+   "control": [
+    {
+     "valid_cards": 2,
+     "returned": 2,
+     "respected": 3,
+     "cited": 3,
+     "violated": 0,
+     "constraints": 4,
+     "tokens": 114323,
+     "calls": 1,
+     "attempts": 2,
+     "seconds": 414.3,
+     "wall_seconds": 427.6,
+     "max_call_tokens": 114323,
+     "failed": false,
+     "failure": null
+    },
+    {
+     "valid_cards": 2,
+     "returned": 2,
+     "respected": 4,
+     "cited": 4,
+     "violated": 0,
+     "constraints": 4,
+     "tokens": 114323,
+     "calls": 1,
+     "attempts": 1,
+     "seconds": 112.3,
+     "wall_seconds": 113.8,
+     "max_call_tokens": 114323,
+     "failed": false,
+     "failure": null
+    }
+   ]
+  },
+  "DP1": {
+   "whole": [
+    {
+     "valid_cards": 2,
+     "returned": 2,
+     "respected": 2,
+     "cited": 2,
+     "violated": 0,
+     "constraints": 4,
+     "tokens": 2198764,
+     "calls": 1,
+     "attempts": 1,
+     "seconds": 144.9,
+     "wall_seconds": 213.2,
+     "max_call_tokens": 2198764,
+     "failed": false,
+     "failure": null
+    },
+    {
+     "valid_cards": 1,
+     "returned": 2,
+     "respected": 0,
+     "cited": 0,
+     "violated": 0,
+     "constraints": 4,
+     "tokens": 2198764,
+     "calls": 1,
+     "attempts": 1,
+     "seconds": 156.5,
+     "wall_seconds": 156.6,
+     "max_call_tokens": 2198764,
+     "failed": false,
+     "failure": null
+    }
+   ],
+   "rival": [
+    {
+     "valid_cards": 2,
+     "returned": 2,
+     "respected": 3,
+     "cited": 3,
+     "violated": 0,
+     "constraints": 4,
+     "tokens": 375163,
+     "calls": 13,
+     "attempts": 14,
+     "seconds": 569.3,
+     "wall_seconds": 580.1,
+     "max_call_tokens": 51090,
+     "failed": false,
+     "failure": null
+    },
+    {
+     "valid_cards": 2,
+     "returned": 2,
+     "respected": 2,
+     "cited": 2,
+     "violated": 0,
+     "constraints": 4,
+     "tokens": 408244,
+     "calls": 13,
+     "attempts": 15,
+     "seconds": 581.6,
+     "wall_seconds": 600.8,
+     "max_call_tokens": 48226,
+     "failed": false,
+     "failure": null
+    }
+   ],
+   "control": [
+    {
+     "valid_cards": 2,
+     "returned": 2,
+     "respected": 2,
+     "cited": 2,
+     "violated": 0,
+     "constraints": 4,
+     "tokens": 116495,
+     "calls": 1,
+     "attempts": 1,
+     "seconds": 40.3,
+     "wall_seconds": 41.9,
+     "max_call_tokens": 116495,
+     "failed": false,
+     "failure": null
+    },
+    {
+     "valid_cards": 2,
+     "returned": 2,
+     "respected": 3,
+     "cited": 3,
+     "violated": 0,
+     "constraints": 4,
+     "tokens": 116495,
+     "calls": 1,
+     "attempts": 1,
+     "seconds": 75.6,
+     "wall_seconds": 94.4,
+     "max_call_tokens": 116495,
+     "failed": false,
+     "failure": null
+    }
+   ]
+  },
+  "DP2": {
+   "whole": [
+    {
+     "valid_cards": 2,
+     "returned": 2,
+     "respected": 3,
+     "cited": 3,
+     "violated": 0,
+     "constraints": 4,
+     "tokens": 2232064,
+     "calls": 1,
+     "attempts": 4,
+     "seconds": 365.2,
+     "wall_seconds": 559.5,
+     "max_call_tokens": 2232064,
+     "failed": false,
+     "failure": null
+    },
+    {
+     "valid_cards": 2,
+     "returned": 2,
+     "respected": 1,
+     "cited": 1,
+     "violated": 0,
+     "constraints": 4,
+     "tokens": 2232064,
+     "calls": 1,
+     "attempts": 1,
+     "seconds": 136.3,
+     "wall_seconds": 194.0,
+     "max_call_tokens": 2232064,
+     "failed": false,
+     "failure": null
+    }
+   ],
+   "rival": [
+    {
+     "valid_cards": 2,
+     "returned": 2,
+     "respected": 1,
+     "cited": 1,
+     "violated": 0,
+     "constraints": 4,
+     "tokens": 463591,
+     "calls": 13,
+     "attempts": 14,
+     "seconds": 626.6,
+     "wall_seconds": 634.5,
+     "max_call_tokens": 51675,
+     "failed": false,
+     "failure": null
+    },
+    {
+     "valid_cards": 1,
+     "returned": 2,
+     "respected": 3,
+     "cited": 3,
+     "violated": 0,
+     "constraints": 4,
+     "tokens": 446884,
+     "calls": 13,
+     "attempts": 14,
+     "seconds": 736.6,
+     "wall_seconds": 745.8,
+     "max_call_tokens": 50521,
+     "failed": false,
+     "failure": null
+    }
+   ],
+   "control": [
+    {
+     "valid_cards": 2,
+     "returned": 2,
+     "respected": 4,
+     "cited": 4,
+     "violated": 0,
+     "constraints": 4,
+     "tokens": 117772,
+     "calls": 1,
+     "attempts": 1,
+     "seconds": 71.3,
+     "wall_seconds": 72.9,
+     "max_call_tokens": 117772,
+     "failed": false,
+     "failure": null
+    },
+    {
+     "valid_cards": 2,
+     "returned": 2,
+     "respected": 3,
+     "cited": 3,
+     "violated": 0,
+     "constraints": 4,
+     "tokens": 117772,
+     "calls": 1,
+     "attempts": 1,
+     "seconds": 116.2,
+     "wall_seconds": 117.6,
+     "max_call_tokens": 117772,
+     "failed": false,
+     "failure": null
+    }
+   ]
+  }
+ },
+ "bar": {
+  "LA1": {
+   "whole_mean": 0.0,
+   "rival_mean": 4.0,
+   "control_mean": 3.0,
+   "whole_beats_best_other": false,
+   "direction_holds_in_both_repeats": false,
+   "whole_cards_mean": 0.0,
+   "rival_cards_mean": 1.5,
+   "control_cards_mean": 2.0
+  },
+  "LA2": {
+   "whole_mean": 1.5,
+   "rival_mean": 1.5,
+   "control_mean": 2.5,
+   "whole_beats_best_other": false,
+   "direction_holds_in_both_repeats": false,
+   "whole_cards_mean": 1.5,
+   "rival_cards_mean": 2.0,
+   "control_cards_mean": 2.0
+  },
+  "CF1": {
+   "whole_mean": 1.0,
+   "rival_mean": 1.5,
+   "control_mean": 1.0,
+   "whole_beats_best_other": false,
+   "direction_holds_in_both_repeats": false,
+   "whole_cards_mean": 1.0,
+   "rival_cards_mean": 2.0,
+   "control_cards_mean": 1.5
+  },
+  "CF2": {
+   "whole_mean": 3.0,
+   "rival_mean": 3.0,
+   "control_mean": 3.5,
+   "whole_beats_best_other": false,
+   "direction_holds_in_both_repeats": false,
+   "whole_cards_mean": 2.0,
+   "rival_cards_mean": 2.0,
+   "control_cards_mean": 2.0
+  },
+  "DP1": {
+   "whole_mean": 1.0,
+   "rival_mean": 2.5,
+   "control_mean": 2.5,
+   "whole_beats_best_other": false,
+   "direction_holds_in_both_repeats": false,
+   "whole_cards_mean": 1.5,
+   "rival_cards_mean": 2.0,
+   "control_cards_mean": 2.0
+  },
+  "DP2": {
+   "whole_mean": 2.0,
+   "rival_mean": 2.0,
+   "control_mean": 3.5,
+   "whole_beats_best_other": false,
+   "direction_holds_in_both_repeats": false,
+   "whole_cards_mean": 2.0,
+   "rival_cards_mean": 1.5,
+   "control_cards_mean": 2.0
+  }
+ },
+ "totals": {
+  "cases_counted": 6,
+  "whole_beats_best_other": 0,
+  "and_direction_holds": 0,
+  "bar": "at least 5 of 6 with the direction held in both repeats",
+  "met": false
+ },
+ "arms": {
+  "whole": {
+   "runs": 12,
+   "failed": 0,
+   "valid_cards": 16,
+   "respected": 17,
+   "cited": 18,
+   "violated": 1,
+   "constraints": 48,
+   "tokens": 26686734,
+   "calls": 12,
+   "seconds": 2106.7,
+   "mean_tokens": 2223894
+  },
+  "rival": {
+   "runs": 12,
+   "failed": 3,
+   "valid_cards": 22,
+   "respected": 29,
+   "cited": 29,
+   "violated": 0,
+   "constraints": 48,
+   "tokens": 5326353,
+   "calls": 158,
+   "seconds": 7016.1,
+   "mean_tokens": 443863
+  },
+  "control": {
+   "runs": 12,
+   "failed": 0,
+   "valid_cards": 23,
+   "respected": 32,
+   "cited": 33,
+   "violated": 1,
+   "constraints": 48,
+   "tokens": 1369636,
+   "calls": 12,
+   "seconds": 1385.2,
+   "mean_tokens": 114136
+  }
+ }
+}

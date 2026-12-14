@@ -42,9 +42,11 @@ def main(argv: list[str] | None = None) -> int:
     ask_cmd.add_argument("--json", action="store_true")
 
     wt = sub.add_parser("worktable", help="your own object and two folders of your own text, read together in one request")
-    wt.add_argument("--object", required=True, help="file with the question or draft you are stuck on")
-    wt.add_argument("--world1", required=True, help="folder of .txt/.md files (World 1)")
-    wt.add_argument("--world2", required=True, help="folder of .txt/.md files (World 2)")
+    wt.add_argument("--object", help="file with the question or draft you are stuck on")
+    wt.add_argument("--world1", help="folder of .txt/.md files (World 1)")
+    wt.add_argument("--world2", help="folder of .txt/.md files (World 2)")
+    wt.add_argument("--operation", help="read the three sources under one operation (see --list-operations)")
+    wt.add_argument("--list-operations", action="store_true", help="print the eight operations and stop")
     wt.add_argument("--json", action="store_true")
     wt.add_argument("--dry-run", action="store_true", help="report the token estimate and stop; sends nothing")
 
@@ -53,9 +55,20 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "worktable":
         from pathlib import Path
 
-        from . import worktable
+        from . import operations, worktable
         from .ownworlds import OwnWorldError, load_folder
 
+        if args.list_operations:
+            for op in operations.OPERATIONS:
+                print(f"{op.key}\t{op.name}: {op.hint}")
+            return 0
+        if not (args.object and args.world1 and args.world2):
+            raise SystemExit("worktable needs --object, --world1 and --world2 (or --list-operations).")
+        if args.operation:
+            try:
+                args.operation = operations.get(args.operation).key
+            except operations.UnknownOperation as error:
+                raise SystemExit(str(error))
         try:
             text = worktable.check_input(Path(args.object).read_text(encoding="utf-8"))
             works = [load_folder(args.world1, "world1"), load_folder(args.world2, "world2")]
@@ -67,7 +80,7 @@ def main(argv: list[str] | None = None) -> int:
             raise SystemExit(f"About {estimate:,} tokens is over the {worktable.CONTEXT_LIMIT_TOKENS:,} token limit.")
         if args.dry_run:
             return 0
-        result = worktable.run(text, works)
+        result = worktable.run(text, works, operation=args.operation)
         if args.json:
             print(json.dumps(result, indent=2, ensure_ascii=False))
         else:

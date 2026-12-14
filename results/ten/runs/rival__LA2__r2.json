@@ -1,0 +1,812 @@
+{
+ "arm": "rival",
+ "case": "LA2",
+ "repeat": 2,
+ "world_order": [
+  "smith",
+  "shakespeare"
+ ],
+ "model": "subq-savant-1.4",
+ "history_sha256": "79710fb6a85659c80f5f72f0bfa0cb7b992ca494a5447e6244b9b7d9d41d4cf6",
+ "calls": [
+  {
+   "stage": "hist-index-0",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 63.3,
+     "prompt_tokens": 45799,
+     "completion_tokens": 5238,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 45799,
+   "completion_tokens": 5238,
+   "seconds": 63.3,
+   "rate_limited": 0
+  },
+  {
+   "stage": "hist-index-1",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 24.9,
+     "prompt_tokens": 45458,
+     "completion_tokens": 4674,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 45458,
+   "completion_tokens": 4674,
+   "seconds": 24.9,
+   "rate_limited": 0
+  },
+  {
+   "stage": "hist-merge",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 21.9,
+     "prompt_tokens": 986,
+     "completion_tokens": 2556,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 986,
+   "completion_tokens": 2556,
+   "seconds": 21.9,
+   "rate_limited": 0
+  },
+  {
+   "stage": "plan",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 26.2,
+     "prompt_tokens": 6120,
+     "completion_tokens": 1287,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 6120,
+   "completion_tokens": 1287,
+   "seconds": 26.2,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-0",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 59.3,
+     "prompt_tokens": 48126,
+     "completion_tokens": 4000,
+     "finish": "length",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 48126,
+   "completion_tokens": 4000,
+   "seconds": 59.3,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-1",
+   "attempts": [
+    {
+     "ok": false,
+     "seconds": 29.5,
+     "prompt_tokens": 48062,
+     "completion_tokens": 4000,
+     "finish": "length",
+     "error": "empty reply"
+    },
+    {
+     "ok": true,
+     "seconds": 20.1,
+     "prompt_tokens": 48062,
+     "completion_tokens": 2463,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 48062,
+   "completion_tokens": 6463,
+   "seconds": 49.6,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-2",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 32.1,
+     "prompt_tokens": 31459,
+     "completion_tokens": 1738,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 31459,
+   "completion_tokens": 1738,
+   "seconds": 32.1,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-3",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 18.1,
+     "prompt_tokens": 47182,
+     "completion_tokens": 2651,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 47182,
+   "completion_tokens": 2651,
+   "seconds": 18.1,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-4",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 56.8,
+     "prompt_tokens": 48762,
+     "completion_tokens": 3354,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 48762,
+   "completion_tokens": 3354,
+   "seconds": 56.8,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-5",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 36.6,
+     "prompt_tokens": 15226,
+     "completion_tokens": 2833,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 15226,
+   "completion_tokens": 2833,
+   "seconds": 36.6,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-6",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 18.5,
+     "prompt_tokens": 35996,
+     "completion_tokens": 2582,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 35996,
+   "completion_tokens": 2582,
+   "seconds": 18.5,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-7",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 34.2,
+     "prompt_tokens": 35810,
+     "completion_tokens": 2317,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 35810,
+   "completion_tokens": 2317,
+   "seconds": 34.2,
+   "rate_limited": 0
+  },
+  {
+   "stage": "synth",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 43.1,
+     "prompt_tokens": 44492,
+     "completion_tokens": 3360,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 44492,
+   "completion_tokens": 3360,
+   "seconds": 43.1,
+   "rate_limited": 0
+  }
+ ],
+ "reply": "{\"cards\":[{\"connection\":\"Each source makes the maker's own varied material the engine of judgment: Lantern already resolves local files, Smith says the ploughman's understanding surpasses the narrow mechanic's, and Helena locates remedies in ourselves.\",\"history_quote\":{\"unit_id\":\"h/S/src/lantern/sources.py:33\",\"quote\":\"if path.is_file():\\n        text = path.read_text(encoding=\\\"utf-8\\\", errors=\\\"replace\\\")\"},\"world1_quote\":{\"unit_id\":\"3300.343\",\"quote\":\"His understanding, however, being accustomed to consider a greater variety of objects, is generally much superior to that of the other\"},\"world2_quote\":{\"unit_id\":\"100.392\",\"quote\":\"Our remedies oft in ourselves do lie, Which we ascribe to heaven\"},\"decision\":\"Add a maker_source field to Request and collision.generate: resolve the maker's file through sources.resolve into a local Corpus with its own license, let it supply the focus, and keep it non-citable until stored with a digest.\",\"objection\":\"The maker's file would enter outside the shelf's written hiding rule and the public-domain catalog path, so private text could be stored or shown without an explicit rights decision.\",\"objection_quote\":{\"unit_id\":\"h/S/CORPUS_RIGHTS.md:5\",\"quote\":\"No private documents, email archives, API responses, user histories, or credentials are included here.\"}},{\"connection\":\"All three separate what a display measures from what it proves: Lantern's reach ranks show coverage while its rating means are noise-bound, Smith says money price does not prove national wealth, and Othello demands ocular proof.\",\"history_quote\":{\"unit_id\":\"h/Defea47d/README.md:4\",\"quote\":\"Lantern sends complete works together to Savant, SubQ's long-context model, about 1 to 3.5 million tokens per request, with nothing chosen in advance.\"},\"world1_quote\":{\"unit_id\":\"3300.643\",\"quote\":\"As the low value of gold and silver, therefore, is no proof of the wealth and flourishing state of the country where it takes place\"},\"world2_quote\":{\"unit_id\":\"100.26262\",\"quote\":\"Villain, be sure thou prove my love a whore; Be sure of it. Give me the ocular proof\"},\"decision\":\"Keep the 128K slice as the default read for rated quality and rewrite the README to describe the whole read as coverage of distant cross-work pairs, citing the reach ranks, not a quality win, until a repeated multi-rater test separates the arms.\",\"objection\":\"The coverage claim rests on one small embedding model and a top 10 cut, so distant partners may be an artifact of those two methods; keeping the slice as default while advertising coverage could mislead makers either way.\",\"objection_quote\":{\"unit_id\":\"h/Defea47d/README.md:23\",\"quote\":\"The ranks come from two specific methods, one small embedding model and a top 10 cut.\"}}]}",
+ "queries": [
+  "how a maker's own material becomes part of the request",
+  "whole work reading compared with a short slice",
+  "what reading everything at once adds to understanding",
+  "blind quality ratings from a single reader",
+  "exact quotes as proof of place not truth",
+  "hidden discoveries and written rules for showing them",
+  "public domain limits and private source keys",
+  "what next change serves the maker's project"
+ ],
+ "notes": [
+  {
+   "query": 1,
+   "kind": "connection",
+   "text": "Whole-work reads surface connections that search misses: for 56 of 79, the partner is outside both top-10 lists, and joined passages sit a median 890,146 tokens apart. This is distant linking, not retrieval.",
+   "unit_ids": [
+    "h/S/README.md:42"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "contradiction",
+   "text": "Fair comparison contradicts simple whole-read superiority: WHOLE scored 2.72 verified per pair, 75% pass, 2.98 surprise; SLICES-128K scored 3.19, 81%, 3.16. The slice did not lose.",
+   "unit_ids": [
+    "h/S/results/fair-comparison.md:5"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "constraint",
+   "text": "The same rater re-scored identical items 0.3–0.4 apart; 0.1–0.2 between arms is noise. So \"matched\" is defensible, but these means cannot justify claiming the whole read is better.",
+   "unit_ids": [
+    "h/S/results/fair-comparison.md:4"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "contradiction",
+   "text": "On 71 fresh papers the whole read returned fewer verified connections than short arms and was higher only on non-obviousness. Whole-work reading adds surprise, not more grounded ideas, in that experiment.",
+   "unit_ids": [
+    "h/S/results/fresh-papers.md:5"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "constraint",
+   "text": "Lantern's card and request are built around two library works; no field carries the maker's own project. The next change must add the maker's material as a first-class source, not just reword the prompt.",
+   "unit_ids": [
+    "h/S/README.md:15",
+    "h/S/src/lantern/explore.py:37"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "connection",
+   "text": "The README change describes whole reads as complete works sent together, with nothing chosen in advance. Preserve that property when adding the maker's project; otherwise Lantern becomes another retrieval tool.",
+   "unit_ids": [
+    "h/Defea47d/README.md:4"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "connection",
+   "text": "Smith notes the ploughman's understanding surpasses the specialized mechanic's because it weighs a greater variety of objects [3300.343]; in civilized society that same variety of occupations exercises minds in endless comparisons and combinations [3300.1942].",
+   "unit_ids": [
+    "3300.343",
+    "3300.1942"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "contradiction",
+   "text": "fair-comparison.md reports lexical slices verified more connections than the whole read in 9 of 16 pairs, tied in 2, fewer in 5; reading everything is not uniformly better than targeted slices.",
+   "unit_ids": [
+    "h/S/results/fair-comparison.md:6"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "constraint",
+   "text": "README says the targeted test's questions were written in advance, so it is not a discovery test [h/S/README.md:46]; any description of what whole reading adds cannot cite it as evidence of new discovery.",
+   "unit_ids": [
+    "h/S/README.md:46"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "connection",
+   "text": "Ulysses warns that when degree is removed everything 'includes itself in power' and appetite eats itself up [100.34995]; a whole read without ranking and verification degenerates the same way.",
+   "unit_ids": [
+    "100.34995"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "connection",
+   "text": "Hermia sees things 'with parted eye, When everything seems double' [100.24321]; a maker reading their own material beside two works sees each idea twice, in the library and in their project.",
+   "unit_ids": [
+    "100.24321"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "constraint",
+   "text": "Every quote must be an exact piece of the cited passage and come from the works that were requested [h/S/README.md:25]; whole-read claims stay honest only if they survive this check, with dropped connections reported.",
+   "unit_ids": [
+    "h/S/README.md:25"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "contradiction",
+   "text": "The README pitches Lantern to makers who need their own ideas, yet Request exposes only library worlds, sections, and read_key; there is no field for the maker's material.",
+   "unit_ids": [
+    "h/S/README.md:3",
+    "h/S/src/lantern/explore.py:31"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "constraint",
+   "text": "collision.verify accepts exactly three sources, each a known library unit with an exact quote. Maker text cannot be cited unless it becomes a local corpus; otherwise pass it as context, not a source.",
+   "unit_ids": [
+    "h/S/src/lantern/collision.py:5"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "constraint",
+   "text": "README's rating rule is the key limit: one rater, one run per pair, and identical items varied 0.3–0.4; 0.1–0.2 gaps are noise. A 128K-vs-full claim needs repeated blind ratings.",
+   "unit_ids": [
+    "h/S/README.md:36"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "connection",
+   "text": "Fresh-papers evaluation already uses a blind rater from another model family for shared idea, non-obviousness, and quote support. Reuse that design for maker-material tests, but add more than one reader.",
+   "unit_ids": [
+    "h/S/results/fresh-papers.md:3"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "connection",
+   "text": "Reach summary compares short slices with full read across all unique pairs; equal blind quality would not mean equal coverage, because full read can surface deeper cross-work pairs. Describe the gain as coverage, not higher score.",
+   "unit_ids": [
+    "h/S/results/reach-summary.md:13",
+    "h/S/scripts/reach_summary.py:5"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "connection",
+   "text": "History's Timon–Smith example shows the product value: cross-world pairing produced a maker-style idea from gold in Shakespeare and circulation in Wealth of Nations. Keep cross-world sources while adding the maker's question.",
+   "unit_ids": [
+    "h/Defea47d/README.md:11",
+    "3300.755",
+    "100.33754"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "connection",
+   "text": "Maker material already has an ingestion path: sources resolves local files/directories and /api/shelf/add stores them; ideas.build still scopes only two library books. Next change: route maker text into that scope.",
+   "unit_ids": [
+    "h/S/src/lantern/sources.py:33",
+    "h/S/src/lantern/server.py:17",
+    "h/S/src/lantern/ideas.py:7"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "constraint",
+   "text": "Any maker text must become a Corpus with digest checks, and every displayed quote must remain an exact span of its edition; exactness establishes place, not truth.",
+   "unit_ids": [
+    "h/S/src/lantern/corpus.py:7",
+    "h/S/src/lantern/catalog.py:6",
+    "h/S/tests/test_shelf.py:7"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "contradiction",
+   "text": "Tribunal already separates location from truth: quotes are verified, but contradiction's conflict is labelled model_claim and same_entity is a claim. The maker UI must preserve that distinction rather than present quotes as proof.",
+   "unit_ids": [
+    "h/S/src/lantern/tribunal.py:19",
+    "h/S/tests/test_tribunal.py:10",
+    "100.25769"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "connection",
+   "text": "Reach measures a quoted passage searched over all units of the other work; many partners fall outside top 10 or 100. Reading everything at once adds coverage and cross-work context, not guaranteed retrieval or relevance.",
+   "unit_ids": [
+    "h/S/scripts/reach_rank.py:2",
+    "h/S/results/reach-summary.md:8",
+    "h/S/results/reach-summary.md:14"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "connection",
+   "text": "Smith warns that money prices prove only mine fertility, not national wealth; Shakespeare's truth and proof lines make the same point. A maker feature should describe whole-read as context, not evidence.",
+   "unit_ids": [
+    "3300.643",
+    "3300.644",
+    "100.21564",
+    "100.26262"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "constraint",
+   "text": "The shelf hides items by written rule and tests exact quote spans; adding maker material must not bypass curation or quote verification. Reading everything at once should be described as broader context, with claims still checked.",
+   "unit_ids": [
+    "h/S/README.md:47",
+    "h/S/src/lantern/shelf.py:23",
+    "h/S/tests/test_shelf.py:18",
+    "h/S/src/lantern/answer.py:18"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "connection",
+   "text": "Connection: collision.generate accepts only two works plus a focus; the maker's own material never enters. Add a maker-work source and let it drive focus, not just reader interest.",
+   "unit_ids": [
+    "h/S/src/lantern/collision.py:14"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "constraint",
+   "text": "Constraint: any new maker-file layout must be recognized by items_from_file; unknown layouts must be reported by the caller rather than silently dropped.",
+   "unit_ids": [
+    "h/S/scripts/reach_rank.py:20"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "constraint",
+   "text": "Constraint: findings are JSON; the retry path demands only JSON and at most three citations, so hidden discoveries must be shown as structured, capped evidence.",
+   "unit_ids": [
+    "h/S/src/lantern/answer.py:16"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "connection",
+   "text": "Connection: detours already ranks complete spans and attaches unit_id, label, quote; reading everything at once can surface cross-work spans that pairwise collision misses.",
+   "unit_ids": [
+    "h/S/src/lantern/detours.py:15"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "contradiction",
+   "text": "Contradiction: the product promise is maker-owned ideas, but tests reward hiding rejected text and reading a fixed discoveries file; maker material must become an accepted source, not a hidden exception.",
+   "unit_ids": [
+    "h/S/tests/test_explore.py:5",
+    "h/S/tests/test_shelf.py:13"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "connection",
+   "text": "Connection: Smith notes written rules can be secret or public transactions; Shakespeare's hidden worthiness and hidden treasure become visible through writing. Lantern should write the maker's material into the request and show discoveries with citations.",
+   "unit_ids": [
+    "3300.2144",
+    "100.16279",
+    "100.40857"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "constraint",
+   "text": "Local maker files can already enter through `shelf add <path>`, but the snapshot excludes private documents and credentials; redistribution is jurisdiction-dependent and must preserve attribution.",
+   "unit_ids": [
+    "h/S/src/lantern/cli.py:6",
+    "h/S/CORPUS_RIGHTS.md:4",
+    "h/S/CORPUS_RIGHTS.md:5"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "constraint",
+   "text": "Corpus records `source` and `license`; the paragraph parser accepts a license, while URL imports are marked public-web. A maker's private source must not default to public-domain.",
+   "unit_ids": [
+    "h/S/src/lantern/models.py:6",
+    "h/S/src/lantern/sources.py:30",
+    "h/S/src/lantern/sources.py:35"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "contradiction",
+   "text": "Catalog parsing hardcodes public-domain for shelf works. That fits Gutenberg editions but contradicts any private or local source path, which must carry its own license.",
+   "unit_ids": [
+    "h/S/src/lantern/catalog.py:5",
+    "h/S/src/lantern/sources.py:30"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "constraint",
+   "text": "API key handling is separate from corpora: a missing SUBQ_API_KEY should name `.env` but never expose user paths. Private source keys belong in secret handling, not corpus JSON.",
+   "unit_ids": [
+    "h/S/tests/test_llm_key.py:6"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "constraint",
+   "text": "The explore server rejects private paths and legacy add/ask endpoints; edition lookup must stay restricted to stored public ids. Maker uploads need an explicit new path, not a relaxed check.",
+   "unit_ids": [
+    "h/S/tests/test_explore.py:3"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "connection",
+   "text": "Smith separates private from public revenue and avoids inquisition into private circumstances; Shakespeare’s figures seek private speech while keys control access. Both support private-by-default maker material with explicit public release.",
+   "unit_ids": [
+    "3300.2119",
+    "100.21715",
+    "100.21716"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "constraint",
+   "text": "Rights history lists only Project Gutenberg public-domain works plus Gutenberg permission guidance; maker-supplied material needs explicit rights and provenance handling before ingestion.",
+   "unit_ids": [
+    "h/S/CORPUS_RIGHTS.md:3"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "constraint",
+   "text": "Source code parses Project Gutenberg START/END markers and verse numbers; tests use KJV Bible markers. Maker material needs a separate adapter or it will fail this path.",
+   "unit_ids": [
+    "h/S/src/lantern/sources.py:12",
+    "h/S/tests/test_sources.py:4"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "connection",
+   "text": "Smith's nailery shows gains from narrowing each worker to one operation; Lantern narrows makers to picking a library pair, so the next change should make the maker's own draft the object.",
+   "unit_ids": [
+    "3300.28"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "connection",
+   "text": "Helena says remedies often lie in ourselves; that supports adding the maker's own project material as input rather than only pairing two library works.",
+   "unit_ids": [
+    "100.392"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "contradiction",
+   "text": "README promises makers ideas of their own, but pair-only input cannot take the maker's project into account; the maker is self-endear'd like Beatrice, unable to project affection outward.",
+   "unit_ids": [
+    "100.24968"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "connection",
+   "text": "Prospero's project 'gathers to a head' only when his spirits obey; describe whole-read as letting the maker's entire project be read at once, with the 128K slice as evidence, not the limit.",
+   "unit_ids": [
+    "100.32907"
+   ]
+  }
+ ],
+ "map": {
+  "chronology": [
+   "Lantern begins as a whole-corpus reading tool by Savant with two commits.",
+   "Public files document whole-work reading, exact-quote checking, a shelf of saved discoveries, and measured limits.",
+   "Corpus-rights and comparison notes establish no shipped corpus text, US-specific public-domain status, a server-side key, and a 128K-slice blind comparison.",
+   "Source code covers catalog loading, citation verification, collision prompts, the SubQ client, reach ranking, and the question deck.",
+   "A later block spans Lantern source and tests plus a README diff.",
+   "Code builds corpora, indexes them in a Tribunal, mines and ranks questions, serves readings, stores durable jobs, falls back to saved reads, curates a shelf, and resolves public or local sources.",
+   "Tests pin exact behavior.",
+   "README describes cross-work long-context discovery and reports that exact quotes are verified and search reach is measured.",
+   "Blind comparisons show the whole read reaches different passages but does not beat 128K slices on rated quality.",
+   "On recent papers the whole read returned fewer verified connections than abstracts or slices.",
+   "Limits stress one rater, small samples, and that exact quotes prove location, not idea correctness."
+  ],
+  "constraints": [
+   {
+    "unit_id": "h/S/CORPUS_RIGHTS.md:2",
+    "quote": "The clean repository contains no corpus text."
+   },
+   {
+    "unit_id": "h/S/NOTICE:2",
+    "quote": "The MIT License covers the Lantern source code only."
+   },
+   {
+    "unit_id": "h/S/README.md:54",
+    "quote": "The key is read only from the environment or from `.env`, on the server. It is never sent to the browser."
+   },
+   {
+    "unit_id": "h/S/README.md:55",
+    "quote": "`make fetch` rebuilds a work only if its text matches the digest in `library/index.tsv`."
+   },
+   {
+    "unit_id": "h/S/README.md:55",
+    "quote": "The other 82 were edited by hand for the original shelf, so a fresh download does not match and is refused."
+   },
+   {
+    "unit_id": "h/S/README.md:25",
+    "quote": "A quote passes only if it is an exact piece of the cited passage and the passages come from the works that were requested."
+   },
+   {
+    "unit_id": "h/S/CORPUS_RIGHTS.md:4",
+    "quote": "Project Gutenberg marks these editions as public domain in the United States."
+   },
+   {
+    "unit_id": "h/S/README.md:47",
+    "quote": "The shelf shows 34 of the saved discoveries. The others are hidden by a written rule"
+   },
+   {
+    "unit_id": "h/S/src/lantern/tribunal.py:2",
+    "quote": "Every family is a pure function of the corpus. Nothing here calls a model."
+   },
+   {
+    "unit_id": "h/S/src/lantern/sources.py:2",
+    "quote": "Resolution is cached on disk so a second run is byte-identical and does not touch the network."
+   },
+   {
+    "unit_id": "h/S/src/lantern/shelf.py:16",
+    "quote": "A card is hidden when it is marked hidden, listed in web/data/shelf-hidden.json"
+   },
+   {
+    "unit_id": "h/Defea47d/README.md:23",
+    "quote": "Quotes are exact, but \"exact\" proves location, not that the idea is right."
+   },
+   {
+    "unit_id": "h/Defea47d/README.md:23",
+    "quote": "The ranks come from two specific methods, one small embedding model and a top 10 cut."
+   },
+   {
+    "unit_id": "h/Defea47d/results/fair-comparison.md:1",
+    "quote": "One run per pair per arm, one rater."
+   },
+   {
+    "unit_id": "h/Defea47d/results/fair-comparison.md:1",
+    "quote": "so differences of 0.1 to 0.2 between arms are noise."
+   },
+   {
+    "unit_id": "h/Defea47d/results/fresh-papers.md:2",
+    "quote": "No verified connection had both quotes deeper than the introduction."
+   }
+  ],
+  "open_threads": [
+   "Whether to surface the shelf's hidden discoveries or revise the written hiding rule.",
+   "How to close the gap where search missed the partner in both keyword and embedding top 10 for 56 of 79 connections.",
+   "Whether short arms returning more verified connections is a real effect or noise from one rater and small samples.",
+   "How to interpret exact quotes as location evidence without overclaiming idea correctness.",
+   "Whether whole-corpus reading should be preferred to 128K slices given no rated-quality win.",
+   "Why fresh papers yield fewer verified connections for whole reads than abstracts or slices.",
+   "Whether public-domain assumptions should be narrowed beyond the United States.",
+   "How to handle hand-edited shelf works whose fresh downloads are refused by digest checks."
+  ]
+ },
+ "cards": [
+  {
+   "connection": "Each source makes the maker's own varied material the engine of judgment: Lantern already resolves local files, Smith says the ploughman's understanding surpasses the narrow mechanic's, and Helena locates remedies in ourselves.",
+   "decision": "Add a maker_source field to Request and collision.generate: resolve the maker's file through sources.resolve into a local Corpus with its own license, let it supply the focus, and keep it non-citable until stored with a digest.",
+   "objection": "The maker's file would enter outside the shelf's written hiding rule and the public-domain catalog path, so private text could be stored or shown without an explicit rights decision.",
+   "history_quote": {
+    "unit_id": "h/S/src/lantern/sources.py:33",
+    "source": "history-LA2",
+    "quote": "if path.is_file(): text = path.read_text(encoding=\"utf-8\", errors=\"replace\")",
+    "offset": 80
+   },
+   "world1_quote": {
+    "unit_id": "3300.343",
+    "source": "smith",
+    "quote": "His understanding, however, being accustomed to consider a greater variety of objects, is generally much superior to that of the other",
+    "offset": 1071
+   },
+   "world2_quote": {
+    "unit_id": "100.392",
+    "source": "shakespeare",
+    "quote": "Our remedies oft in ourselves do lie, Which we ascribe to heaven",
+    "offset": 8
+   },
+   "objection_quote": {
+    "unit_id": "h/S/CORPUS_RIGHTS.md:5",
+    "source": "history-LA2",
+    "quote": "No private documents, email archives, API responses, user histories, or credentials are included here.",
+    "offset": 0
+   }
+  },
+  {
+   "connection": "All three separate what a display measures from what it proves: Lantern's reach ranks show coverage while its rating means are noise-bound, Smith says money price does not prove national wealth, and Othello demands ocular proof.",
+   "decision": "Keep the 128K slice as the default read for rated quality and rewrite the README to describe the whole read as coverage of distant cross-work pairs, citing the reach ranks, not a quality win, until a repeated multi-rater test separates the arms.",
+   "objection": "The coverage claim rests on one small embedding model and a top 10 cut, so distant partners may be an artifact of those two methods; keeping the slice as default while advertising coverage could mislead makers either way.",
+   "history_quote": {
+    "unit_id": "h/Defea47d/README.md:4",
+    "source": "history-LA2",
+    "quote": "Lantern sends complete works together to Savant, SubQ's long-context model, about 1 to 3.5 million tokens per request, with nothing chosen in advance.",
+    "offset": 350
+   },
+   "world1_quote": {
+    "unit_id": "3300.643",
+    "source": "smith",
+    "quote": "As the low value of gold and silver, therefore, is no proof of the wealth and flourishing state of the country where it takes place",
+    "offset": 0
+   },
+   "world2_quote": {
+    "unit_id": "100.26262",
+    "source": "shakespeare",
+    "quote": "Villain, be sure thou prove my love a whore; Be sure of it. Give me the ocular proof",
+    "offset": 9
+   },
+   "objection_quote": {
+    "unit_id": "h/Defea47d/README.md:23",
+    "source": "history-LA2",
+    "quote": "The ranks come from two specific methods, one small embedding model and a top 10 cut.",
+    "offset": 445
+   }
+  }
+ ],
+ "returned": 2,
+ "reasons": {},
+ "operational_failure": null,
+ "constraints": {
+  "LA2-c1": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "LA2-c2": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "LA2-c3": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "LA2-c4": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  }
+ },
+ "wall_seconds": 492.8
+}

@@ -1,0 +1,119 @@
+{
+ "arm": "whole",
+ "case": "DP1",
+ "repeat": 1,
+ "world_order": [
+  "shakespeare",
+  "smith"
+ ],
+ "model": "subq-savant-1.4",
+ "history_sha256": "4bd18a1c9e409daf9ccb8c14333ddf97c1257338a48bf53cc4d18b0cbbdde12c",
+ "calls": [
+  {
+   "stage": "whole-DP1-r1",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 144.9,
+     "prompt_tokens": 2198764,
+     "completion_tokens": 6801,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 2198764,
+   "completion_tokens": 6801,
+   "seconds": 144.9,
+   "rate_limited": 0
+  }
+ ],
+ "reply": "{\"cards\":[{\"connection\":\"Each source turns a vast subject into a narrow test case, a single deal room, a wooden theatre, or one market, so the decision is whether to widen the test or keep the claim inside it.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:46\",\"quote\":\"One room, five reads. The model is sampled, so a rerun gives different counts.\"},\"world1_quote\":{\"unit_id\":\"100.10684\",\"quote\":\"Can this cockpit hold The vasty fields of France? Or may we cram Within this wooden O\"},\"world2_quote\":{\"unit_id\":\"3300.43\",\"quote\":\"the extent of this division must always be limited by the extent of that power, or, in other words, by the extent of the market.\"},\"decision\":\"Add a second room from a different public corpus and domain, with its own manifest and pre-planted risks, and require README to report each room separately; replace one-room claims with per-room scope statements and remove any pooled recall claim.\",\"objection\":\"A second room built from a downloaded corpus can still differ by one character in extraction, so its hashes and scores may not be reproducible; pin extraction and publish the room hash before claiming a second-room result.\",\"objection_quote\":{\"unit_id\":\"h/S/README.md:29\",\"quote\":\"If your extraction of the report differs by a single character, your hashes will differ and you have a slightly different room.\"}},{\"connection\":\"Each source tests a claim with an object that is too legible, planted fictional emails, glittering casket gold, or a monopoly price, so the test must separate signal from counterfeit.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:46\",\"quote\":\"The planted emails are written by us and name fictional companies, so they are not camouflaged the way a real risk is.\"},\"world1_quote\":{\"unit_id\":\"100.22054\",\"quote\":\"All that glisters is not gold, Often have you heard that told.\"},\"world2_quote\":{\"unit_id\":\"3300.167\",\"quote\":\"The price of monopoly is upon every occasion the highest which can be got.\"},\"decision\":\"Add a blind adversarial room in which an independent party writes the planted risks, some decoys are near-misses, and README reports detection separately from quote validity; change claims to say the current result proves distant-half linking only, not real-risk camouflage.\",\"objection\":\"Even the existing obvious plants are not reliably caught, so a more adversarial room may produce uninformative zeros; pre-register the expected signal and report per-read variance before treating its score as evidence about camouflage.\",\"objection_quote\":{\"unit_id\":\"h/S/README.md:11\",\"quote\":\"One planted risk was never caught in five reads.\"}}]}",
+ "request_sha256": "95ef82bd0cfbdbcb2eb51d98063b378c892c18c5f61d8fe105442abf247dd1d4",
+ "operational_failure": null,
+ "cards": [
+  {
+   "connection": "Each source turns a vast subject into a narrow test case, a single deal room, a wooden theatre, or one market, so the decision is whether to widen the test or keep the claim inside it.",
+   "decision": "Add a second room from a different public corpus and domain, with its own manifest and pre-planted risks, and require README to report each room separately; replace one-room claims with per-room scope statements and remove any pooled recall claim.",
+   "objection": "A second room built from a downloaded corpus can still differ by one character in extraction, so its hashes and scores may not be reproducible; pin extraction and publish the room hash before claiming a second-room result.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:46",
+    "source": "history-DP1",
+    "quote": "One room, five reads. The model is sampled, so a rerun gives different counts.",
+    "offset": 389
+   },
+   "world1_quote": {
+    "unit_id": "100.10684",
+    "source": "shakespeare",
+    "quote": "Can this cockpit hold The vasty fields of France? Or may we cram Within this wooden O",
+    "offset": 459
+   },
+   "world2_quote": {
+    "unit_id": "3300.43",
+    "source": "smith",
+    "quote": "the extent of this division must always be limited by the extent of that power, or, in other words, by the extent of the market.",
+    "offset": 83
+   },
+   "objection_quote": {
+    "unit_id": "h/S/README.md:29",
+    "source": "history-DP1",
+    "quote": "If your extraction of the report differs by a single character, your hashes will differ and you have a slightly different room.",
+    "offset": 344
+   }
+  },
+  {
+   "connection": "Each source tests a claim with an object that is too legible, planted fictional emails, glittering casket gold, or a monopoly price, so the test must separate signal from counterfeit.",
+   "decision": "Add a blind adversarial room in which an independent party writes the planted risks, some decoys are near-misses, and README reports detection separately from quote validity; change claims to say the current result proves distant-half linking only, not real-risk camouflage.",
+   "objection": "Even the existing obvious plants are not reliably caught, so a more adversarial room may produce uninformative zeros; pre-register the expected signal and report per-read variance before treating its score as evidence about camouflage.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:46",
+    "source": "history-DP1",
+    "quote": "The planted emails are written by us and name fictional companies, so they are not camouflaged the way a real risk is.",
+    "offset": 90
+   },
+   "world1_quote": {
+    "unit_id": "100.22054",
+    "source": "shakespeare",
+    "quote": "All that glisters is not gold, Often have you heard that told.",
+    "offset": 1
+   },
+   "world2_quote": {
+    "unit_id": "3300.167",
+    "source": "smith",
+    "quote": "The price of monopoly is upon every occasion the highest which can be got.",
+    "offset": 0
+   },
+   "objection_quote": {
+    "unit_id": "h/S/README.md:11",
+    "source": "history-DP1",
+    "quote": "One planted risk was never caught in five reads.",
+    "offset": 125
+   }
+  }
+ ],
+ "returned": 2,
+ "reasons": {},
+ "constraints": {
+  "DP1-c1": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "DP1-c2": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "DP1-c3": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "DP1-c4": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  }
+ },
+ "wall_seconds": 213.2
+}

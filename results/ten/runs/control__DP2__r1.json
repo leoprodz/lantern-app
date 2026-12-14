@@ -1,0 +1,119 @@
+{
+ "arm": "control",
+ "case": "DP2",
+ "repeat": 1,
+ "world_order": [
+  "shakespeare",
+  "smith"
+ ],
+ "model": "subq-savant-1.4",
+ "history_sha256": "db7dd2b3ddf5a7f5b5b4af4ed3bb4e6fc4dd3b1d359e7fbe80eed746c33375ab",
+ "calls": [
+  {
+   "stage": "control-DP2-r1",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 71.3,
+     "prompt_tokens": 117772,
+     "completion_tokens": 5267,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 117772,
+   "completion_tokens": 5267,
+   "seconds": 71.3,
+   "rate_limited": 0
+  }
+ ],
+ "reply": "{\"cards\":[{\"connection\":\"Both this project's planted risks and the two worlds turn on separated halves or branches that only make sense when joined.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:6\",\"quote\":\"Each planted risk lives in two places, far apart. It only exists when both emails are read together, and the two sit between 491,836 and 1,953,276 tokens apart.\"},\"world1_quote\":{\"unit_id\":\"100.288\",\"quote\":\"Two loves I have, of comfort and despair, Which, like two spirits, do suggest me still:\"},\"world2_quote\":{\"unit_id\":\"3300.837\",\"quote\":\"The circulation of every country may be considered as divided into two different branches;\"},\"decision\":\"Run five whole-room reads of the CUAD room with the existing generic review prompt; count a contract pair only when one finding has code-verified quotes from both planted halves, and publish per-read plus cumulative-union caught counts.\",\"objection\":\"The planted items are short fictional emails, so a caught pair proves connection across distance, not that a real contract risk would be found.\",\"objection_quote\":{\"unit_id\":\"h/S/README.md:44\",\"quote\":\"They test whether a read connects two distant items, not whether it could spot a disguised one.\"}},{\"connection\":\"Search runs, like mining projects, are few and uncertain, so a zero must be reported as a plain-search result rather than a bound.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:14\",\"quote\":\"The search arms did return findings, 5 to 7 per run, about real items in the room. None cited a planted email.\"},\"world1_quote\":{\"unit_id\":\"100.734\",\"quote\":\"The search, sir, was profitable; and much fool may you find in you, even to the world’s pleasure and the increase of laughter.\"},\"world2_quote\":{\"unit_id\":\"3300.1396\",\"quote\":\"there is none, perhaps, more perfectly ruinous than the search after new silver and gold mines.\"},\"decision\":\"In the CUAD write-up, report each search arm with its run count, prompt tokens and failed run, label zeros as plain BM25 results, keep whole-room and search tables separate, and ship only scored outputs, never raw contract text.\",\"objection\":\"Separate tables still invite ranking arms that ran only two or three times.\",\"objection_quote\":{\"unit_id\":\"h/S/README.md:55\",\"quote\":\"The search arms ran two or three times each, not five, so their counts are indicative only.\"}}]}",
+ "request_sha256": "e1a4937d776404f1572942ead2213d98d4f96a1f8c752b38ff53d1773cdd82de",
+ "operational_failure": null,
+ "cards": [
+  {
+   "connection": "Both this project's planted risks and the two worlds turn on separated halves or branches that only make sense when joined.",
+   "decision": "Run five whole-room reads of the CUAD room with the existing generic review prompt; count a contract pair only when one finding has code-verified quotes from both planted halves, and publish per-read plus cumulative-union caught counts.",
+   "objection": "The planted items are short fictional emails, so a caught pair proves connection across distance, not that a real contract risk would be found.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:6",
+    "source": "history-DP2",
+    "quote": "Each planted risk lives in two places, far apart. It only exists when both emails are read together, and the two sit between 491,836 and 1,953,276 tokens apart.",
+    "offset": 48
+   },
+   "world1_quote": {
+    "unit_id": "100.288",
+    "source": "shakespeare",
+    "quote": "Two loves I have, of comfort and despair, Which, like two spirits, do suggest me still:",
+    "offset": 0
+   },
+   "world2_quote": {
+    "unit_id": "3300.837",
+    "source": "smith",
+    "quote": "The circulation of every country may be considered as divided into two different branches;",
+    "offset": 0
+   },
+   "objection_quote": {
+    "unit_id": "h/S/README.md:44",
+    "source": "history-DP2",
+    "quote": "They test whether a read connects two distant items, not whether it could spot a disguised one.",
+    "offset": 319
+   }
+  },
+  {
+   "connection": "Search runs, like mining projects, are few and uncertain, so a zero must be reported as a plain-search result rather than a bound.",
+   "decision": "In the CUAD write-up, report each search arm with its run count, prompt tokens and failed run, label zeros as plain BM25 results, keep whole-room and search tables separate, and ship only scored outputs, never raw contract text.",
+   "objection": "Separate tables still invite ranking arms that ran only two or three times.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:14",
+    "source": "history-DP2",
+    "quote": "The search arms did return findings, 5 to 7 per run, about real items in the room. None cited a planted email.",
+    "offset": 0
+   },
+   "world1_quote": {
+    "unit_id": "100.734",
+    "source": "shakespeare",
+    "quote": "The search, sir, was profitable; and much fool may you find in you, even to the world’s pleasure and the increase of laughter.",
+    "offset": 72
+   },
+   "world2_quote": {
+    "unit_id": "3300.1396",
+    "source": "smith",
+    "quote": "there is none, perhaps, more perfectly ruinous than the search after new silver and gold mines.",
+    "offset": 135
+   },
+   "objection_quote": {
+    "unit_id": "h/S/README.md:55",
+    "source": "history-DP2",
+    "quote": "The search arms ran two or three times each, not five, so their counts are indicative only.",
+    "offset": 614
+   }
+  }
+ ],
+ "returned": 2,
+ "reasons": {},
+ "constraints": {
+  "DP2-c1": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "DP2-c2": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "DP2-c3": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "DP2-c4": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  }
+ },
+ "wall_seconds": 72.9
+}

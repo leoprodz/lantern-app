@@ -1,0 +1,92 @@
+{
+ "arm": "control",
+ "case": "CF1",
+ "repeat": 2,
+ "world_order": [
+  "smith",
+  "shakespeare"
+ ],
+ "model": "subq-savant-1.4",
+ "history_sha256": "9c84b3eadd8a21585f7197392e53fd3b49d61dc6fb8574ff848d546c94c0599d",
+ "calls": [
+  {
+   "stage": "control-CF1-r2",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 69.7,
+     "prompt_tokens": 113133,
+     "completion_tokens": 12420,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 113133,
+   "completion_tokens": 12420,
+   "seconds": 69.7,
+   "rate_limited": 0
+  }
+ ],
+ "reply": "{\"cards\":[{\"connection\":\"A long job is split into many small separately checked pieces: CFT's three context views, the pin trade's eighteen branches, and Rosalind's string of particulars that Celia says would need Gargantua's mouth.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:16\",\"quote\":\"1. **Diagnose.** Same model, same question, three views of the history: everything, a summary at your window, search results at your window. The full view is the control.\"},\"world1_quote\":{\"unit_id\":\"3300.23\",\"quote\":\"it is divided into a number of branches, of which the greater part are likewise peculiar trades\"},\"world2_quote\":{\"unit_id\":\"100.3438\",\"quote\":\"To say ay and no to these particulars is more than to answer in a catechism.\"},\"decision\":\"Add a `--mine` mode to diagnose that derives candidate questions from the full history itself (exact numbers, constraints, dropped approaches), keeps only those the full view answers on every repeat, and reports which of them the summary view fails.\",\"objection\":\"Mined questions can measure reasoning rather than memory; the full-history arm is a solvability gate, not an oracle, so a summary failure may just be a hard question.\",\"objection_quote\":{\"unit_id\":\"h/S/RESULTS.md:25\",\"quote\":\"it has failed counting probes (p7 once, p10), and a probe where A does not pass every repeat is not evidence of anything about memory\"}},{\"connection\":\"A report that sounds complete hides what it dropped: CFT's home-made summary, the merchants who know only their own gain, and Polonius losing the thread of what he was saying.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:44\",\"quote\":\"The summary and search views are this project's own simple versions, not your agent's real memory.\"},\"world1_quote\":{\"unit_id\":\"3300.1067\",\"quote\":\"The merchants knew perfectly in what manner it enriched themselves, it was their business to know it.\"},\"world2_quote\":{\"unit_id\":\"100.7496\",\"quote\":\"And then, sir, does he this,— He does—What was I about to say? By the mass, I was about to say something. Where did I leave?\"},\"decision\":\"Add a `summary-audit` command: extract every constraint, exact number, dropped approach and decision from the full history, mark each as kept, paraphrased or missing in the compaction summary, then ablate one flagged item at a time to prove which losses break the next task.\",\"objection\":\"Category extraction only finds losses it knows to look for, and the summary may keep a fact in a form the matcher cannot see, so a missing mark is not proof of loss.\",\"objection_quote\":{\"unit_id\":\"h/S/scripts/make_results.py:26\",\"quote\":\"Answers are scored by exact number match (thousands separators ignored). A hedged answer that mentions the right number can still pass\"}}]}",
+ "request_sha256": "db6408587dfccb74644dba44d14a466e794026b558f4344a6a3f5d4dabc0ccf3",
+ "operational_failure": null,
+ "cards": [
+  {
+   "connection": "A long job is split into many small separately checked pieces: CFT's three context views, the pin trade's eighteen branches, and Rosalind's string of particulars that Celia says would need Gargantua's mouth.",
+   "decision": "Add a `--mine` mode to diagnose that derives candidate questions from the full history itself (exact numbers, constraints, dropped approaches), keeps only those the full view answers on every repeat, and reports which of them the summary view fails.",
+   "objection": "Mined questions can measure reasoning rather than memory; the full-history arm is a solvability gate, not an oracle, so a summary failure may just be a hard question.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:16",
+    "source": "history-CF1",
+    "quote": "1. **Diagnose.** Same model, same question, three views of the history: everything, a summary at your window, search results at your window. The full view is the control.",
+    "offset": 0
+   },
+   "world1_quote": {
+    "unit_id": "3300.23",
+    "source": "smith",
+    "quote": "it is divided into a number of branches, of which the greater part are likewise peculiar trades",
+    "offset": 630
+   },
+   "world2_quote": {
+    "unit_id": "100.3438",
+    "source": "shakespeare",
+    "quote": "To say ay and no to these particulars is more than to answer in a catechism.",
+    "offset": 107
+   },
+   "objection_quote": {
+    "unit_id": "h/S/RESULTS.md:25",
+    "source": "history-CF1",
+    "quote": "it has failed counting probes (p7 once, p10), and a probe where A does not pass every repeat is not evidence of anything about memory",
+    "offset": 755
+   }
+  }
+ ],
+ "returned": 2,
+ "reasons": {
+  "quote not in the passage": 1
+ },
+ "constraints": {
+  "CF1-c1": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "CF1-c2": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "CF1-c3": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "CF1-c4": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  }
+ },
+ "wall_seconds": 71.2
+}

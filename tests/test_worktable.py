@@ -190,3 +190,107 @@ def test_own_worlds_cli(tmp_path, monkeypatch, capsys):
     assert seen["prompt"].index("[world1/a.txt:1]") < seen["prompt"].index("[world1/notes/b.md:1]")
     assert "ignored" not in seen["prompt"]
     assert cli.main(["worktable", "--object", str(obj), "--world1", str(w1), "--world2", str(w2), "--dry-run"]) == 0
+
+
+# ---- operations ----------------------------------------------------------------------------
+
+from lantern import operations  # noqa: E402
+
+EXPECTED_KEYS = [
+    "bring-together", "contrast", "contaminate", "displace", "invert", "exaggerate", "subtract", "estrange",
+]
+
+
+def test_there_are_exactly_the_eight_operations_in_order():
+    assert [op.key for op in operations.OPERATIONS] == EXPECTED_KEYS
+    assert [op.name for op in operations.OPERATIONS][0] == "Bring together"
+    assert all(op.hint.endswith(".") for op in operations.OPERATIONS)
+
+
+@pytest.mark.parametrize("key", EXPECTED_KEYS)
+def test_every_operation_adds_its_instruction_to_the_prompt(monkeypatch, key):
+    monkeypatch.setattr(llm, "chat", fake_chat([card()]))
+    result = worktable.run(USER, both(), operation=key)
+    system = fake_chat.messages[0]["content"]
+    op = operations.get(key)
+    assert worktable.PROMPT in system  # the existing rules stay
+    assert op.hint in system and f"OPERATION: {op.name}." in system
+    assert "never write the maker's piece" in system
+    assert result["operation"] == key
+    assert result["cards"][0]["operation"] == key
+
+
+def test_plain_read_has_no_operation_block(monkeypatch):
+    monkeypatch.setattr(llm, "chat", fake_chat([card()]))
+    result = worktable.run(USER, both())
+    assert fake_chat.messages[0]["content"] == worktable.PROMPT
+    assert result["operation"] is None and "operation" not in result["cards"][0]
+
+
+def test_unknown_operation_is_rejected_before_any_model_call(monkeypatch):
+    monkeypatch.setattr(llm, "chat", lambda *a, **k: (_ for _ in ()).throw(AssertionError("no model call")))
+    with pytest.raises(worktable.WorktableError):
+        worktable.run(USER, both(), operation="juxtapose")
+    with pytest.raises(operations.UnknownOperation):
+        operations.prompt_block("nope")
+    with pytest.raises(explore.HTTPException) as error:
+        explore.worktable_run(explore.WorktableRequest(text=USER, works=["holmes", "darwin"], operation="nope"))
+    assert error.value.status_code == 422
+
+
+def test_validator_still_drops_a_wrong_quote_under_an_operation(monkeypatch):
+    bad = card(user_quote="She kept every receipt in a shoebox and read them aloud.")
+    monkeypatch.setattr(llm, "chat", fake_chat([bad, card(operation="invert")]))
+    result = worktable.run(USER, both(), operation="contrast")
+    assert result["dropped"] == 1 and len(result["cards"]) == 1 and result["returned"] == 2
+    assert result["cards"][0]["operation"] == "contrast"  # set by code, not taken from the reply
+
+
+def test_operation_field_round_trips_through_the_endpoint_and_saved_mode(monkeypatch):
+    monkeypatch.delenv("LANTERN_LIVE_READS", raising=False)
+    monkeypatch.setattr(explore, "billing_tripped", False)
+    monkeypatch.setattr(explore, "jobs", {})
+    monkeypatch.setattr(explore, "starts", explore.deque())
+    monkeypatch.setattr(explore, "worktable_busy", False)
+    monkeypatch.setattr(explore, "edition", lambda key: {"holmes": corpus(), "darwin": corpus2()}[key])
+    monkeypatch.setattr(llm, "chat", fake_chat([card()]))
+    result = explore.worktable_run(explore.WorktableRequest(text=USER, works=["holmes", "darwin"], operation="Estrange"))
+    assert result["operation"] == "estrange" and result["cards"][0]["operation"] == "estrange"
+    # saved-reads mode: no model call; saved result for the operation if present, else saved example only
+    monkeypatch.setenv("LANTERN_LIVE_READS", "0")
+    monkeypatch.setattr(llm, "chat", lambda *a, **k: (_ for _ in ()).throw(AssertionError("no model call")))
+    monkeypatch.setattr(explore, "worktable_ops_example", lambda: {"operations": {"invert": {"cards": [], "operation": "invert"}}})
+    with pytest.raises(explore.HTTPException) as error:
+        explore.worktable_run(explore.WorktableRequest(text=USER, works=["holmes", "darwin"], operation="invert"))
+    assert error.value.detail["example"]["operation"] == "invert"
+    with pytest.raises(explore.HTTPException) as error:
+        explore.worktable_run(explore.WorktableRequest(text=USER, works=["holmes", "darwin"], operation="subtract"))
+    assert error.value.detail["example"] is None and "Saved example only" in error.value.detail["message"]
+    info = explore.worktable_operations_route()
+    assert info["live"] is False and [o["key"] for o in info["operations"]] == EXPECTED_KEYS
+    assert "invert" in info["saved"]
+
+
+def test_cli_lists_operations_and_takes_an_operation(tmp_path, monkeypatch, capsys):
+    from lantern import cli
+
+    assert cli.main(["worktable", "--list-operations"]) == 0
+    listed = capsys.readouterr().out
+    assert listed.count("\n") == 8 and "contaminate" in listed
+    obj = tmp_path / "q.txt"
+    obj.write_text(USER, encoding="utf-8")
+    w1, w2 = tmp_path / "a", tmp_path / "b"
+    w1.mkdir(); w2.mkdir()
+    (w1 / "a.txt").write_text("The tablet of the debt shall be read before the elders.", encoding="utf-8")
+    (w2 / "b.txt").write_text("The merchant weighed every coin twice and spoke the sum aloud to the whole market.", encoding="utf-8")
+    with pytest.raises(SystemExit):
+        cli.main(["worktable", "--object", str(obj), "--world1", str(w1), "--world2", str(w2), "--operation", "nope"])
+    seen = {}
+
+    def fake(model, messages, **kw):
+        seen["system"] = messages[0]["content"]
+        return SimpleNamespace(text=json.dumps(dict(cards=[])), usage=SimpleNamespace(prompt_tokens=1, completion_tokens=1, latency_s=0.1))
+
+    monkeypatch.setattr(llm, "chat", fake)
+    assert cli.main(["worktable", "--object", str(obj), "--world1", str(w1), "--world2", str(w2), "--operation", "Subtract", "--json"]) == 0
+    assert "OPERATION: Subtract." in seen["system"]

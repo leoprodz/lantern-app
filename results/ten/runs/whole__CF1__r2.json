@@ -1,0 +1,127 @@
+{
+ "arm": "whole",
+ "case": "CF1",
+ "repeat": 2,
+ "world_order": [
+  "smith",
+  "shakespeare"
+ ],
+ "model": "subq-savant-1.4",
+ "history_sha256": "9c84b3eadd8a21585f7197392e53fd3b49d61dc6fb8574ff848d546c94c0599d",
+ "calls": [
+  {
+   "stage": "whole-CF1-r2",
+   "attempts": [
+    {
+     "ok": false,
+     "seconds": 235.1,
+     "prompt_tokens": 2205732,
+     "completion_tokens": 16384,
+     "finish": "length",
+     "error": "empty reply"
+    },
+    {
+     "ok": true,
+     "seconds": 106.5,
+     "prompt_tokens": 2205732,
+     "completion_tokens": 8910,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 2205732,
+   "completion_tokens": 25294,
+   "seconds": 341.6,
+   "rate_limited": 0
+  }
+ ],
+ "reply": "{\"cards\":[{\"connection\":\"All three turn an uncertain inward state into an outward test that must be answered: CFT’s known-answer probe, Smith’s effectual demand, and Hamlet’s play before the King.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:44\",\"quote\":\"One question at a time, and you must know the right answer.\"},\"world1_quote\":{\"unit_id\":\"3300.148\",\"quote\":\"Such people may be called the effectual demanders, and their demand the effectual demand\"},\"world2_quote\":{\"unit_id\":\"100.7708\",\"quote\":\"The play’s the thing Wherein I’ll catch the conscience of the King.\"},\"decision\":\"Add `cft audit`: synthesize turn-anchored questions from the original session, keep only those the full-history arm passes on every repeat, then compare the compacted view and pin the turns it drops.\",\"objection\":\"The full-history gate can discard exactly the questions that would expose a dropped count, so the audit may report clean when the summary lost something the model already mishandles.\",\"objection_quote\":{\"unit_id\":\"h/S/RESULTS.md:25\",\"quote\":\"Arm A is a solvability gate, not an oracle: it has failed counting probes\"}},{\"connection\":\"All three replace a hidden qualitative loss with a public ledger of like-for-like measures: CFT’s turn-id set arithmetic, Smith’s labour measure, and Shakespeare’s measure for measure.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:16\",\"quote\":\"This is set arithmetic on turn ids, with no model involved.\"},\"world1_quote\":{\"unit_id\":\"3300.72\",\"quote\":\"Labour therefore, is the real measure of the exchangeable value of all commodities.\"},\"world2_quote\":{\"unit_id\":\"100.21699\",\"quote\":\"Like doth quit like, and measure still for measure.\"},\"decision\":\"Add `cft ledger`: align summary and original by exact identifiers and numbers, list every original span with no counterpart, and mark paraphrase-only matches for manual review; make no model call.\",\"objection\":\"Your agent's compactor may paraphrase rather than drop tokens, so exact matches cannot distinguish a faithful rewrite from a lost fact.\",\"objection_quote\":{\"unit_id\":\"h/S/RESULTS.md:20\",\"quote\":\"In repo-001 the 60 values are 1 to 60, so a summary line such as \\\"values 1 to 42, increasing\\\" lets the model infer the total.\"}}]}",
+ "request_sha256": "c10cc2a2c3bb9d6b36e27853fec418808cf59034a083452f69fcdc557a61349d",
+ "operational_failure": null,
+ "cards": [
+  {
+   "connection": "All three turn an uncertain inward state into an outward test that must be answered: CFT’s known-answer probe, Smith’s effectual demand, and Hamlet’s play before the King.",
+   "decision": "Add `cft audit`: synthesize turn-anchored questions from the original session, keep only those the full-history arm passes on every repeat, then compare the compacted view and pin the turns it drops.",
+   "objection": "The full-history gate can discard exactly the questions that would expose a dropped count, so the audit may report clean when the summary lost something the model already mishandles.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:44",
+    "source": "history-CF1",
+    "quote": "One question at a time, and you must know the right answer.",
+    "offset": 2
+   },
+   "world1_quote": {
+    "unit_id": "3300.148",
+    "source": "smith",
+    "quote": "Such people may be called the effectual demanders, and their demand the effectual demand",
+    "offset": 320
+   },
+   "world2_quote": {
+    "unit_id": "100.7708",
+    "source": "shakespeare",
+    "quote": "The play’s the thing Wherein I’ll catch the conscience of the King.",
+    "offset": 133
+   },
+   "objection_quote": {
+    "unit_id": "h/S/RESULTS.md:25",
+    "source": "history-CF1",
+    "quote": "Arm A is a solvability gate, not an oracle: it has failed counting probes",
+    "offset": 711
+   }
+  },
+  {
+   "connection": "All three replace a hidden qualitative loss with a public ledger of like-for-like measures: CFT’s turn-id set arithmetic, Smith’s labour measure, and Shakespeare’s measure for measure.",
+   "decision": "Add `cft ledger`: align summary and original by exact identifiers and numbers, list every original span with no counterpart, and mark paraphrase-only matches for manual review; make no model call.",
+   "objection": "Your agent's compactor may paraphrase rather than drop tokens, so exact matches cannot distinguish a faithful rewrite from a lost fact.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:16",
+    "source": "history-CF1",
+    "quote": "This is set arithmetic on turn ids, with no model involved.",
+    "offset": 545
+   },
+   "world1_quote": {
+    "unit_id": "3300.72",
+    "source": "smith",
+    "quote": "Labour therefore, is the real measure of the exchangeable value of all commodities.",
+    "offset": 738
+   },
+   "world2_quote": {
+    "unit_id": "100.21699",
+    "source": "shakespeare",
+    "quote": "Like doth quit like, and measure still for measure.",
+    "offset": 479
+   },
+   "objection_quote": {
+    "unit_id": "h/S/RESULTS.md:20",
+    "source": "history-CF1",
+    "quote": "In repo-001 the 60 values are 1 to 60, so a summary line such as \"values 1 to 42, increasing\" lets the model infer the total.",
+    "offset": 96
+   }
+  }
+ ],
+ "returned": 2,
+ "reasons": {},
+ "constraints": {
+  "CF1-c1": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "CF1-c2": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "CF1-c3": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "CF1-c4": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  }
+ },
+ "wall_seconds": 358.2
+}

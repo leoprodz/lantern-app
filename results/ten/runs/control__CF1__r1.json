@@ -1,0 +1,119 @@
+{
+ "arm": "control",
+ "case": "CF1",
+ "repeat": 1,
+ "world_order": [
+  "shakespeare",
+  "smith"
+ ],
+ "model": "subq-savant-1.4",
+ "history_sha256": "9c84b3eadd8a21585f7197392e53fd3b49d61dc6fb8574ff848d546c94c0599d",
+ "calls": [
+  {
+   "stage": "control-CF1-r1",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 42.2,
+     "prompt_tokens": 113133,
+     "completion_tokens": 5812,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 113133,
+   "completion_tokens": 5812,
+   "seconds": 42.2,
+   "rate_limited": 0
+  }
+ ],
+ "reply": "{\"cards\":[{\"connection\":\"Each work hangs on one small load-bearing piece: the project's pin list, Falstaff's frame that stands upon pins, and Smith's pin-maker, whose whole trade is one operation.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:5\",\"quote\":\"A model that cannot hold the session has to summarize or search first, and that is the thing under test.\"},\"world1_quote\":{\"unit_id\":\"100.10150\",\"quote\":\"It were superfluous, for his apparel is built upon his back, and the whole frame stands upon pins. Prick him no more.\"},\"world2_quote\":{\"unit_id\":\"3300.23\",\"quote\":\"could scarce, perhaps, with his utmost industry, make one pin in a day, and certainly could not make twenty.\"},\"decision\":\"Add `cft audit --history H --summary S`: for each claim in the agent's summary, ask the same question of the full history and of the summary; where answers differ, run locate to pin the turns the summary lost, and print them as a pin list.\",\"objection\":\"A summary that silently drops a detail but stays fluent yields identical answers, so the audit finds only the losses the summary got wrong.\",\"objection_quote\":{\"unit_id\":\"h/S/RESULTS-2026-12-11.md:25\",\"quote\":\"The summary keeps salient decisions and loses exact numbers and low-salience details.\"}},{\"connection\":\"Each work separates a gross account from a neat one: the project's full view and its summary, Ophelia's memory and its key, and Smith's neat rent, which alone measures real wealth.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:16\",\"quote\":\"Same model, same question, three views of the history: everything, a summary at your window, search results at your window. The full view is the control.\"},\"world1_quote\":{\"unit_id\":\"100.7351\",\"quote\":\"’Tis in my memory lock’d, And you yourself shall keep the key of it.\"},\"world2_quote\":{\"unit_id\":\"3300.744\",\"quote\":\"His real wealth is in proportion, not to his gross, but to his neat rent.\"},\"decision\":\"Add `cft blind-audit --history H --summary S`: compute a fixed battery of checkable facts from the full history (turn count, distinct paths read, totals of numbered notes), ask the summary for each, and report mismatches as candidate losses before any locate run.\",\"objection\":\"The facts are exactly the kind a summary is built to drop, so every run reports losses; and the summary tested is CFT's own summarizer, not the agent's real compaction.\",\"objection_quote\":{\"unit_id\":\"h/S/README.md:44\",\"quote\":\"The summary and search views are this project's own simple versions, not your agent's real memory.\"}}]}",
+ "request_sha256": "59913dff7cd087e9f8b8d4d194d98fa7f43412e532e5f4d9595db52172f76147",
+ "operational_failure": null,
+ "cards": [
+  {
+   "connection": "Each work hangs on one small load-bearing piece: the project's pin list, Falstaff's frame that stands upon pins, and Smith's pin-maker, whose whole trade is one operation.",
+   "decision": "Add `cft audit --history H --summary S`: for each claim in the agent's summary, ask the same question of the full history and of the summary; where answers differ, run locate to pin the turns the summary lost, and print them as a pin list.",
+   "objection": "A summary that silently drops a detail but stays fluent yields identical answers, so the audit finds only the losses the summary got wrong.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:5",
+    "source": "history-CF1",
+    "quote": "A model that cannot hold the session has to summarize or search first, and that is the thing under test.",
+    "offset": 265
+   },
+   "world1_quote": {
+    "unit_id": "100.10150",
+    "source": "shakespeare",
+    "quote": "It were superfluous, for his apparel is built upon his back, and the whole frame stands upon pins. Prick him no more.",
+    "offset": 10
+   },
+   "world2_quote": {
+    "unit_id": "3300.23",
+    "source": "smith",
+    "quote": "could scarce, perhaps, with his utmost industry, make one pin in a day, and certainly could not make twenty.",
+    "offset": 415
+   },
+   "objection_quote": {
+    "unit_id": "h/S/RESULTS-2026-12-11.md:25",
+    "source": "history-CF1",
+    "quote": "The summary keeps salient decisions and loses exact numbers and low-salience details.",
+    "offset": 24
+   }
+  },
+  {
+   "connection": "Each work separates a gross account from a neat one: the project's full view and its summary, Ophelia's memory and its key, and Smith's neat rent, which alone measures real wealth.",
+   "decision": "Add `cft blind-audit --history H --summary S`: compute a fixed battery of checkable facts from the full history (turn count, distinct paths read, totals of numbered notes), ask the summary for each, and report mismatches as candidate losses before any locate run.",
+   "objection": "The facts are exactly the kind a summary is built to drop, so every run reports losses; and the summary tested is CFT's own summarizer, not the agent's real compaction.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:16",
+    "source": "history-CF1",
+    "quote": "Same model, same question, three views of the history: everything, a summary at your window, search results at your window. The full view is the control.",
+    "offset": 17
+   },
+   "world1_quote": {
+    "unit_id": "100.7351",
+    "source": "shakespeare",
+    "quote": "’Tis in my memory lock’d, And you yourself shall keep the key of it.",
+    "offset": 9
+   },
+   "world2_quote": {
+    "unit_id": "3300.744",
+    "source": "smith",
+    "quote": "His real wealth is in proportion, not to his gross, but to his neat rent.",
+    "offset": 445
+   },
+   "objection_quote": {
+    "unit_id": "h/S/README.md:44",
+    "source": "history-CF1",
+    "quote": "The summary and search views are this project's own simple versions, not your agent's real memory.",
+    "offset": 416
+   }
+  }
+ ],
+ "returned": 2,
+ "reasons": {},
+ "constraints": {
+  "CF1-c1": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "CF1-c2": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "CF1-c3": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "CF1-c4": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  }
+ },
+ "wall_seconds": 117.7
+}

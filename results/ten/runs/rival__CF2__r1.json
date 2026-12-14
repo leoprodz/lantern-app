@@ -1,0 +1,916 @@
+{
+ "arm": "rival",
+ "case": "CF2",
+ "repeat": 1,
+ "world_order": [
+  "shakespeare",
+  "smith"
+ ],
+ "model": "subq-savant-1.4",
+ "history_sha256": "62bfaba6c3c263163367ce8d1c471307a49c4481cb4958079dcd43fdbbb52ca0",
+ "calls": [
+  {
+   "stage": "hist-index-0",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 37.1,
+     "prompt_tokens": 47745,
+     "completion_tokens": 3145,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 47745,
+   "completion_tokens": 3145,
+   "seconds": 37.1,
+   "rate_limited": 0
+  },
+  {
+   "stage": "hist-index-1",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 39.5,
+     "prompt_tokens": 48235,
+     "completion_tokens": 4845,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 48235,
+   "completion_tokens": 4845,
+   "seconds": 39.5,
+   "rate_limited": 0
+  },
+  {
+   "stage": "hist-index-2",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 26.1,
+     "prompt_tokens": 24589,
+     "completion_tokens": 3428,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 24589,
+   "completion_tokens": 3428,
+   "seconds": 26.1,
+   "rate_limited": 0
+  },
+  {
+   "stage": "hist-merge",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 59.6,
+     "prompt_tokens": 1471,
+     "completion_tokens": 3243,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 1471,
+   "completion_tokens": 3243,
+   "seconds": 59.6,
+   "rate_limited": 0
+  },
+  {
+   "stage": "plan",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 19.8,
+     "prompt_tokens": 6547,
+     "completion_tokens": 1034,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 6547,
+   "completion_tokens": 1034,
+   "seconds": 19.8,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-0",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 63.1,
+     "prompt_tokens": 38953,
+     "completion_tokens": 2947,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 38953,
+   "completion_tokens": 2947,
+   "seconds": 63.1,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-1",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 21.4,
+     "prompt_tokens": 47529,
+     "completion_tokens": 1307,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 47529,
+   "completion_tokens": 1307,
+   "seconds": 21.4,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-2",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 17.8,
+     "prompt_tokens": 51219,
+     "completion_tokens": 2030,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 51219,
+   "completion_tokens": 2030,
+   "seconds": 17.8,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-3",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 9.1,
+     "prompt_tokens": 23640,
+     "completion_tokens": 1180,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 23640,
+   "completion_tokens": 1180,
+   "seconds": 9.1,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-4",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 31.4,
+     "prompt_tokens": 45122,
+     "completion_tokens": 1816,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 45122,
+   "completion_tokens": 1816,
+   "seconds": 31.4,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-5",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 51.2,
+     "prompt_tokens": 45177,
+     "completion_tokens": 3014,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 45177,
+   "completion_tokens": 3014,
+   "seconds": 51.2,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-6",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 78.2,
+     "prompt_tokens": 41385,
+     "completion_tokens": 3999,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 41385,
+   "completion_tokens": 3999,
+   "seconds": 78.2,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-7",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 23.4,
+     "prompt_tokens": 37178,
+     "completion_tokens": 2994,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 37178,
+   "completion_tokens": 2994,
+   "seconds": 23.4,
+   "rate_limited": 0
+  },
+  {
+   "stage": "synth",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 47.3,
+     "prompt_tokens": 46299,
+     "completion_tokens": 3561,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 46299,
+   "completion_tokens": 3561,
+   "seconds": 47.3,
+   "rate_limited": 0
+  }
+ ],
+ "reply": "{\"cards\":[{\"connection\":\"All three sources show an honest non-answer mistaken for knowledge: the audit counted a refusal as a pass, Shakespeare's characters say they cannot tell, and Smith notes a trader cannot always compute his average profit.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:13\",\"quote\":\"its first answer said it could not tell whether the file was empty, and the lenient answer matcher counted that as right\"},\"world1_quote\":{\"unit_id\":\"100.10765\",\"quote\":\"NYM. I cannot tell. Things must be as they may.\"},\"world2_quote\":{\"unit_id\":\"3300.240\",\"quote\":\"Profit is so very fluctuating, that the person who carries on a particular trade, cannot always tell you himself what is the average of his annual profit.\"},\"decision\":\"In the audit replay, add an ABSTAIN outcome: an answer that only says it cannot tell or does not know is never a pass, and a test using the pinned empty-file item must fail before RESULTS.md is regenerated.\",\"objection\":\"A refusal can be part of a correct answer, as when the reply names the fact and then hedges; a blanket refusal rule would fail it, so check the expected fact before classifying the answer as an abstention.\",\"objection_quote\":{\"unit_id\":\"h/S/src/cft/arms.py:5\",\"quote\":\"If a fact is missing, say so.\"}},{\"connection\":\"All three sources turn on understanding an unfamiliar utterance: an English-only matcher missed a Spanish answer, Mortimer deciphers Welsh looks, and Smith trusts weights known across Europe.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:14\",\"quote\":\"the matcher is English only (it missed one correct answer written in Spanish)\"},\"world1_quote\":{\"unit_id\":\"100.9152\",\"quote\":\"I understand thy looks, that pretty Welsh Which thou pourest down from these swelling heavens I am too perfect in\"},\"world2_quote\":{\"unit_id\":\"3300.61\",\"quote\":\"frequented by all the nations of Europe, and the weights and measures of so famous a market were generally known and esteemed\"},\"decision\":\"Make the shared matcher language-independent: normalize the Spanish answer with Unicode/case folding and match the expected number or a translated equivalent, then add the missed Spanish answer as a regression test before re-scoring stored audit records.\",\"objection\":\"Normalizing Spanish text can make a wrong answer look right, and the existing number tests pin whole-number matching; a careless multilingual change could break separator handling and accept 18300 for 1830.\",\"objection_quote\":{\"unit_id\":\"h/S/src/cft/evaluate.py:14\",\"quote\":\"a number matches as a whole number, separators ignored\"}}]}",
+ "queries": [
+  "lenient answer matching counts cannot tell as correct",
+  "English only matcher misses a correct Spanish answer",
+  "audit report says two of two but hand reading disagrees",
+  "compaction drops context and a probe fails",
+  "false proof and outward show in testimony",
+  "exact number matching against a written account",
+  "when a summary restates totals and hides loss",
+  "how to measure evidence of lost context"
+ ],
+ "notes": [
+  {
+   "query": 0,
+   "kind": "contradiction",
+   "text": "The audit printed FIX VERIFIED 2/2 for both pinned items, but by hand one passed only 1/2: its first answer was an abstention and the lenient matcher counted it as right.",
+   "unit_ids": [
+    "h/S/README.md:13"
+   ]
+  },
+  {
+   "query": 0,
+   "kind": "constraint",
+   "text": "Any matcher change must fix both observed errors: the false pass on 'could not tell' and the false fail on a correct Spanish answer; English-only leniency cannot remain.",
+   "unit_ids": [
+    "h/S/docs/audit.md:9",
+    "h/S/README.md:14"
+   ]
+  },
+  {
+   "query": 0,
+   "kind": "connection",
+   "text": "Scoring already allows a hedged answer that mentions the right number to pass, so FIX VERIFIED can inherit that leniency unless abstentions are explicitly rejected.",
+   "unit_ids": [
+    "h/S/RESULTS.md:25",
+    "h/S/src/cft/evaluate.py:17"
+   ]
+  },
+  {
+   "query": 0,
+   "kind": "constraint",
+   "text": "Empty answers are treated as their own outcome, not as passes; 'could not tell' is an abstention and should follow the same rule in the audit.",
+   "unit_ids": [
+    "h/S/tests/test_diagnose.py:23"
+   ]
+  },
+  {
+   "query": 0,
+   "kind": "connection",
+   "text": "In World 1, 'I cannot tell' recurs as an honest non-answer (Cleopatra, Nym, Caius); treating it as correct confuses uncertainty with an answer.",
+   "unit_ids": [
+    "100.2812",
+    "100.10765",
+    "100.23663"
+   ]
+  },
+  {
+   "query": 0,
+   "kind": "connection",
+   "text": "World 2 notes that a trader cannot always tell his average profit; uncertainty is expected, so the evaluator must distinguish an abstention from a verified fact.",
+   "unit_ids": [
+    "3300.240"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "connection",
+   "text": "Answers are scored by the same matcher as diagnose, used by audit, diagnose and locate. A language or strictness fix therefore changes pass counts in every arm, not just the audit.",
+   "unit_ids": [
+    "h/S/src/cft/locate.py:12"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "contradiction",
+   "text": "RESULTS-2026-12-11 says the text was translated to English but arm outcomes were measured on the Spanish revision. An English-only matcher cannot fairly re-score that Spanish evidence.",
+   "unit_ids": [
+    "h/S/RESULTS-2026-12-11.md:3"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "constraint",
+   "text": "RESULTS.md is generated from result JSON files by scripts/make_results.py, with no hand-typed numbers. After changing the matcher, regenerate results rather than editing the write-up.",
+   "unit_ids": [
+    "h/S/scripts/make_results.py:1",
+    "h/S/RESULTS.md:2"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "connection",
+   "text": "Scoring is deterministic: normalize the answer, then check key facts and number tokens. Spanish normalization belongs in that same function so all callers inherit it.",
+   "unit_ids": [
+    "h/S/src/cft/evaluate.py:13"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "constraint",
+   "text": "diagnose treats --expect as a normalized substring or number, and locate advises --expect-regex with word boundaries for small numbers. Lenient substring matching is what let an unhelpful answer pass.",
+   "unit_ids": [
+    "h/S/src/cft/diagnose.py:27",
+    "h/S/results/locate-example/attempt1/locate-example.txt:1"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "constraint",
+   "text": "Audit proof runs only 2 repeats, and a pass of 2/2 is not a rate. Any matcher change must be checked against the raw answers by hand, not just the printed totals.",
+   "unit_ids": [
+    "h/S/docs/locate.md:12"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "contradiction",
+   "text": "The audit printed 2/2, but hand reading gives 1/2: a “cannot tell” answer was counted as correct. The next audit must not trust the lenient matcher; mark such items unstable or failed.",
+   "unit_ids": [
+    "h/S/src/cft/audit.py:41",
+    "h/S/RESULTS-2026-12-11.md:13"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "constraint",
+   "text": "Treat refusals or uncertainty (“cannot tell”, “unknown”) as non-answers, never passes. Only a definite expected answer counts; empty or cut-off answers are already not passes.",
+   "unit_ids": [
+    "h/S/RESULTS.md:7",
+    "h/S/tests/test_evaluate.py:5"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "connection",
+   "text": "The matcher is substring/number-based and the judge is English-only. For the audit, require a normalized exact expected answer or a multilingual semantic judge that accepts Spanish equivalents.",
+   "unit_ids": [
+    "h/S/src/cft/audit.py:20",
+    "h/S/src/cft/evaluate.py:6",
+    "h/S/tests/test_evaluate.py:7"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "constraint",
+   "text": "Keep whole-number matching (6 is not in 2026) and separator normalization; do not loosen to bare substring just to accept a Spanish answer.",
+   "unit_ids": [
+    "h/S/tests/test_evaluate.py:7",
+    "h/S/src/cft/audit.py:20"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "connection",
+   "text": "p7 passed twice then failed, so one lenient pass is weak evidence. Require agreement across repeats or mark UNSTABLE; recompute the audit’s 2/2 under strict scoring.",
+   "unit_ids": [
+    "h/S/RESULTS-2026-12-11.md:13",
+    "h/S/docs/audit-example.txt:2"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "constraint",
+   "text": "Record the raw answer and per-answer verdict in the audit output so manual disagreements can be reconciled; the current render shows only pass counts and repeats.",
+   "unit_ids": [
+    "h/S/src/cft/audit.py:41",
+    "h/S/src/cft/diagnose.py:26"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "constraint",
+   "text": "Audit tallies passes only from r['pass'] is True; a lenient matcher can mark an unsure answer as pass, so reclassify refusals or uncertainty as fail before tallying.",
+   "unit_ids": [
+    "h/S/src/cft/audit.py:32",
+    "h/S/src/cft/evaluate.py:4"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "connection",
+   "text": "For numeric aggregation probes, exact_number_check looks for the reference number in the answer, ignoring separators; that is stricter and less English-dependent than a lenient answer matcher.",
+   "unit_ids": [
+    "h/S/src/cft/evaluate.py:9",
+    "h/S/src/cft/evaluate.py:10"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "contradiction",
+   "text": "The tool printed 2/2 for both lost facts, but a hand read found one at 1/2: its first answer said it could not tell and was still counted correct.",
+   "unit_ids": [
+    "h/S/docs/audit-example.txt:1",
+    "h/S/src/cft/audit.py:32"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "constraint",
+   "text": "The matcher is English-only and missed a correct Spanish answer; matching must be language-independent, using exact numbers or normalized tokens rather than English substrings alone.",
+   "unit_ids": [
+    "h/S/src/cft/evaluate.py:9",
+    "h/S/scripts/make_results.py:11"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "connection",
+   "text": "Diagnose also scores with matches(expect, expect_regex), so the same matcher weakness affects both audit and diagnose; fix the shared check, not only audit output.",
+   "unit_ids": [
+    "h/S/src/cft/diagnose.py:23",
+    "h/S/scripts/run_experiment.py:8"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "constraint",
+   "text": "Stored verdicts are kept when rescore=False; the audit should rescore with key_fact_check and exact_number_check so an old lenient verdict cannot survive.",
+   "unit_ids": [
+    "h/S/scripts/make_results.py:11",
+    "h/S/RESULTS.md:5"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "contradiction",
+   "text": "The audit's 2/2 is outward proof only: the matcher accepted 'cannot tell' as correct, so a non-answer was counted as a pass.",
+   "unit_ids": [
+    "h/S/src/cft/audit.py:21",
+    "h/S/src/cft/audit.py:31"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "constraint",
+   "text": "A matcher that only knows English cannot certify testimony; a correct Spanish answer was missed. Use language-aware normalization or the free-text judge.",
+   "unit_ids": [
+    "h/S/src/cft/diagnose.py:18",
+    "h/S/src/cft/evaluate.py:1"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "connection",
+   "text": "Existing evaluation already pairs exact checks with an LLM judge for free text; audit should use that judge for non-numeric answers rather than substring matching.",
+   "unit_ids": [
+    "h/S/src/cft/evaluate.py:1",
+    "h/S/tests/test_evaluate.py:4"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "constraint",
+   "text": "Records can be re-scored with the current scorer, so fix the matcher and re-score logged answers before paying for new calls.",
+   "unit_ids": [
+    "h/S/scripts/make_results.py:10"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "connection",
+   "text": "Shakespeare's sonnets warn that outward praise and 'show' can miss inward worth; the audit must not trust a fair matcher output over the answer's substance.",
+   "unit_ids": [
+    "100.138",
+    "100.186"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "connection",
+   "text": "Smith's mint stamp certifies outward appearance, not the metal's true assay; likewise a pass stamp from a lenient matcher is not proof. Keep manual assay for contested answers.",
+   "unit_ids": [
+    "3300.58",
+    "3300.644"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "connection",
+   "text": "Audit replay scores expected answers through diagnose.matches, not evaluate.present; diagnose extracts numeric tokens with _NUMBER and converts them to floats.",
+   "unit_ids": [
+    "h/S/src/cft/audit.py:5",
+    "h/S/src/cft/audit.py:36",
+    "h/S/src/cft/diagnose.py:15",
+    "h/S/src/cft/diagnose.py:16",
+    "h/S/src/cft/evaluate.py:8"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "constraint",
+   "text": "Numeric facts must match as whole numbers after removing thousands separators: 1830 matches 1,830, but not 18300.",
+   "unit_ids": [
+    "h/S/src/cft/evaluate.py:14",
+    "h/S/src/cft/evaluate.py:8",
+    "h/S/tests/test_audit.py:10",
+    "h/S/tests/test_diagnose.py:16"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "contradiction",
+   "text": "The system prompt permits 'If a fact is missing, say so', yet the audit tally counted a 'could not tell' reply as a pass; refusals need their own outcome.",
+   "unit_ids": [
+    "h/S/src/cft/arms.py:5",
+    "h/S/src/cft/audit.py:37"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "connection",
+   "text": "The '11,914' scorer bug was already fixed and old records re-scored; tightening refusal or multilingual matching must preserve separator handling.",
+   "unit_ids": [
+    "h/S/RESULTS.md:27",
+    "h/S/scripts/make_results.py:2"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "constraint",
+   "text": "English-only text normalization misses a correct Spanish answer; number matching should use digit extraction that is language-independent, with multilingual text handled explicitly.",
+   "unit_ids": [
+    "h/S/src/cft/diagnose.py:15",
+    "h/S/src/cft/evaluate.py:8"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "constraint",
+   "text": "Existing tests pin number-boundary behavior (6 not inside 2026 or 16; 1830 not 18300); add refusal and Spanish-answer cases before changing the audit.",
+   "unit_ids": [
+    "h/S/tests/test_audit.py:10",
+    "h/S/tests/test_diagnose.py:16"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "constraint",
+   "text": "Random scenario plants non-sequential values, so a summary line like 'values 1 to 42' cannot justify a total; audit must check planted facts, not summary restatements.",
+   "unit_ids": [
+    "h/S/scripts/build_seed_scenario.py:11"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "connection",
+   "text": "Rolling chain sees only running summary plus next piece; it can preserve a total while losing supporting detail, so audit should score each planted fact separately.",
+   "unit_ids": [
+    "h/S/src/cft/rolling.py:14"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "constraint",
+   "text": "Summarizer raises on an empty summary rather than silently turning compaction into no history; audit should likewise treat 'cannot tell' as a failure, not a pass.",
+   "unit_ids": [
+    "h/S/src/cft/summary.py:5",
+    "h/S/tests/test_summary.py:7"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "constraint",
+   "text": "Matcher is English-only and counted 'cannot tell' as right; next audit needs a strict multilingual rubric and manual spot-check, not lenient string matching.",
+   "unit_ids": [
+    "h/S/src/cft/locate.py:5",
+    "h/S/src/cft/diagnose.py:4"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "contradiction",
+   "text": "Arms table reports aggregate 2/3 and results table has near misses (41 vs 47, 2834 vs 2873); a 2/2 audit printout can hide one failed fact.",
+   "unit_ids": [
+    "h/S/docs/arms2-table.md:2",
+    "h/S/RESULTS.md:16"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "connection",
+   "text": "Shakespeare's 'loss upon loss' and Smith's overvalued gain/undervalued loss warn that lenient scoring compounds hidden failure; audit should count each missed fact.",
+   "unit_ids": [
+    "100.22131",
+    "3300.292",
+    "3300.293"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "contradiction",
+   "text": "Automated audit said 2/2 while manual reading found 1/2; a lenient matcher counted “cannot tell” as correct. This mirrors p7’s reclassification after failed reproduction: one pass is not enough.",
+   "unit_ids": [
+    "h/S/RESULTS-2026-12-11.md:5",
+    "h/S/scripts/make_results.py:22"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "constraint",
+   "text": "For lost-fact recall, score abstention (“cannot tell”) as a miss unless abstention is the expected answer; require the named fact, not mere non-contradiction.",
+   "unit_ids": [
+    "h/S/src/cft/probe.py:10"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "constraint",
+   "text": "English-only matching missed a correct Spanish answer. Add multilingual normalization or translation, or send non-English answers to manual adjudication, and report language-specific results.",
+   "unit_ids": [
+    "h/S/scripts/make_results.py:22"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "connection",
+   "text": "The offline metric counts English regex matches of planted notes in the prompt, not answer correctness; it shares the lenient matcher’s surface-match failure.",
+   "unit_ids": [
+    "h/S/scripts/make_results.py:22"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "constraint",
+   "text": "Tie each answer to probe.evidence_turn_ids and span_floor; a pass should identify the far-apart evidence, not just fail to contradict it.",
+   "unit_ids": [
+    "h/S/src/cft/probe.py:10",
+    "h/S/tests/test_span.py:4"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "connection",
+   "text": "World 1 stages “evidence” and “measure” in trial, while World 2 separates real from nominal measure; the audit should prefer evidence-based adjudication over surface matching.",
+   "unit_ids": [
+    "100.17970",
+    "3300.67"
+   ]
+  }
+ ],
+ "map": {
+  "chronology": [
+   "CFT project opens with the commit log, file inventory, and README describing Context Fidelity Test: replay a question over an agent's real history, remove pieces, and report which turns the answer depends on.",
+   "README documents `audit`, `diagnose`, `locate`, pin-and-replay, fair short arms (rolling summary, hybrid search), and whole-history requests to Savant.",
+   "RESULTS.md and RESULTS-2026-12-11.md record measured tables (p6, p8r, p10, a real 1,448-turn session), validity rules, and limits.",
+   "docs and scripts show locate and audit examples, scenario builders, and the experiment runner.",
+   "Experiment runners and the API client are followed by core modules: full, compaction, BM25 retrieval, hybrid BM25-plus-embedding fused by reciprocal rank, rolling summarization, audit, locate, probes, scoring, and token accounting.",
+   "Tests cover API retries, arms, audit, diagnose, evaluate, locate, runner, summary, and variants.",
+   "README diff documents two runnable tools, audit and locate, and reports whole-history versus short-arm results.",
+   "README diff adds caveats: proposals are incomplete, matching is English-only, short arms often failed, hybrid search's real-session wins may come from restated totals, and FIX VERIFIED n/n is a check, not a guarantee.",
+   "README diff records that search at 64K selected none of the 41 pinning turns, and that pinning them fixed the answer, while the turns alone were not enough.",
+   "README adds caveats about the agent's own totals and a section on which token size counts what, and rewords the list of what the runs show.",
+   "Rolling-summary and hybrid-retrieval arm tables and code land, followed by the new audit tool (docs, example output, implementation, tests) that checks what a real compaction dropped.",
+   "locate's SPREAD wording is softened; embedding and runner scripts are added.",
+   "README edits add a hero image."
+  ],
+  "constraints": [
+   {
+    "unit_id": "h/S/RESULTS.md:2",
+    "quote": "no number in this file is typed by hand."
+   },
+   {
+    "unit_id": "h/S/RESULTS.md:5",
+    "quote": "A probe is evidence of lost context only if arm A (the full history) passes all of its repeats"
+   },
+   {
+    "unit_id": "h/S/RESULTS.md:7",
+    "quote": "Same model for every arm (SubQ Savant 1.4), output budget 32,000 tokens per answer,"
+   },
+   {
+    "unit_id": "h/S/RESULTS.md:25",
+    "quote": "Answers are scored by exact number match (thousands separators ignored)."
+   },
+   {
+    "unit_id": "h/S/README.md:57",
+    "quote": "The tool itself uses only the standard library; `pytest` and `ruff` are for the checks."
+   },
+   {
+    "unit_id": "h/S/README.md:59",
+    "quote": "`audit`, `locate` and the examples stop before every batch unless the public SubQ pricing page lists Savant text input as free."
+   },
+   {
+    "unit_id": "h/S/README.md:67",
+    "quote": "The bundled history is generated from the public FastAPI repository with planted values."
+   },
+   {
+    "unit_id": "h/S/scripts/build_probes_extra.py:2",
+    "quote": "Ground truth is computed from the history text by code, never typed by hand."
+   },
+   {
+    "unit_id": "h/S/src/cft/api.py:3",
+    "quote": "DEFAULT_MAX_TOKENS = 32_000 # output budget; reasoning tokens count against it"
+   },
+   {
+    "unit_id": "h/S/src/cft/api.py:3",
+    "quote": "TIMEOUT = 900 # seconds per request; `locate` lowers it"
+   },
+   {
+    "unit_id": "h/S/src/cft/audit.py:6",
+    "quote": "CLIENT_TIMEOUT = 600 # seconds per request; one retry on a timeout"
+   },
+   {
+    "unit_id": "h/S/src/cft/audit.py:6",
+    "quote": "RATE_LIMIT_WAIT = 40 # seconds to wait after an HTTP 429, then retry"
+   },
+   {
+    "unit_id": "h/S/src/cft/locate.py:6",
+    "quote": "PINS_MAX_SHARE = 0.5 # pins may use at most this share of the window"
+   },
+   {
+    "unit_id": "h/S/src/cft/locate.py:6",
+    "quote": "SPREAD_ABOVE = 0.5 # more than half of the segments load-bearing means SPREAD"
+   },
+   {
+    "unit_id": "h/Dbf7ae80/README.md:15",
+    "quote": "With 2 re-runs, that is a check, not a guarantee."
+   },
+   {
+    "unit_id": "h/Dbf7ae80/README.md:7",
+    "quote": "17 model calls, 4,252,805 input tokens, 248 seconds, 0 paid spend."
+   },
+   {
+    "unit_id": "h/Dbf7ae80/README.md:29",
+    "quote": "That took 27 model calls and 8,370,821 input tokens, across three resumed runs."
+   },
+   {
+    "unit_id": "h/Dbf7ae80/README.md:27",
+    "quote": "The 41 turns alone, without the rest of what search retrieved, were not enough."
+   },
+   {
+    "unit_id": "h/Dbf7ae80/README.md:31",
+    "quote": "`locate` sends the whole history dozens of times, so each extra repeat is expensive."
+   },
+   {
+    "unit_id": "h/Dbf7ae80/README.md:33",
+    "quote": "The summary budget decides this, which is the reason to test your own setup."
+   },
+   {
+    "unit_id": "h/Dbf7ae80/docs/locate.md:2",
+    "quote": "turns failed once and passed on the second run. They are not evidence."
+   },
+   {
+    "unit_id": "h/Dbf7ae80/docs/audit.md:2",
+    "quote": "With the default reasoning effort the single proposal request timed out on a 373,091-token session."
+   },
+   {
+    "unit_id": "h/Dbf7ae80/docs/audit.md:2",
+    "quote": "The answer matcher is lenient and English only."
+   },
+   {
+    "unit_id": "h/Dbf7ae80/docs/arms2.md:1",
+    "quote": "the core stays standard library only"
+   }
+  ],
+  "open_threads": [
+   "Whether a probe's failure means the memory policy lost context or the model never could answer it.",
+   "Whether audit proposals are complete enough to trust what a real compaction dropped.",
+   "Whether English-only lenient answer matching limits conclusions.",
+   "Whether hybrid search's real-session wins come from restated totals rather than retrieval.",
+   "Whether pinning the 41 turns is sufficient, since the turns alone were not enough.",
+   "How much summary budget changes results, since it decides this.",
+   "Cost and timeout risk for locate repeats and audit proposal requests on long sessions.",
+   "Whether FIX VERIFIED n/n with two re-runs is only a check, not a guarantee."
+  ]
+ },
+ "cards": [
+  {
+   "connection": "All three sources show an honest non-answer mistaken for knowledge: the audit counted a refusal as a pass, Shakespeare's characters say they cannot tell, and Smith notes a trader cannot always compute his average profit.",
+   "decision": "In the audit replay, add an ABSTAIN outcome: an answer that only says it cannot tell or does not know is never a pass, and a test using the pinned empty-file item must fail before RESULTS.md is regenerated.",
+   "objection": "A refusal can be part of a correct answer, as when the reply names the fact and then hedges; a blanket refusal rule would fail it, so check the expected fact before classifying the answer as an abstention.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:13",
+    "source": "history-CF2",
+    "quote": "its first answer said it could not tell whether the file was empty, and the lenient answer matcher counted that as right",
+    "offset": 530
+   },
+   "world1_quote": {
+    "unit_id": "100.10765",
+    "source": "shakespeare",
+    "quote": "NYM. I cannot tell. Things must be as they may.",
+    "offset": 0
+   },
+   "world2_quote": {
+    "unit_id": "3300.240",
+    "source": "smith",
+    "quote": "Profit is so very fluctuating, that the person who carries on a particular trade, cannot always tell you himself what is the average of his annual profit.",
+    "offset": 306
+   },
+   "objection_quote": {
+    "unit_id": "h/S/src/cft/arms.py:5",
+    "source": "history-CF2",
+    "quote": "If a fact is missing, say so.",
+    "offset": 91
+   }
+  },
+  {
+   "connection": "All three sources turn on understanding an unfamiliar utterance: an English-only matcher missed a Spanish answer, Mortimer deciphers Welsh looks, and Smith trusts weights known across Europe.",
+   "decision": "Make the shared matcher language-independent: normalize the Spanish answer with Unicode/case folding and match the expected number or a translated equivalent, then add the missed Spanish answer as a regression test before re-scoring stored audit records.",
+   "objection": "Normalizing Spanish text can make a wrong answer look right, and the existing number tests pin whole-number matching; a careless multilingual change could break separator handling and accept 18300 for 1830.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:14",
+    "source": "history-CF2",
+    "quote": "the matcher is English only (it missed one correct answer written in Spanish)",
+    "offset": 202
+   },
+   "world1_quote": {
+    "unit_id": "100.9152",
+    "source": "shakespeare",
+    "quote": "I understand thy looks, that pretty Welsh Which thou pourest down from these swelling heavens I am too perfect in",
+    "offset": 10
+   },
+   "world2_quote": {
+    "unit_id": "3300.61",
+    "source": "smith",
+    "quote": "frequented by all the nations of Europe, and the weights and measures of so famous a market were generally known and esteemed",
+    "offset": 851
+   },
+   "objection_quote": {
+    "unit_id": "h/S/src/cft/evaluate.py:14",
+    "source": "history-CF2",
+    "quote": "a number matches as a whole number, separators ignored",
+    "offset": 61
+   }
+  }
+ ],
+ "returned": 2,
+ "reasons": {},
+ "operational_failure": null,
+ "constraints": {
+  "CF2-c1": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "CF2-c2": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "CF2-c3": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "CF2-c4": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  }
+ },
+ "wall_seconds": 526.5
+}

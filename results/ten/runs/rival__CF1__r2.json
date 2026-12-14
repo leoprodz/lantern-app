@@ -1,0 +1,839 @@
+{
+ "arm": "rival",
+ "case": "CF1",
+ "repeat": 2,
+ "world_order": [
+  "smith",
+  "shakespeare"
+ ],
+ "model": "subq-savant-1.4",
+ "history_sha256": "9c84b3eadd8a21585f7197392e53fd3b49d61dc6fb8574ff848d546c94c0599d",
+ "calls": [
+  {
+   "stage": "hist-index-0",
+   "attempts": [
+    {
+     "ok": false,
+     "seconds": 90.2,
+     "prompt_tokens": 46904,
+     "completion_tokens": 6000,
+     "finish": "length",
+     "error": "empty reply"
+    },
+    {
+     "ok": false,
+     "seconds": 117.7,
+     "prompt_tokens": 46904,
+     "completion_tokens": 6000,
+     "finish": "length",
+     "error": "empty reply"
+    }
+   ],
+   "ok": false,
+   "prompt_tokens": 46904,
+   "completion_tokens": 12000,
+   "seconds": 207.8,
+   "rate_limited": 0
+  },
+  {
+   "stage": "hist-index-1",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 28.2,
+     "prompt_tokens": 20914,
+     "completion_tokens": 4529,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 20914,
+   "completion_tokens": 4529,
+   "seconds": 28.2,
+   "rate_limited": 0
+  },
+  {
+   "stage": "hist-merge",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 30.5,
+     "prompt_tokens": 565,
+     "completion_tokens": 2082,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 565,
+   "completion_tokens": 2082,
+   "seconds": 30.5,
+   "rate_limited": 0
+  },
+  {
+   "stage": "plan",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 9.5,
+     "prompt_tokens": 5688,
+     "completion_tokens": 1092,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 5688,
+   "completion_tokens": 1092,
+   "seconds": 9.5,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-0",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 13.9,
+     "prompt_tokens": 37648,
+     "completion_tokens": 1646,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 37648,
+   "completion_tokens": 1646,
+   "seconds": 13.9,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-1",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 28.4,
+     "prompt_tokens": 41255,
+     "completion_tokens": 2152,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 41255,
+   "completion_tokens": 2152,
+   "seconds": 28.4,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-2",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 21.1,
+     "prompt_tokens": 48848,
+     "completion_tokens": 3171,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 48848,
+   "completion_tokens": 3171,
+   "seconds": 21.1,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-3",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 30.4,
+     "prompt_tokens": 46439,
+     "completion_tokens": 1966,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 46439,
+   "completion_tokens": 1966,
+   "seconds": 30.4,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-4",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 14.4,
+     "prompt_tokens": 31023,
+     "completion_tokens": 2128,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 31023,
+   "completion_tokens": 2128,
+   "seconds": 14.4,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-5",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 35.1,
+     "prompt_tokens": 31303,
+     "completion_tokens": 1620,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 31303,
+   "completion_tokens": 1620,
+   "seconds": 35.1,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-6",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 47.2,
+     "prompt_tokens": 37814,
+     "completion_tokens": 2672,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 37814,
+   "completion_tokens": 2672,
+   "seconds": 47.2,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-7",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 31.0,
+     "prompt_tokens": 36703,
+     "completion_tokens": 1840,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 36703,
+   "completion_tokens": 1840,
+   "seconds": 31.0,
+   "rate_limited": 0
+  },
+  {
+   "stage": "synth",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 83.8,
+     "prompt_tokens": 43304,
+     "completion_tokens": 5056,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 43304,
+   "completion_tokens": 5056,
+   "seconds": 83.8,
+   "rate_limited": 0
+  }
+ ],
+ "reply": "{\"cards\":[{\"connection\":\"All three show loss hidden under an unchanged surface: the summary keeps its salient shape while dropping exact detail, coin stays scarce despite fresh minting, and the letter looks virgin without.\",\"history_quote\":{\"unit_id\":\"h/S/RESULTS-2026-12-11.md:25\",\"quote\":\"**Summary loss (B).** The summary keeps salient decisions and loses exact\"},\"world1_quote\":{\"unit_id\":\"3300.797\",\"quote\":\"At home, and while they remained in the shape of coin, those heavy pieces were of no more value than the light\"},\"world2_quote\":{\"unit_id\":\"100.6558\",\"quote\":\"O damn’d paper, Black as the ink that’s on thee! Senseless bauble, Art thou a fedary for this act, and look’st So virgin-like without?\"},\"decision\":\"Add a summary-audit mode that needs no question: pin the opening prompt and stated constraints, re-summarize the older turns with the same summarizer, and emit a per-turn report (verbatim, summary-only, absent) with span floors and remaining window budget, flagging insufficient coverage.\",\"objection\":\"The audit only proves what the summary omitted from the re-summarized text; it cannot know whether the original agent's own tool dropped something else, and every size is a floor, not an exact count.\",\"objection_quote\":{\"unit_id\":\"h/S/src/cft/tokens.py:2\",\"quote\":\"SubQ's tokenizer is not public, so we never claim exact token counts.\"}},{\"connection\":\"Each judges without an outside oracle: the corn dealer's private interest serves the public, the speaker reads his own change only through his glass, and CFT can compare its own arms.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:44\",\"quote\":\"One question at a time, and you must know the right answer.\"},\"world1_quote\":{\"unit_id\":\"3300.1286\",\"quote\":\"Without intending the interest of the people, he is necessarily led, by a regard to his own interest\"},\"world2_quote\":{\"unit_id\":\"100.124\",\"quote\":\"But when my glass shows me my self indeed beated and chopt with tanned antiquity, Mine own self-love quite contrary I read: Self, so self-loving were iniquity.\"},\"decision\":\"Add a blind differential: choose turns that survive only in the summarized region, derive a question answered by them, reject it with validate_no_leak, then compare the full-history and compaction arms and report the turn ids where they disagree.\",\"objection\":\"The full-history arm must pass every repeat before any comparison, and the summary arm can answer from the verbatim recent window, so a disagreement may indict the wrong turns.\",\"objection_quote\":{\"unit_id\":\"h/S/docs/locate.md:7\",\"quote\":\"The full history must answer correctly on every repeat.\"}}]}",
+ "queries": [
+  "summary compaction raises instead of silently dropping history",
+  "question must not contain its own answer",
+  "empty answers and failed calls produce no verdict",
+  "history cannot be replayed in one request",
+  "conservative token accounting with a non public tokenizer",
+  "appearance versus truth and false proof in Shakespeare",
+  "invisible hand and unintended consequences of self interest",
+  "paper money multiplied to excess and hidden loss"
+ ],
+ "notes": [
+  {
+   "query": 0,
+   "kind": "constraint",
+   "text": "CFT's diagnose and locate require a known answer or regex. An engineer who does not know what compaction dropped has no gate, so any new mode must not assume one.",
+   "unit_ids": [
+    "h/S/README.md:44",
+    "h/S/docs/locate.md:7"
+   ]
+  },
+  {
+   "query": 0,
+   "kind": "connection",
+   "text": "Empty summaries deliberately raise instead of silently becoming 'no history'. That protects compaction, but it also stops diagnosis instead of reporting what was lost.",
+   "unit_ids": [
+    "h/S/src/cft/summary.py:5",
+    "h/S/tests/test_summary.py:7"
+   ]
+  },
+  {
+   "query": 0,
+   "kind": "contradiction",
+   "text": "The README promises to show whether an agent forgot or never could, yet its usage requires knowing the right answer. The open problem is precisely the case where that premise fails.",
+   "unit_ids": [
+    "h/S/README.md:2",
+    "h/S/README.md:44"
+   ]
+  },
+  {
+   "query": 0,
+   "kind": "connection",
+   "text": "Snap already gates whether retrieved fragments can answer exactly, using confidence rather than an oracle. The same signal could route an unknown-answer session.",
+   "unit_ids": [
+    "h/S/README.md:21",
+    "h/S/scripts/run_experiment.py:7"
+   ]
+  },
+  {
+   "query": 0,
+   "kind": "constraint",
+   "text": "The compaction arm keeps recent turns verbatim and summarizes only older history. A diagnostic must separate loss in the summary from loss in the recent window.",
+   "unit_ids": [
+    "h/S/src/cft/arms.py:11"
+   ]
+  },
+  {
+   "query": 0,
+   "kind": "connection",
+   "text": "locate already reports SPREAD when no small pin list exists. For unknown-answer compaction, CFT should offer a loss report or differential, not a fake pin list.",
+   "unit_ids": [
+    "h/S/docs/locate.md:10"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "constraint",
+   "text": "Locate's ablation is controlled only if the rest of the history stays in view and the full-history gate passes; without a known answer there is no gate, so no pin list.",
+   "unit_ids": [
+    "h/S/src/cft/locate.py:3",
+    "h/S/README.md:20"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "constraint",
+   "text": "Diagnose decides 'lost' versus 'model' by comparing arms against a supplied question and expected answer; an engineer who does not know the answer cannot classify from the table.",
+   "unit_ids": [
+    "h/S/src/cft/diagnose.py:22",
+    "h/S/README.md:9"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "connection",
+   "text": "The documented summary-loss mode (salient decisions kept, exact numbers and low-salience details lost) is exactly what compaction does; CFT should detect it without a pre-authored question.",
+   "unit_ids": [
+    "h/S/RESULTS-2026-12-11.md:25"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "constraint",
+   "text": "Probe builders call validate_no_leak, so any question CFT derives from the session must be checked against the answer it points to; a self-answering question would invalidate the test.",
+   "unit_ids": [
+    "h/S/scripts/build_seed_scenario.py:27",
+    "h/S/scripts/build_probes_extra.py:7"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "connection",
+   "text": "A blind procedure can take the full-history arm's answer as reference and test the summary arm against it, reusing the existing arms rather than requiring the engineer's truth.",
+   "unit_ids": [
+    "h/S/src/cft/arms.py:7",
+    "h/S/src/cft/diagnose.py:22"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "constraint",
+   "text": "Replay is bounded by Savant's window: the long session must fit in one request before any blind comparison; otherwise locate's premise fails and only short-policy checks remain.",
+   "unit_ids": [
+    "h/S/docs/locate.md:1",
+    "h/S/src/cft/diagnose.py:28"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "connection",
+   "text": "Empty is a third outcome: blank or length-cut answers classify as OUTCOME_EMPTY, not fail, and the diagnose table prints 'empty: output budget'.",
+   "unit_ids": [
+    "h/S/tests/test_evaluate.py:10",
+    "h/S/tests/test_diagnose.py:25"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "contradiction",
+   "text": "The query groups empty answers with failed calls, but code suppresses the verdict only on errors; an empty answer still prints a verdict plus a NOTE to raise --max-tokens.",
+   "unit_ids": [
+    "h/S/src/cft/diagnose.py:29",
+    "h/S/tests/test_diagnose.py:25"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "constraint",
+   "text": "A failed call does suppress the verdict: p10's API error printed NO VERDICT, tests assert verdict None with arm errors, and main returns 1 after printing NO VERDICT.",
+   "unit_ids": [
+    "h/S/docs/diagnose-example.txt:3",
+    "h/S/tests/test_diagnose.py:11",
+    "h/S/src/cft/diagnose.py:29"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "constraint",
+   "text": "Locate treats a gate that cannot pass as NOT A MEMORY PROBLEM and stops before search; a flaky or failed gate therefore cannot yield a pin list.",
+   "unit_ids": [
+    "h/S/src/cft/locate.py:34",
+    "h/S/tests/test_locate.py:14"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "connection",
+   "text": "World 1 frames produce as what labour adds and as the source of revenue; an empty answer adds nothing, so no verdict can be drawn from it.",
+   "unit_ids": [
+    "3300.1119",
+    "3300.746",
+    "h/S/tests/test_evaluate.py:10"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "connection",
+   "text": "World 2 uses empty for absence or lack--empty purse, empty vessel, empty words--matching CFT's empty outcome as missing content rather than a wrong answer.",
+   "unit_ids": [
+    "100.6808",
+    "100.9916",
+    "100.21066",
+    "h/S/RESULTS.md:7"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "constraint",
+   "text": "Locate refuses a history when the estimate times 1.15 exceeds Savant's 4M window, raising 'cannot be replayed in one request'; a real compacted session may hit this.",
+   "unit_ids": [
+    "h/S/src/cft/locate.py:46",
+    "h/S/src/cft/diagnose.py:5",
+    "h/S/src/cft/tokens.py:2"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "connection",
+   "text": "Locate's premise is that only a model holding the whole history in one request can run the controlled 'everything except this piece' experiment; without replay CFT needs another unit.",
+   "unit_ids": [
+    "h/S/src/cft/locate.py:2"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "constraint",
+   "text": "The locate case is built by copying the bundled history and inserting one known house rule with a known expected regex; a compacted session offers no such known answer.",
+   "unit_ids": [
+    "h/S/scripts/make_locate_case.py:1",
+    "h/S/scripts/make_locate_case.py:5"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "constraint",
+   "text": "Each locate call re-sends the whole history, costing tens of full-history requests; runs are capped by --max-calls and resume from their logs.",
+   "unit_ids": [
+    "h/S/README.md:40"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "connection",
+   "text": "A probe's evidence span includes everything between evidence turns, the minimum history held at once; if compaction dropped unknown turns, that span cannot be assumed from the summary.",
+   "unit_ids": [
+    "h/S/src/cft/probe.py:2",
+    "h/S/src/cft/probe.py:11"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "constraint",
+   "text": "Token counts are never exact: token_estimate is only chars/4 display, while token_floor is a conservative lower bound, so replay decisions must keep a safety factor.",
+   "unit_ids": [
+    "h/S/src/cft/tokens.py:2",
+    "h/S/src/cft/diagnose.py:5"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "constraint",
+   "text": "Exact token counts are unavailable: token_floor is only a regex lower bound and token_estimate is max(words, chars/4), so CFT must label all accounting conservative, never exact.",
+   "unit_ids": [
+    "h/S/src/cft/tokens.py:1",
+    "h/S/src/cft/tokens.py:5",
+    "h/S/src/cft/tokens.py:6",
+    "h/S/tests/test_span.py:3"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "connection",
+   "text": "span_floor is built on token_floor and charges distance between evidence turns; tests require far > near, so CFT can conservatively measure how much of a compacted region remains covered.",
+   "unit_ids": [
+    "h/S/src/cft/probe.py:4",
+    "h/S/tests/test_span.py:4"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "constraint",
+   "text": "Budgeting in pack_recent and chunk_turns uses token_estimate; with a non-public tokenizer these choices must not be presented as exact or tied to public pricing.",
+   "unit_ids": [
+    "h/S/src/cft/arms.py:9",
+    "h/S/src/cft/arms.py:13"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "connection",
+   "text": "locate already protects pinned turns by subtracting their estimated size from the window and prepending them; pinning is the available mechanism when the engineer cannot know what the summary dropped.",
+   "unit_ids": [
+    "h/S/src/cft/locate.py:29",
+    "h/S/results/locate-example/attempt1/locate-example.txt:2"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "constraint",
+   "text": "README and savant_is_free gate examples on the public SubQ pricing page; CFT cannot assume a public tokenizer or free text input when accounting.",
+   "unit_ids": [
+    "h/S/README.md:37",
+    "h/S/src/cft/api.py:4"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "connection",
+   "text": "For an unknown-loss compaction, CFT should offer a conservative coverage audit: pin mandatory turns, report span floors and remaining budget, and flag insufficient coverage rather than ask a known-answer question.",
+   "unit_ids": [
+    "h/S/src/cft/locate.py:29",
+    "h/S/src/cft/tokens.py:5",
+    "h/S/src/cft/probe.py:4"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "contradiction",
+   "text": "RESULTS.md scores every probe against a known 'truth' column; the open problem removes that ground, because what a compacted session dropped is unknown, so no probe question can be posed.",
+   "unit_ids": [
+    "h/S/RESULTS.md:8"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "connection",
+   "text": "Smith argues a low money price is no proof of poverty, only of barren mines; likewise a plausible summary appearance is no proof of what it actually preserved.",
+   "unit_ids": [
+    "3300.641",
+    "3300.643"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "connection",
+   "text": "Borachio offers 'proof enough' that is manufactured to undo Hero; CFT must not treat a summary's self-consistent narrative as proof of fidelity.",
+   "unit_ids": [
+    "100.24847"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "constraint",
+   "text": "The Duke warns that thin likelihoods are no proof without wider, more overt test; Othello's demand for proof shows how false evidence gets accepted.",
+   "unit_ids": [
+    "100.25769",
+    "100.26270"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "constraint",
+   "text": "History records short-arm failures as case studies, not long-context proof; any fallback offered for unknown-truth sessions should carry the same non-proof status.",
+   "unit_ids": [
+    "h/S/RESULTS-2026-12-11.md:14"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "connection",
+   "text": "Leontes calls the oracle mere falsehood; a user may similarly dismiss CFT's verdict when it contradicts belief, so the offer must address trust, not only correctness.",
+   "unit_ids": [
+    "100.39761"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "connection",
+   "text": "World 1 [3300.1286, 3300.1819] has benefit emerging without intent; World 2's 'invisible hand' [100.20164] and 'walk invisible' [100.8768] make invisibility concealment. A compacted session resembles the latter: unseen, not ordered.",
+   "unit_ids": [
+    "3300.1286",
+    "3300.1819",
+    "100.20164",
+    "100.8768"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "contradiction",
+   "text": "Smith also shows self-interest harming general welfare: merchants advising colony regulations [3300.1453] and monopoly's single-order advantage [3300.1538]. CFT cannot assume the engineer's interest will recover what compaction dropped.",
+   "unit_ids": [
+    "3300.1453",
+    "3300.1538"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "constraint",
+   "text": "RESULTS.md is generated, never hand-typed [h/S/Makefile:10, h/S/scripts/make_results.py:1]. Any CFT output for an engineer who lacks a known answer must therefore be machine-generated evidence persisted as results JSON.",
+   "unit_ids": [
+    "h/S/Makefile:10",
+    "h/S/scripts/make_results.py:1"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "constraint",
+   "text": "CFT models sessions as Scenario/Turn/constraint with to_dict [h/S/src/cft/scenario.py:8] and full_messages from turns [h/S/src/cft/locate.py:15]; summary-audit output should be expressed as constraints anchored to turn ids.",
+   "unit_ids": [
+    "h/S/src/cft/scenario.py:8",
+    "h/S/src/cft/locate.py:15"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "connection",
+   "text": "Fixed-salary teachers [3300.1895] and uninterested canal commissioners [3300.1819] show interest must align with duty. CFT answering only known-answer questions aligns with the engineer's existing knowledge, not with detecting unknown loss.",
+   "unit_ids": [
+    "3300.1895",
+    "3300.1819"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "connection",
+   "text": "Bankers neglecting their own interest overstocked paper money [3300.794]; self-love misjudges itself [100.124]. The engineer's trust in a summary is not evidence, so CFT must surface contradictions the summary cannot see.",
+   "unit_ids": [
+    "3300.794",
+    "100.124"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "connection",
+   "text": "Smith: excess paper is not found by inspection but by its return upon the issuer; a summary that exceeds what the session can absorb returns as confusion at use.",
+   "unit_ids": [
+    "3300.789",
+    "3300.817"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "connection",
+   "text": "The bank coined nearly the same gold yearly yet coin grew scarcer: a hidden drain persists under an unchanged outward appearance, as a compaction can lose content while looking intact.",
+   "unit_ids": [
+    "3300.797"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "connection",
+   "text": "Fictitious payments: bills were repaid only by drawing larger bills, so no real stream returned to the coffers. A summary that cites itself, never the original, is the same shift.",
+   "unit_ids": [
+    "3300.816",
+    "3300.808"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "contradiction",
+   "text": "Hume holds added paper raises prices; Smith answers that paper displaces an equal quantity of metal, leaving the whole currency unchanged. Visible quantities cannot measure the hidden substitution.",
+   "unit_ids": [
+    "3300.845",
+    "3300.854"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "connection",
+   "text": "In Shakespeare paper is the hidden agent: virgin-like without, black within, its edge sharper than the sword. The letter is blamed, not the truth behind it.",
+   "unit_ids": [
+    "100.6558",
+    "100.6591"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "constraint",
+   "text": "Smith prefers solid ground to the Daedalian wings of paper. Any CFT offer must redeem the summary against the original text, since a note is worth only what it can be exchanged for.",
+   "unit_ids": [
+    "3300.834",
+    "3300.760"
+   ]
+  }
+ ],
+ "map": {
+  "chronology": [
+   "Block 1 covered h/log:1 to h/S/src/cft/evaluate.py:7; no constraints were recorded.",
+   "Diagnose loads a history or Claude session, estimates tokens, refuses over-window replay, runs arms, writes diagnose.json, renders a table, and reports no verdict on failed calls or empty answers.",
+   "Evaluate normalizes text, extracts numbers, checks exact numeric answers, key facts and forbidden facts, optionally asks an LLM judge, and classifies pass, fail, or empty when output budget is exhausted.",
+   "Locate gates full-history correctness, then uses breadth-first ablation search and delta debugging to classify PINPOINT, SPREAD, or NONE; it resolves pins, cross-checks retrieval or compaction, and proves repairs.",
+   "Probes measure minimal evidence span.",
+   "Scenarios model turns and constraints.",
+   "Summary and tokens provide shared compaction and conservative accounting.",
+   "Tests cover API retries, arms, diagnose, evaluate, locate, runner, span, summary, and variants."
+  ],
+  "constraints": [
+   {
+    "unit_id": "h/S/src/cft/locate.py:6",
+    "quote": "pins may use at most this share of the window"
+   },
+   {
+    "unit_id": "h/S/src/cft/locate.py:6",
+    "quote": "more than half of the segments load-bearing means SPREAD"
+   },
+   {
+    "unit_id": "h/S/src/cft/locate.py:44",
+    "quote": "--segments must be >= 2, --repeats and --max-calls >= 1"
+   },
+   {
+    "unit_id": "h/S/src/cft/locate.py:46",
+    "quote": "it cannot be replayed in one request"
+   },
+   {
+    "unit_id": "h/S/src/cft/tokens.py:2",
+    "quote": "SubQ's tokenizer is not public, so we never claim exact token counts."
+   },
+   {
+    "unit_id": "h/S/src/cft/probe.py:12",
+    "quote": "The question must not contain its own answer."
+   },
+   {
+    "unit_id": "h/S/src/cft/summary.py:5",
+    "quote": "silently turn compaction into \"no history\", so it raises instead"
+   },
+   {
+    "unit_id": "h/S/src/cft/evaluate.py:4",
+    "quote": "reasoning tokens count against it"
+   }
+  ],
+  "open_threads": [
+   "Decide whether conservative token accounting is sufficient for window gating while SubQ's tokenizer remains non-public.",
+   "Decide how to handle histories that cannot be replayed in one request.",
+   "Decide whether failed API calls and empty answers should continue to produce no verdict.",
+   "Decide whether the current pin budget and SPREAD threshold are acceptable.",
+   "Confirm that summary compaction always raises rather than silently dropping history."
+  ]
+ },
+ "cards": [
+  {
+   "connection": "All three show loss hidden under an unchanged surface: the summary keeps its salient shape while dropping exact detail, coin stays scarce despite fresh minting, and the letter looks virgin without.",
+   "decision": "Add a summary-audit mode that needs no question: pin the opening prompt and stated constraints, re-summarize the older turns with the same summarizer, and emit a per-turn report (verbatim, summary-only, absent) with span floors and remaining window budget, flagging insufficient coverage.",
+   "objection": "The audit only proves what the summary omitted from the re-summarized text; it cannot know whether the original agent's own tool dropped something else, and every size is a floor, not an exact count.",
+   "history_quote": {
+    "unit_id": "h/S/RESULTS-2026-12-11.md:25",
+    "source": "history-CF1",
+    "quote": "**Summary loss (B).** The summary keeps salient decisions and loses exact",
+    "offset": 2
+   },
+   "world1_quote": {
+    "unit_id": "3300.797",
+    "source": "smith",
+    "quote": "At home, and while they remained in the shape of coin, those heavy pieces were of no more value than the light",
+    "offset": 647
+   },
+   "world2_quote": {
+    "unit_id": "100.6558",
+    "source": "shakespeare",
+    "quote": "O damn’d paper, Black as the ink that’s on thee! Senseless bauble, Art thou a fedary for this act, and look’st So virgin-like without?",
+    "offset": 89
+   },
+   "objection_quote": {
+    "unit_id": "h/S/src/cft/tokens.py:2",
+    "source": "history-CF1",
+    "quote": "SubQ's tokenizer is not public, so we never claim exact token counts.",
+    "offset": 0
+   }
+  },
+  {
+   "connection": "Each judges without an outside oracle: the corn dealer's private interest serves the public, the speaker reads his own change only through his glass, and CFT can compare its own arms.",
+   "decision": "Add a blind differential: choose turns that survive only in the summarized region, derive a question answered by them, reject it with validate_no_leak, then compare the full-history and compaction arms and report the turn ids where they disagree.",
+   "objection": "The full-history arm must pass every repeat before any comparison, and the summary arm can answer from the verbatim recent window, so a disagreement may indict the wrong turns.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:44",
+    "source": "history-CF1",
+    "quote": "One question at a time, and you must know the right answer.",
+    "offset": 2
+   },
+   "world1_quote": {
+    "unit_id": "3300.1286",
+    "source": "smith",
+    "quote": "Without intending the interest of the people, he is necessarily led, by a regard to his own interest",
+    "offset": 1875
+   },
+   "world2_quote": {
+    "unit_id": "100.124",
+    "source": "shakespeare",
+    "quote": "But when my glass shows me my self indeed beated and chopt with tanned antiquity, Mine own self-love quite contrary I read: Self, so self-loving were iniquity.",
+    "offset": 323
+   },
+   "objection_quote": {
+    "unit_id": "h/S/docs/locate.md:7",
+    "source": "history-CF1",
+    "quote": "The full history must answer correctly on every repeat.",
+    "offset": 13
+   }
+  }
+ ],
+ "returned": 2,
+ "reasons": {},
+ "operational_failure": "some calls failed after a retry; the run continued",
+ "constraints": {
+  "CF1-c1": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "CF1-c2": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "CF1-c3": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "CF1-c4": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  }
+ },
+ "wall_seconds": 591.1
+}

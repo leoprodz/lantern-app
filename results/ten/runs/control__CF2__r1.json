@@ -1,0 +1,125 @@
+{
+ "arm": "control",
+ "case": "CF2",
+ "repeat": 1,
+ "world_order": [
+  "shakespeare",
+  "smith"
+ ],
+ "model": "subq-savant-1.4",
+ "history_sha256": "62bfaba6c3c263163367ce8d1c471307a49c4481cb4958079dcd43fdbbb52ca0",
+ "calls": [
+  {
+   "stage": "control-CF2-r1",
+   "attempts": [
+    {
+     "ok": false,
+     "seconds": 242.3,
+     "error": "subq-savant-1.4: request failed after 1 tries: The read operation timed out",
+     "rate_limited": false
+    },
+    {
+     "ok": true,
+     "seconds": 172.0,
+     "prompt_tokens": 114323,
+     "completion_tokens": 9884,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 114323,
+   "completion_tokens": 9884,
+   "seconds": 414.3,
+   "rate_limited": 0
+  }
+ ],
+ "reply": "{\"cards\":[{\"connection\":\"All three turn on a tally or stamp that certifies more than it checks: an n/n that hides a refusal, a tongue that approves as easily as it condemns, and a coin stamp that vouches for fineness but not weight.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:13\",\"quote\":\"the tool printed 2/2 for both. Reading the answers by hand, one is solid and the other passed 1 of 2\"},\"world1_quote\":{\"unit_id\":\"100.21121\",\"quote\":\"one and the self-same tongue Either of condemnation or approof\"},\"world2_quote\":{\"unit_id\":\"3300.59\",\"quote\":\"being struck only upon one side of the piece, and not covering the whole surface, ascertains the fineness, but not the weight of the metal\"},\"decision\":\"In the fix replay, stop counting a refusal as a pass: require the expected answer to appear in the reply, classify could not tell as a failure, and print each raw answer beside the n/n tally so a false pass is visible.\",\"objection\":\"A stricter matcher will also fail genuine paraphrases, and with only 2 repeats one strict miss can read as 0/2 when the model knew the answer.\",\"objection_quote\":{\"unit_id\":\"h/S/README.md:55\",\"quote\":\"Samples are small (2 or 3 repeats) and the model is not deterministic. Treat each cell as an observation.\"}},{\"connection\":\"All three are about a true statement scored as nothing because it arrives in the wrong tongue or standard, so the check measures form rather than meaning.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:14\",\"quote\":\"the matcher is English only (it missed one correct answer written in Spanish)\"},\"world1_quote\":{\"unit_id\":\"100.9146\",\"quote\":\"My wife can speak no English, I no Welsh.\"},\"world2_quote\":{\"unit_id\":\"3300.1169\",\"quote\":\"containing, according to the standard of the French mint, an equal number of ounces of pure silver, exchange is said to be at par between England and France\"},\"decision\":\"Add a second, language-aware score for the fix replay: when the English matcher fails, ask a judge whether the expected fact is stated in any language, keep both verdicts in audit.json, and print them side by side.\",\"objection\":\"A judge reading for meaning can be talked into accepting a fluent near miss, and the model that answered is doing the judging.\",\"objection_quote\":{\"unit_id\":\"100.11544\",\"quote\":\"thy speaking of my tongue, and I thine, most truly-falsely, must needs be granted to be much at one\"}}]}",
+ "request_sha256": "6dbc5dd23240c63cc9827007a29d711ed25bc993527d6618b6ba39ced7944d29",
+ "operational_failure": null,
+ "cards": [
+  {
+   "connection": "All three turn on a tally or stamp that certifies more than it checks: an n/n that hides a refusal, a tongue that approves as easily as it condemns, and a coin stamp that vouches for fineness but not weight.",
+   "decision": "In the fix replay, stop counting a refusal as a pass: require the expected answer to appear in the reply, classify could not tell as a failure, and print each raw answer beside the n/n tally so a false pass is visible.",
+   "objection": "A stricter matcher will also fail genuine paraphrases, and with only 2 repeats one strict miss can read as 0/2 when the model knew the answer.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:13",
+    "source": "history-CF2",
+    "quote": "the tool printed 2/2 for both. Reading the answers by hand, one is solid and the other passed 1 of 2",
+    "offset": 428
+   },
+   "world1_quote": {
+    "unit_id": "100.21121",
+    "source": "shakespeare",
+    "quote": "one and the self-same tongue Either of condemnation or approof",
+    "offset": 113
+   },
+   "world2_quote": {
+    "unit_id": "3300.59",
+    "source": "smith",
+    "quote": "being struck only upon one side of the piece, and not covering the whole surface, ascertains the fineness, but not the weight of the metal",
+    "offset": 411
+   },
+   "objection_quote": {
+    "unit_id": "h/S/README.md:55",
+    "source": "history-CF2",
+    "quote": "Samples are small (2 or 3 repeats) and the model is not deterministic. Treat each cell as an observation.",
+    "offset": 701
+   }
+  },
+  {
+   "connection": "All three are about a true statement scored as nothing because it arrives in the wrong tongue or standard, so the check measures form rather than meaning.",
+   "decision": "Add a second, language-aware score for the fix replay: when the English matcher fails, ask a judge whether the expected fact is stated in any language, keep both verdicts in audit.json, and print them side by side.",
+   "objection": "A judge reading for meaning can be talked into accepting a fluent near miss, and the model that answered is doing the judging.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:14",
+    "source": "history-CF2",
+    "quote": "the matcher is English only (it missed one correct answer written in Spanish)",
+    "offset": 202
+   },
+   "world1_quote": {
+    "unit_id": "100.9146",
+    "source": "shakespeare",
+    "quote": "My wife can speak no English, I no Welsh.",
+    "offset": 51
+   },
+   "world2_quote": {
+    "unit_id": "3300.1169",
+    "source": "smith",
+    "quote": "containing, according to the standard of the French mint, an equal number of ounces of pure silver, exchange is said to be at par between England and France",
+    "offset": 203
+   },
+   "objection_quote": {
+    "unit_id": "100.11544",
+    "source": "shakespeare",
+    "quote": "thy speaking of my tongue, and I thine, most truly-falsely, must needs be granted to be much at one",
+    "offset": 43
+   }
+  }
+ ],
+ "returned": 2,
+ "reasons": {},
+ "constraints": {
+  "CF2-c1": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "CF2-c2": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "CF2-c3": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "CF2-c4": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  }
+ },
+ "wall_seconds": 427.6
+}

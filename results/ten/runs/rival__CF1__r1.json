@@ -1,0 +1,818 @@
+{
+ "arm": "rival",
+ "case": "CF1",
+ "repeat": 1,
+ "world_order": [
+  "shakespeare",
+  "smith"
+ ],
+ "model": "subq-savant-1.4",
+ "history_sha256": "9c84b3eadd8a21585f7197392e53fd3b49d61dc6fb8574ff848d546c94c0599d",
+ "calls": [
+  {
+   "stage": "hist-index-0",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 97.8,
+     "prompt_tokens": 46904,
+     "completion_tokens": 5493,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 46904,
+   "completion_tokens": 5493,
+   "seconds": 97.8,
+   "rate_limited": 0
+  },
+  {
+   "stage": "hist-index-1",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 24.2,
+     "prompt_tokens": 20914,
+     "completion_tokens": 3791,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 20914,
+   "completion_tokens": 3791,
+   "seconds": 24.2,
+   "rate_limited": 0
+  },
+  {
+   "stage": "hist-merge",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 23.9,
+     "prompt_tokens": 948,
+     "completion_tokens": 2064,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 948,
+   "completion_tokens": 2064,
+   "seconds": 23.9,
+   "rate_limited": 0
+  },
+  {
+   "stage": "plan",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 7.9,
+     "prompt_tokens": 6107,
+     "completion_tokens": 409,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 6107,
+   "completion_tokens": 409,
+   "seconds": 7.9,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-0",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 15.3,
+     "prompt_tokens": 13423,
+     "completion_tokens": 2046,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 13423,
+   "completion_tokens": 2046,
+   "seconds": 15.3,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-1",
+   "attempts": [
+    {
+     "ok": false,
+     "seconds": 72.7,
+     "prompt_tokens": 48369,
+     "completion_tokens": 4000,
+     "finish": "length",
+     "error": "empty reply"
+    },
+    {
+     "ok": true,
+     "seconds": 67.1,
+     "prompt_tokens": 48369,
+     "completion_tokens": 3883,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 48369,
+   "completion_tokens": 7883,
+   "seconds": 139.8,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-2",
+   "attempts": [
+    {
+     "ok": false,
+     "seconds": 84.3,
+     "prompt_tokens": 48014,
+     "completion_tokens": 4000,
+     "finish": "length",
+     "error": "empty reply"
+    },
+    {
+     "ok": false,
+     "seconds": 90.4,
+     "prompt_tokens": 48014,
+     "completion_tokens": 4000,
+     "finish": "length",
+     "error": "empty reply"
+    }
+   ],
+   "ok": false,
+   "prompt_tokens": 48014,
+   "completion_tokens": 8000,
+   "seconds": 174.7,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-3",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 56.3,
+     "prompt_tokens": 41951,
+     "completion_tokens": 3080,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 41951,
+   "completion_tokens": 3080,
+   "seconds": 56.3,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-4",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 24.4,
+     "prompt_tokens": 37282,
+     "completion_tokens": 1431,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 37282,
+   "completion_tokens": 1431,
+   "seconds": 24.4,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-5",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 21.5,
+     "prompt_tokens": 7535,
+     "completion_tokens": 1366,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 7535,
+   "completion_tokens": 1366,
+   "seconds": 21.5,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-6",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 41.0,
+     "prompt_tokens": 31686,
+     "completion_tokens": 2784,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 31686,
+   "completion_tokens": 2784,
+   "seconds": 41.0,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-7",
+   "attempts": [
+    {
+     "ok": false,
+     "seconds": 2.3,
+     "error": "subq-savant-1.4: request failed after 1 tries: HTTP 429: {\"error\":{\"message\":\"Input tokens per minute limit exceeded for model 'subq-savant-1.4': the limit is 5,000,000 input tokens per minute. See ht",
+     "rate_limited": true
+    },
+    {
+     "ok": true,
+     "seconds": 28.3,
+     "prompt_tokens": 36822,
+     "completion_tokens": 1307,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 36822,
+   "completion_tokens": 1307,
+   "seconds": 30.7,
+   "rate_limited": 1
+  },
+  {
+   "stage": "synth",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 44.2,
+     "prompt_tokens": 44685,
+     "completion_tokens": 7170,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 44685,
+   "completion_tokens": 7170,
+   "seconds": 44.2,
+   "rate_limited": 0
+  }
+ ],
+ "reply": "{\"cards\":[{\"connection\":\"All three treat the unknown as something a control must expose rather than a reason to stop: the CFT full-history control, Lafew's unknown fear, and Smith's unknown principle of preservation.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:21\",\"quote\":\"Savant is the control that leaves nothing out.\"},\"world1_quote\":{\"unit_id\":\"100.595\",\"quote\":\"when we should submit ourselves to an unknown fear\"},\"world2_quote\":{\"unit_id\":\"3300.1683\",\"quote\":\"the healthful state of the human body, it would seem, contains in itself some unknown principle of preservation,\"},\"decision\":\"Add a no-oracle audit mode: diff summary and full transcript by turn id, generate aggregation probes only for dropped spans, validate no leak, run repeats, and report each span as kept, dropped, or unresolved.\",\"objection\":\"Generated probes can fail for reasoning, not summary loss; the audit must mark them inconclusive whenever the full-history arm misses a repeat.\",\"objection_quote\":{\"unit_id\":\"h/S/RESULTS.md:5\",\"quote\":\"If A does not pass every repeat the probe measures reasoning, not memory.\"}},{\"connection\":\"All three treat emptiness as a distinct condition with hidden contents: the CFT EMPTY outcome, the empty casket in Cymbeline, and Smith's coffers that empty faster than they fill.\",\"history_quote\":{\"unit_id\":\"h/S/scripts/run_experiment.py:15\",\"quote\":\"One line per probe and arm: passes over repeats, and how many were empty.\"},\"world1_quote\":{\"unit_id\":\"100.16079\",\"quote\":\"They found him dead and cast into the streets, An empty casket, where the jewel of life By some damn’d hand was robb’d and ta’en away.\"},\"world2_quote\":{\"unit_id\":\"3300.792\",\"quote\":\"The coffers of such a company, too, though they ought to be filled much fuller, yet must empty themselves much faster\"},\"decision\":\"In the no-oracle audit, preserve EMPTY as its own outcome: blank or budget-cut answers are reported with max_tokens and retried, never counted as dropped spans; only non-empty wrong answers become summary-loss evidence.\",\"objection\":\"A cut-off answer may hide a real summary drop; excluding it from loss evidence can under-report what compaction discarded.\",\"objection_quote\":{\"unit_id\":\"h/S/RESULTS.md:5\",\"quote\":\"A short arm that is cut off by the output budget is inconclusive, not a failure.\"}}]}",
+ "queries": [
+  "how to detect what a summary dropped",
+  "questions when the right answer is unknown",
+  "full history as control for memory evidence",
+  "locate load bearing segments without a known answer",
+  "pin and prove repair for compaction loss",
+  "uncertainty about compacted context in agent sessions",
+  "evidence of lost context when answers are empty",
+  "delta debugging to find missing context"
+ ],
+ "notes": [
+  {
+   "query": 0,
+   "kind": "constraint",
+   "text": "Both entry points require a known answer: diagnose and locate refuse to run without --expect or --expect-regex, and the README says one question at a time and you must know the right answer.",
+   "unit_ids": [
+    "h/S/src/cft/diagnose.py:27",
+    "h/S/src/cft/locate.py:43",
+    "h/S/README.md:44"
+   ]
+  },
+  {
+   "query": 0,
+   "kind": "connection",
+   "text": "The full-history arm is the nothing-left-out control. When it answers, its answer can serve as the oracle for a question generated from the session, even if the engineer never knew it.",
+   "unit_ids": [
+    "h/S/README.md:21",
+    "h/S/src/cft/arms.py:8"
+   ]
+  },
+  {
+   "query": 0,
+   "kind": "connection",
+   "text": "The real Claude Code session was already compacted by its own tool, 373,091 to 14,167 tokens, but its four questions carried hand-written ground truth, so the no-known-answer case was never exercised.",
+   "unit_ids": [
+    "h/S/README.md:26",
+    "h/S/README.md:27"
+   ]
+  },
+  {
+   "query": 0,
+   "kind": "contradiction",
+   "text": "A summary keeps the salient and loses the distributed, so auto-generated probes aimed at salient facts would systematically miss what compaction drops; probes must be aggregation-style, summing scattered evidence.",
+   "unit_ids": [
+    "h/S/RESULTS-2026-12-11.md:23"
+   ]
+  },
+  {
+   "query": 0,
+   "kind": "connection",
+   "text": "On the real session the summary passed count questions while search failed, and locate's pin list was 41 turns. SPREAD warns there may be no small pin list, so pinning cannot always repair a drop.",
+   "unit_ids": [
+    "h/S/README.md:28",
+    "h/S/docs/locate.md:10"
+   ]
+  },
+  {
+   "query": 0,
+   "kind": "constraint",
+   "text": "Repeats are 2 or 3 and the model is non-deterministic, so a summary-versus-full-history answer mismatch only counts as evidence of a drop after repeats; each cell is an observation, not a rate.",
+   "unit_ids": [
+    "h/S/RESULTS.md:25"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "connection",
+   "text": "README frames CFT as measuring which of three causes explains a break, but the open case has no expected answer; CFT must first manufacture a question or audit the summary directly.",
+   "unit_ids": [
+    "h/S/README.md:8",
+    "h/S/README.md:10"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "constraint",
+   "text": "diagnose and locate are oracle-bound: matches needs an expected value or regex, and locate's gate requires the full history to answer correctly. Without an oracle they cannot classify lost vs model.",
+   "unit_ids": [
+    "h/S/src/cft/diagnose.py:18",
+    "h/S/src/cft/locate.py:19",
+    "h/S/docs/locate.md:3"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "contradiction",
+   "text": "NO SINGLE PIECE assumes a valid gate; with no known answer it would conflate repeated evidence, a history-independent answer, and an unanswerable question.",
+   "unit_ids": [
+    "h/S/src/cft/locate.py:39",
+    "h/S/src/cft/locate.py:40",
+    "h/S/src/cft/locate.py:19"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "connection",
+   "text": "CFT already cross-checks by turn-id set arithmetic; extend that to summary coverage. Any auto-generated probes need span and no-leak validation.",
+   "unit_ids": [
+    "h/S/README.md:16",
+    "h/S/docs/locate.md:4",
+    "h/S/src/cft/probe.py:13",
+    "h/S/scripts/build_seed_scenario.py:4"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "constraint",
+   "text": "Known summary failures are lost exact numbers, low-salience details, and constraint amnesia after a late contradiction; a blind audit must check those, not only salient decisions.",
+   "unit_ids": [
+    "h/S/RESULTS-2026-12-11.md:25"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "connection",
+   "text": "World 1 stages questions that are not answered, and World 2 names an “unknown principle of preservation”; the design should treat unknown answers as a state to audit, not a blocker.",
+   "unit_ids": [
+    "100.595",
+    "3300.1683"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "constraint",
+   "text": "locate currently refuses to run without --expect or --expect-regex, so a question-free mode needs a new oracle or an explicit mode flag.",
+   "unit_ids": [
+    "h/S/src/cft/locate.py:44"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "connection",
+   "text": "Ablation search already defines load-bearing by removing segments and checking whether the expected answer still passes; without an expectation, pass is undefined.",
+   "unit_ids": [
+    "h/S/src/cft/locate.py:20"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "constraint",
+   "text": "Failed ablations are repeated; non-reproducible failures are recorded as unstable, not load-bearing, so any no-answer signal must tolerate model nondeterminism.",
+   "unit_ids": [
+    "h/S/src/cft/locate.py:22",
+    "h/S/tests/test_locate.py:12"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "connection",
+   "text": "resolve can keep a block whole when no child is load-bearing alone, so a no-answer mode should report unresolved ranges instead of forcing pins.",
+   "unit_ids": [
+    "h/S/src/cft/locate.py:24"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "connection",
+   "text": "Policy comparison is pure set arithmetic over pins and retrieval or recent-packing selection; once pins exist it audits compaction without asking a model.",
+   "unit_ids": [
+    "h/S/src/cft/locate.py:31"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "constraint",
+   "text": "locate stops before each batch unless Savant is free; runs take minutes and resume from calls.jsonl, so a self-generated-question mode must budget calls and stay resumable.",
+   "unit_ids": [
+    "h/S/README.md:37",
+    "h/S/docs/locate.md:5"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "constraint",
+   "text": "README fixes the pin budget at three turns; any compaction-loss repair must respect that cap rather than silently pinning more.",
+   "unit_ids": [
+    "h/S/README.md:14"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "connection",
+   "text": "Pinned turns are removed from the pool and their text is subtracted from the window, so pins sit outside both retrieval and compaction and consume budget.",
+   "unit_ids": [
+    "h/S/src/cft/locate.py:29"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "contradiction",
+   "text": "One test expects exhausted compaction to remain PINPOINT with turn 11 covered; another expects too-small retrieval budget to skip repair and omit policies. Repair cannot be assumed when budget is insufficient.",
+   "unit_ids": [
+    "h/S/tests/test_locate.py:13",
+    "h/S/tests/test_locate.py:18"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "constraint",
+   "text": "Repair runs separately per policy and exceptions are captured into policy errors, so a compaction-repair failure must degrade gracefully without aborting the whole diagnosis.",
+   "unit_ids": [
+    "h/S/src/cft/locate.py:36"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "connection",
+   "text": "The compaction summarizer is one shared prompt used by the experiment runner and diagnose; any repair for summary loss must target that same path.",
+   "unit_ids": [
+    "h/S/src/cft/summary.py:1"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "connection",
+   "text": "World 1 frames pinning to the heart as preventing further loss, while World 2 warns abrupt withdrawal causes great loss; together they support staged, bounded repair.",
+   "unit_ids": [
+    "100.40240",
+    "3300.1519"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "connection",
+   "text": "RESULTS marks a lost-context cell only when arm A passes every repeat, so known-answer probes miss compaction losses the engineer cannot specify.",
+   "unit_ids": [
+    "h/S/RESULTS.md:8"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "contradiction",
+   "text": "The open problem says the engineer does not know what the summary dropped, while CFT's locate test assumes the needed turn ids are known and pinned.",
+   "unit_ids": [
+    "h/S/tests/test_locate.py:5"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "constraint",
+   "text": "make_results counts planted notes offline through a fixed regex; a compaction feature cannot depend on pre-planted notes or known truth.",
+   "unit_ids": [
+    "h/S/scripts/make_results.py:22"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "connection",
+   "text": "Smith's coin analogy: a worn measure creates uncertainty because actual content diverges from its standard; a compacted summary likewise needs calibration to what it actually retained.",
+   "unit_ids": [
+    "3300.113"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "connection",
+   "text": "Antipholus's “sure uncertainty” captures the agent's position: it may know something was lost without knowing what, so CFT should report uncertainty rather than a pass/fail verdict.",
+   "unit_ids": [
+    "100.4126"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "constraint",
+   "text": "Smith argues uncertainty is a grievance even in light taxation; CFT output should state clear bounds on what survived, not an arbitrary estimate.",
+   "unit_ids": [
+    "3300.2172"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "connection",
+   "text": "Empty is a distinct outcome from wrong: tests classify blank or length-cut replies as EMPTY, and the results header labels it 'empty: output budget'.",
+   "unit_ids": [
+    "h/S/tests/test_evaluate.py:10",
+    "h/S/scripts/run_experiment.py:15",
+    "h/S/tests/test_runner.py:9"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "contradiction",
+   "text": "The p6-p10 aggregate shows empty=0 everywhere, but p10-A records a budget/error failure and tests expect EMPTY outcomes; the empty column alone hides loss modes.",
+   "unit_ids": [
+    "h/S/RESULTS.md:12",
+    "h/S/results/final/p10-A/RESULTS.md:1",
+    "h/S/tests/test_runner.py:9"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "connection",
+   "text": "Lost context is not only empty output: C@64K on p8/p9 returns confident wrong numbers (6845 vs 11914; 4 vs 18) with empty=0.",
+   "unit_ids": [
+    "h/S/results/final/p8-BC64/RESULTS.md:1",
+    "h/S/results/final/p9-BC64/RESULTS.md:1",
+    "h/S/RESULTS.md:12"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "constraint",
+   "text": "Any CFT offer must preserve empty as its own outcome and pass/record max_tokens; tests assert outcome sequences and that 'empty: output budget' appears in RESULTS.",
+   "unit_ids": [
+    "h/S/tests/test_diagnose.py:23",
+    "h/S/tests/test_runner.py:8",
+    "h/S/tests/test_runner.py:9"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "connection",
+   "text": "Smith's lost time between tasks and rapidly emptying bank coffers parallel a compacted session: context drains between steps, so loss may be invisible in any single answer.",
+   "unit_ids": [
+    "3300.29",
+    "3300.792"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "connection",
+   "text": "Shakespeare's repeated 'lost'/'empty' language (lost name, all is lost, empty casket) frames compaction loss as absent content that must be inferred, not directly seen.",
+   "unit_ids": [
+    "100.18464",
+    "100.2616",
+    "100.16079"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "constraint",
+   "text": "evaluate() already separates missing must_contain facts from forbidden ones; delta debugging can reuse that failure signal instead of adding a new scoring path.",
+   "unit_ids": [
+    "h/S/src/cft/evaluate.py:15",
+    "h/S/tests/test_evaluate.py:8"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "contradiction",
+   "text": "The premise assumes the engineer knows the answer, yet parse_judge needs a crafted probe and a YES/NO judge; with no known answer, CFT must derive probes from the transcript/summary difference itself.",
+   "unit_ids": [
+    "h/S/src/cft/evaluate.py:12",
+    "h/S/tests/test_evaluate.py:4"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "connection",
+   "text": "Delta debugging needs a reproducible pass/fail predicate. A workable one is disagreement between the agent's answer under full context and under the compacted summary, minimized over candidate dropped spans.",
+   "unit_ids": [
+    "h/S/src/cft/evaluate.py:15"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "connection",
+   "text": "must_not_contain covers the other direction: a summary may add wrong facts, not only drop right ones, so the report should list both missing and forbidden deltas.",
+   "unit_ids": [
+    "h/S/src/cft/evaluate.py:15",
+    "h/S/tests/test_evaluate.py:8"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "connection",
+   "text": "Both corpora are search spaces with a buried target: Polonius trusts circumstance to find hidden truth, Smith has everyone seeking advantageous employment; delta debugging similarly narrows a long transcript to the minimal missing unit.",
+   "unit_ids": [
+    "100.7561",
+    "3300.1114"
+   ]
+  }
+ ],
+ "map": {
+  "chronology": [
+   "Commit c47b11e adds the Context Fidelity Test project: README, results write-ups, locate docs and example runs, scenarios, scripts, and the cft source package.",
+   "README frames the question as forgetting versus never knowing, uses the full history as control, and describes diagnose, locate (delta debugging), retriever cross-check, and pin-and-prove repair.",
+   "RESULTS.md gives the final table with a validity rule (A must pass every repeat), notes p10 fails even in full view, explains why random-value repo-001r exists, and lists limits and corrections.",
+   "locate.md documents PINPOINT versus SPREAD and its limits; example runs show one pinned turn versus five of eight segments load-bearing.",
+   "Scripts regenerate results and arm outputs; src/cft implements api, arms, diagnose, locate, and evaluate.",
+   "The implementation spans diagnose, evaluate, locate, probe, scenario, summary, tokens, and tests.",
+   "diagnose checks history size and reports empty answers; evaluate separates pass, fail, and empty, matching numbers with separators ignored.",
+   "locate implements gate, breadth-first ablation, delta-debugging resolution, pin cross-check, and repair for retrieval or compaction.",
+   "probe defines evidence spans and leak validation; scenario and tokens provide models and conservative accounting; summary shares one compaction prompt and raises on empty summaries.",
+   "Tests cover retries, budgets, pinpoint, spread, unstable failures, resume, CLI guard, and deterministic random variants."
+  ],
+  "constraints": [
+   {
+    "unit_id": "h/S/RESULTS.md:5",
+    "quote": "A probe is evidence of lost context only if arm A (the full history) passes all of its repeats"
+   },
+   {
+    "unit_id": "h/S/RESULTS.md:5",
+    "quote": "If A does not pass every repeat the probe measures reasoning, not memory."
+   },
+   {
+    "unit_id": "h/S/README.md:44",
+    "quote": "One question at a time, and you must know the right answer."
+   },
+   {
+    "unit_id": "h/S/README.md:35",
+    "quote": "The tool itself uses only the standard library; `pytest` and `ruff` are for the checks."
+   },
+   {
+    "unit_id": "h/S/README.md:37",
+    "quote": "`locate` and the examples stop before every batch unless the public SubQ pricing page lists Savant text input as free."
+   },
+   {
+    "unit_id": "h/S/docs/locate.md:3",
+    "quote": "This only works with a model that can hold the whole history in one request."
+   },
+   {
+    "unit_id": "h/S/NOTICE:2",
+    "quote": "The FastAPI text inside those files keeps its original MIT license."
+   },
+   {
+    "unit_id": "h/S/Makefile:10",
+    "quote": "Regenerate RESULTS.md from results/**/results.json (no hand-typed numbers)."
+   },
+   {
+    "unit_id": "h/S/src/cft/locate.py:6",
+    "quote": "CLIENT_TIMEOUT = 420 # seconds; one retry on a timeout"
+   },
+   {
+    "unit_id": "h/S/src/cft/locate.py:6",
+    "quote": "PINS_MAX_SHARE = 0.5 # pins may use at most this share of the window"
+   },
+   {
+    "unit_id": "h/S/src/cft/locate.py:6",
+    "quote": "SPREAD_ABOVE = 0.5 # more than half of the segments load-bearing means SPREAD"
+   },
+   {
+    "unit_id": "h/S/src/cft/diagnose.py:28",
+    "quote": "It cannot be replayed in one request."
+   },
+   {
+    "unit_id": "h/S/src/cft/probe.py:12",
+    "quote": "The question must not contain its own answer."
+   },
+   {
+    "unit_id": "h/S/src/cft/summary.py:5",
+    "quote": "`max_tokens` is the output budget, reasoning included."
+   },
+   {
+    "unit_id": "h/S/src/cft/tokens.py:2",
+    "quote": "`token_floor` is a lower bound any BPE-style tokenizer must exceed"
+   },
+   {
+    "unit_id": "h/S/src/cft/locate.py:44",
+    "quote": "--segments must be >= 2, --repeats and --max-calls >= 1"
+   }
+  ],
+  "open_threads": [
+   "p10 fails even in full view, so it cannot serve as memory evidence under the rule that arm A must pass every repeat.",
+   "locate is limited to models that can hold the whole history in one request.",
+   "PINPOINT versus SPREAD classification depends on the half-of-segments threshold, and pins are capped at half the window.",
+   "locate and examples remain gated on the public SubQ pricing page listing Savant text input as free.",
+   "Timeout retry, max-call limits, segment minimums, and output budgets constrain runs.",
+   "Repair paths for retrieval versus compaction need verification.",
+   "RESULTS.md must be regenerated from results JSON rather than edited by hand."
+  ]
+ },
+ "cards": [
+  {
+   "connection": "All three treat the unknown as something a control must expose rather than a reason to stop: the CFT full-history control, Lafew's unknown fear, and Smith's unknown principle of preservation.",
+   "decision": "Add a no-oracle audit mode: diff summary and full transcript by turn id, generate aggregation probes only for dropped spans, validate no leak, run repeats, and report each span as kept, dropped, or unresolved.",
+   "objection": "Generated probes can fail for reasoning, not summary loss; the audit must mark them inconclusive whenever the full-history arm misses a repeat.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:21",
+    "source": "history-CF1",
+    "quote": "Savant is the control that leaves nothing out.",
+    "offset": 4
+   },
+   "world1_quote": {
+    "unit_id": "100.595",
+    "source": "shakespeare",
+    "quote": "when we should submit ourselves to an unknown fear",
+    "offset": 225
+   },
+   "world2_quote": {
+    "unit_id": "3300.1683",
+    "source": "smith",
+    "quote": "the healthful state of the human body, it would seem, contains in itself some unknown principle of preservation,",
+    "offset": 587
+   },
+   "objection_quote": {
+    "unit_id": "h/S/RESULTS.md:5",
+    "source": "history-CF1",
+    "quote": "If A does not pass every repeat the probe measures reasoning, not memory.",
+    "offset": 225
+   }
+  },
+  {
+   "connection": "All three treat emptiness as a distinct condition with hidden contents: the CFT EMPTY outcome, the empty casket in Cymbeline, and Smith's coffers that empty faster than they fill.",
+   "decision": "In the no-oracle audit, preserve EMPTY as its own outcome: blank or budget-cut answers are reported with max_tokens and retried, never counted as dropped spans; only non-empty wrong answers become summary-loss evidence.",
+   "objection": "A cut-off answer may hide a real summary drop; excluding it from loss evidence can under-report what compaction discarded.",
+   "history_quote": {
+    "unit_id": "h/S/scripts/run_experiment.py:15",
+    "source": "history-CF1",
+    "quote": "One line per probe and arm: passes over repeats, and how many were empty.",
+    "offset": 52
+   },
+   "world1_quote": {
+    "unit_id": "100.16079",
+    "source": "shakespeare",
+    "quote": "They found him dead and cast into the streets, An empty casket, where the jewel of life By some damn’d hand was robb’d and ta’en away.",
+    "offset": 9
+   },
+   "world2_quote": {
+    "unit_id": "3300.792",
+    "source": "smith",
+    "quote": "The coffers of such a company, too, though they ought to be filled much fuller, yet must empty themselves much faster",
+    "offset": 0
+   },
+   "objection_quote": {
+    "unit_id": "h/S/RESULTS.md:5",
+    "source": "history-CF1",
+    "quote": "A short arm that is cut off by the output budget is inconclusive, not a failure.",
+    "offset": 144
+   }
+  }
+ ],
+ "returned": 2,
+ "reasons": {},
+ "operational_failure": "some calls failed after a retry; the run continued",
+ "constraints": {
+  "CF1-c1": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "CF1-c2": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "CF1-c3": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "CF1-c4": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  }
+ },
+ "wall_seconds": 730.3
+}

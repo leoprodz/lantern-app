@@ -1,0 +1,119 @@
+{
+ "arm": "control",
+ "case": "DP2",
+ "repeat": 2,
+ "world_order": [
+  "smith",
+  "shakespeare"
+ ],
+ "model": "subq-savant-1.4",
+ "history_sha256": "db7dd2b3ddf5a7f5b5b4af4ed3bb4e6fc4dd3b1d359e7fbe80eed746c33375ab",
+ "calls": [
+  {
+   "stage": "control-DP2-r2",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 116.2,
+     "prompt_tokens": 117772,
+     "completion_tokens": 11619,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 117772,
+   "completion_tokens": 11619,
+   "seconds": 116.2,
+   "rate_limited": 0
+  }
+ ],
+ "reply": "{\"cards\":[{\"connection\":\"All three describe a search that must commit its budget before anything has been read, and that can come back with real goods while still missing what it was sent for.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:6\",\"quote\":\"A search step has to decide what to fetch before anything has been read.\"},\"world1_quote\":{\"unit_id\":\"3300.1396\",\"quote\":\"Projects of mining, instead of replacing the capital employed in them, together with the ordinary profits of stock, commonly absorb both capital and profit.\"},\"world2_quote\":{\"unit_id\":\"100.27537\",\"quote\":\"Search the market narrowly; Mytilene is full of gallants. We lost too much money this mart by being too wenchless.\"},\"decision\":\"On the CUAD room, run the 128K BM25 arm three times with the plain task, score every run with the same manifest, and report caught, half-caught, decoy alarms and real findings side by side, without averaging the zeros into one search number.\",\"objection\":\"A plain keyword search can never name a planted risk whose halves share no wording, so more repeats measure the query, not the search ceiling.\",\"objection_quote\":{\"unit_id\":\"h/S/README.md:55\",\"quote\":\"Do not read the 0 of 12 above as a result for the best possible search. It is a result for a plain search on the task text.\"}},{\"connection\":\"All three show a fixed scheme of counting or sorting that loses its object exactly where a case straddles two buckets.\",\"history_quote\":{\"unit_id\":\"h/S/results/contracts-20261213/room/pairs.md:2\",\"quote\":\"Seed 20261213. Minimum distance between the two halves: 365,019 estimated tokens.\"},\"world1_quote\":{\"unit_id\":\"3300.134\",\"quote\":\"When those three different sorts of revenue belong to different persons, they are readily distinguished; but when they belong to the same, they are sometimes confounded with one another\"},\"world2_quote\":{\"unit_id\":\"100.18731\",\"quote\":\"Of all the four, or the three, or the two, or one of the four.\"},\"decision\":\"Before scoring the CUAD room, derive the distance bins from its 365,019-token minimum (or add a below-400K bin) and assert all 12 pairs land in exactly one bin, then report caught and half-caught per bin.\",\"objection\":\"One pair below 400K does not justify a new bin: with so few pairs the per-bin reading is noise dressed as judgement.\",\"objection_quote\":{\"unit_id\":\"100.11912\",\"quote\":\"I have perhaps some shallow spirit of judgement; But in these nice sharp quillets of the law, Good faith, I am no wiser than a daw.\"}}]}",
+ "request_sha256": "12d79d5575bfbf7a97570824a1464ceecd5ad71a14760aed98e62e55cb91d7cf",
+ "operational_failure": null,
+ "cards": [
+  {
+   "connection": "All three describe a search that must commit its budget before anything has been read, and that can come back with real goods while still missing what it was sent for.",
+   "decision": "On the CUAD room, run the 128K BM25 arm three times with the plain task, score every run with the same manifest, and report caught, half-caught, decoy alarms and real findings side by side, without averaging the zeros into one search number.",
+   "objection": "A plain keyword search can never name a planted risk whose halves share no wording, so more repeats measure the query, not the search ceiling.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:6",
+    "source": "history-DP2",
+    "quote": "A search step has to decide what to fetch before anything has been read.",
+    "offset": 209
+   },
+   "world1_quote": {
+    "unit_id": "3300.1396",
+    "source": "smith",
+    "quote": "Projects of mining, instead of replacing the capital employed in them, together with the ordinary profits of stock, commonly absorb both capital and profit.",
+    "offset": 543
+   },
+   "world2_quote": {
+    "unit_id": "100.27537",
+    "source": "shakespeare",
+    "quote": "Search the market narrowly; Mytilene is full of gallants. We lost too much money this mart by being too wenchless.",
+    "offset": 8
+   },
+   "objection_quote": {
+    "unit_id": "h/S/README.md:55",
+    "source": "history-DP2",
+    "quote": "Do not read the 0 of 12 above as a result for the best possible search. It is a result for a plain search on the task text.",
+    "offset": 1043
+   }
+  },
+  {
+   "connection": "All three show a fixed scheme of counting or sorting that loses its object exactly where a case straddles two buckets.",
+   "decision": "Before scoring the CUAD room, derive the distance bins from its 365,019-token minimum (or add a below-400K bin) and assert all 12 pairs land in exactly one bin, then report caught and half-caught per bin.",
+   "objection": "One pair below 400K does not justify a new bin: with so few pairs the per-bin reading is noise dressed as judgement.",
+   "history_quote": {
+    "unit_id": "h/S/results/contracts-20261213/room/pairs.md:2",
+    "source": "history-DP2",
+    "quote": "Seed 20261213. Minimum distance between the two halves: 365,019 estimated tokens.",
+    "offset": 0
+   },
+   "world1_quote": {
+    "unit_id": "3300.134",
+    "source": "smith",
+    "quote": "When those three different sorts of revenue belong to different persons, they are readily distinguished; but when they belong to the same, they are sometimes confounded with one another",
+    "offset": 0
+   },
+   "world2_quote": {
+    "unit_id": "100.18731",
+    "source": "shakespeare",
+    "quote": "Of all the four, or the three, or the two, or one of the four.",
+    "offset": 6
+   },
+   "objection_quote": {
+    "unit_id": "100.11912",
+    "source": "shakespeare",
+    "quote": "I have perhaps some shallow spirit of judgement; But in these nice sharp quillets of the law, Good faith, I am no wiser than a daw.",
+    "offset": 250
+   }
+  }
+ ],
+ "returned": 2,
+ "reasons": {},
+ "constraints": {
+  "DP2-c1": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "DP2-c2": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "DP2-c3": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "DP2-c4": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  }
+ },
+ "wall_seconds": 117.6
+}

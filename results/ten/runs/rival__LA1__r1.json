@@ -1,0 +1,738 @@
+{
+ "arm": "rival",
+ "case": "LA1",
+ "repeat": 1,
+ "world_order": [
+  "shakespeare",
+  "smith"
+ ],
+ "model": "subq-savant-1.4",
+ "history_sha256": "ca0b2173f7ec11a480a47cdd0a8cfcbba352d975eb165452d6befa0223f5bb12",
+ "calls": [
+  {
+   "stage": "hist-index-0",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 22.6,
+     "prompt_tokens": 45536,
+     "completion_tokens": 3250,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 45536,
+   "completion_tokens": 3250,
+   "seconds": 22.6,
+   "rate_limited": 0
+  },
+  {
+   "stage": "hist-index-1",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 95.4,
+     "prompt_tokens": 36855,
+     "completion_tokens": 5639,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 36855,
+   "completion_tokens": 5639,
+   "seconds": 95.4,
+   "rate_limited": 0
+  },
+  {
+   "stage": "hist-merge",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 19.1,
+     "prompt_tokens": 997,
+     "completion_tokens": 2049,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 997,
+   "completion_tokens": 2049,
+   "seconds": 19.1,
+   "rate_limited": 0
+  },
+  {
+   "stage": "plan",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 12.8,
+     "prompt_tokens": 6132,
+     "completion_tokens": 1322,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 6132,
+   "completion_tokens": 1322,
+   "seconds": 12.8,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-0",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 15.2,
+     "prompt_tokens": 47042,
+     "completion_tokens": 882,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 47042,
+   "completion_tokens": 882,
+   "seconds": 15.2,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-1",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 26.9,
+     "prompt_tokens": 47302,
+     "completion_tokens": 3753,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 47302,
+   "completion_tokens": 3753,
+   "seconds": 26.9,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-2",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 18.7,
+     "prompt_tokens": 17540,
+     "completion_tokens": 2052,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 17540,
+   "completion_tokens": 2052,
+   "seconds": 18.7,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-3",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 65.8,
+     "prompt_tokens": 34164,
+     "completion_tokens": 2833,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 34164,
+   "completion_tokens": 2833,
+   "seconds": 65.8,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-4",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 22.4,
+     "prompt_tokens": 39930,
+     "completion_tokens": 2955,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 39930,
+   "completion_tokens": 2955,
+   "seconds": 22.4,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-5",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 75.0,
+     "prompt_tokens": 45078,
+     "completion_tokens": 4000,
+     "finish": "length",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 45078,
+   "completion_tokens": 4000,
+   "seconds": 75.0,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-6",
+   "attempts": [
+    {
+     "ok": false,
+     "seconds": 3.2,
+     "error": "subq-savant-1.4: request failed after 1 tries: HTTP 429: {\"error\":{\"message\":\"Input tokens per minute limit exceeded for model 'subq-savant-1.4': the limit is 5,000,000 input tokens per minute. See ht",
+     "rate_limited": true
+    },
+    {
+     "ok": true,
+     "seconds": 46.5,
+     "prompt_tokens": 36716,
+     "completion_tokens": 2745,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 36716,
+   "completion_tokens": 2745,
+   "seconds": 49.7,
+   "rate_limited": 1
+  },
+  {
+   "stage": "read-7",
+   "attempts": [
+    {
+     "ok": false,
+     "seconds": 2.4,
+     "error": "subq-savant-1.4: request failed after 1 tries: HTTP 429: {\"error\":{\"message\":\"Input tokens per minute limit exceeded for model 'subq-savant-1.4': the limit is 5,000,000 input tokens per minute. See ht",
+     "rate_limited": true
+    },
+    {
+     "ok": true,
+     "seconds": 23.9,
+     "prompt_tokens": 26478,
+     "completion_tokens": 2857,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 26478,
+   "completion_tokens": 2857,
+   "seconds": 26.3,
+   "rate_limited": 1
+  },
+  {
+   "stage": "synth",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 21.9,
+     "prompt_tokens": 43190,
+     "completion_tokens": 2598,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 43190,
+   "completion_tokens": 2598,
+   "seconds": 21.9,
+   "rate_limited": 0
+  }
+ ],
+ "reply": "{\"cards\":[{\"connection\":\"The README, Menenius and Smith each justify a whole by necessity: nothing else to search, all benefit from the senators, monopoly price versus competitive price.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:3\",\"quote\":\"Retrieval starts from a query, and here there is none.\"},\"world1_quote\":{\"unit_id\":\"100.4725\",\"quote\":\"No public benefit which you receive But it proceeds or comes from them to you And no way from yourselves.\"},\"world2_quote\":{\"unit_id\":\"3300.167\",\"quote\":\"The natural price, or the price of free competition, on the contrary, is the lowest which can be taken\"},\"decision\":\"Rewrite the README's long-context rationale to claim coherence and citation-bound answers, not discovery, and show the short-context arms beside the full read; treat questionless retrieval as an evaluated arm, not an absent case.\",\"objection\":\"The coherence claim has no measured support: the only evaluation is one non-blind rater, and the targeted test used pre-written questions, so the README would replace one unverified rationale with another.\",\"objection_quote\":{\"unit_id\":\"h/S/README.md:22\",\"quote\":\"There is no reader study yet. Who this is for is our hypothesis.\"}},{\"connection\":\"The README, Shakespeare's Achilles and Smith each separate an exact mark from the claim built on it: an exact span, an exact view quoted joint by joint, and metal value as no proof of poverty.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:15\",\"quote\":\"A quote passes only if it is an exact piece of the cited passage and the passages come from the works that were requested.\"},\"world1_quote\":{\"unit_id\":\"100.35782\",\"quote\":\"I have with exact view perus'd thee, Hector, And quoted joint by joint.\"},\"world2_quote\":{\"unit_id\":\"3300.641\",\"quote\":\"the high value of the precious metals can be no proof of the poverty or barbarism of any particular country at the time when it took place.\"},\"decision\":\"Define verified connection in the README as only spans passing collision.verify, and report the 20 of 74 rejected items separately as plausible model claims, excluded from reach ranks and headline counts.\",\"objection\":\"Renaming does not settle interpretation: an exact span proves only location, and conflicts remain model claims, so the 20 dropped items would still read as discoveries.\",\"objection_quote\":{\"unit_id\":\"h/S/README.md:22\",\"quote\":\"Quotes are exact, but \\\"exact\\\" proves location, not that the idea is right. One person rated the connections.\"}}]}",
+ "queries": [
+  "no question asked yet connections are found",
+  "short context compared with whole text reading",
+  "verified connections against plausible model claims",
+  "exact quote proof and citation rejection",
+  "prophecy promises safety while enabling destruction",
+  "false proof and manufactured evidence mislead judgment",
+  "paper money multiplying beyond real metallic security",
+  "monopoly claims compared with measured public benefit"
+ ],
+ "notes": [
+  {
+   "query": 1,
+   "kind": "contradiction",
+   "text": "At 19fd7a1 the README's no-query rationale conflicts with the reach summary, where short-context arms are ranked alongside full reads.",
+   "unit_ids": [
+    "h/log:1",
+    "h/S/results/reach-summary.md:1",
+    "h/S/results/reach-summary.md:13"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "connection",
+   "text": "The reach summary compares arms across both query variants and directions; retrieval without a question is an evaluated arm, not an absent case.",
+   "unit_ids": [
+    "h/S/results/reach-summary.md:1"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "constraint",
+   "text": "The defensible claim is about verified connections: full reads did not return more, so long context should be justified by answer coherence, not discovery.",
+   "unit_ids": [
+    "h/S/results/reach-summary.md:1",
+    "h/S/results/reach-summary.md:13"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "constraint",
+   "text": "Live reads still need a key and texts; only 18 of 100 works rebuild, so do not promise live whole reads on a fresh clone.",
+   "unit_ids": [
+    "h/S/README.md:29",
+    "h/S/README.md:32"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "connection",
+   "text": "answer.py asks Savant over the whole corpus; making retrieval-first the default requires changing that code path, not only the README.",
+   "unit_ids": [
+    "h/S/src/lantern/answer.py:1"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "connection",
+   "text": "Both worlds use 'whole' as ordinary language, as in whole body or whole price; term overlap alone cannot justify whole-text context.",
+   "unit_ids": [
+    "100.4711",
+    "3300.131"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "contradiction",
+   "text": "The README says no query means nothing to search for, yet the discovery prompt explicitly serves readers 'who arrived without a question' and curates connections from both collections.",
+   "unit_ids": [
+    "h/S/src/lantern/collision.py:8"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "connection",
+   "text": "One exact-span rule gates claims everywhere: collision validation, reach_rank's verify_item, and the README's quote check. 'Verified connection' should mean only spans that pass it.",
+   "unit_ids": [
+    "h/S/README.md:15",
+    "h/S/src/lantern/collision.py:7",
+    "h/S/scripts/reach_rank.py:19"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "constraint",
+   "text": "The Dec 13 mining returned 74 connections but only 54 passed. Any public claim must report the other 20 as plausible model claims, not verified connections.",
+   "unit_ids": [
+    "h/S/README.md:15",
+    "h/S/README.md:17"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "constraint",
+   "text": "The whole-versus-subset result, 3/3 against 0/3, came from questions written in advance; the README says it is not a discovery test, so it cannot justify long context for discovery.",
+   "unit_ids": [
+    "h/S/README.md:23"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "connection",
+   "text": "The tribunal makes the same split: quotes are verified, while the conflict is labelled a model claim. Claims about connections should keep that distinction visible.",
+   "unit_ids": [
+    "h/S/src/lantern/tribunal.py:19"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "connection",
+   "text": "reach_rank measures offline whether a search engine could pair passages without any user question, supporting the report that questionless retrieval found connections.",
+   "unit_ids": [
+    "h/S/scripts/reach_rank.py:1",
+    "h/S/scripts/reach_rank.py:19"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "constraint",
+   "text": "Verified citations are exact spans: collision.verify normalizes whitespace, requires 8-600 chars, a unique known unit, and substring match; tests reject paraphrases and bad quotes.",
+   "unit_ids": [
+    "h/S/src/lantern/collision.py:5",
+    "h/S/tests/test_answer.py:4",
+    "h/S/tests/test_answer.py:7",
+    "h/S/tests/test_reach_rank.py:15"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "constraint",
+   "text": "Collision leads need three sources; the first two must match the two worlds in order, and each quote must be an exact span. Same-work pairs are skipped when measuring connections.",
+   "unit_ids": [
+    "h/S/src/lantern/collision.py:5",
+    "h/S/scripts/reach_rank.py:28",
+    "h/S/tests/test_reach_rank.py:16"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "connection",
+   "text": "Targeted test shows whole read beats keyword subset on exact source and citation-bound markers (3/3 vs 0/3), but both reject the fictional meeting 3/3; long-context benefit is provenance, not rejection.",
+   "unit_ids": [
+    "h/S/results/targeted-test.md:3"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "constraint",
+   "text": "Whole-read advantage in the targeted test is narrow: it ties the keyword subset on naming Montesquieu and on rejecting the fictional meeting without citations.",
+   "unit_ids": [
+    "h/S/results/targeted-test.md:3"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "connection",
+   "text": "World 1 and World 2 both use 'proof' as tested evidence: Othello demands ocular proof, Smith warns high metal value is no proof of poverty; exact citation should preserve that distinction.",
+   "unit_ids": [
+    "100.26262",
+    "3300.641"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "connection",
+   "text": "Exact quotation is a recurring demand: Shakespeare's Achilles 'quoted joint by joint' after exact view, and the shelf test requires quotes to be exact spans of editions.",
+   "unit_ids": [
+    "100.35782",
+    "h/S/tests/test_shelf.py:7"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "contradiction",
+   "text": "The no-query rationale for whole-text reads conflicts with the measured table: short-context arms are compared against 'FULL READ, all unique' on keyword and meaning rank.",
+   "unit_ids": [
+    "h/S/scripts/reach_summary.py:9"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "constraint",
+   "text": "Any claim must use the table's medians (percent of pool, shared words, token distance) and count published duplicates once; otherwise it is not the comparison that was measured.",
+   "unit_ids": [
+    "h/S/scripts/reach_summary.py:9",
+    "h/S/scripts/reach_rank.py:32"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "constraint",
+   "text": "If reach fields change, shelf.depth and its card/graph output must be updated together; depth is computed from reach['keyword'] over reach['passages'].",
+   "unit_ids": [
+    "h/S/src/lantern/shelf.py:21",
+    "h/S/src/lantern/shelf.py:22"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "connection",
+   "text": "World 1 ties prophecy to safety and destruction: Henry IV calls Richard's warning proved; Exeter fears the Monmouth/Windsor prophecy; Macbeth demands the witches despite destruction; Richard III acts on a 'G' prophecy.",
+   "unit_ids": [
+    "100.10076",
+    "100.12053",
+    "100.20297",
+    "100.28635"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "connection",
+   "text": "World 2 recasts the pair economically: a standing army may secure liberty; funding destroys old capital yet preserves private frugality; war funding shortens war but burdens the people.",
+   "unit_ids": [
+    "3300.1775",
+    "3300.2325",
+    "3300.2326"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "constraint",
+   "text": "The public app is separate, the key stays server-side, and unrestricted local-path or network import is forbidden; any retrieval change must preserve that deployment boundary.",
+   "unit_ids": [
+    "h/S/docs/methods.md:5"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "constraint",
+   "text": "Published editions are absent; edition-reading tests skip. Any measurement behind the long-context claim must use library/index.tsv or record skips, not silently assume full texts.",
+   "unit_ids": [
+    "h/S/tests/conftest.py:2"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "constraint",
+   "text": "Source resolution is contractual: UnknownSource must name known titles. A retrieval or context change must preserve that error behavior and the live-marker separation.",
+   "unit_ids": [
+    "h/S/tests/test_sources.py:16",
+    "h/S/pyproject.toml:5"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "connection",
+   "text": "World 2 treats paper as a substitute for metallic circulation: it frees dead stock but cannot exceed what circulation absorbs; excess returns upon banks.",
+   "unit_ids": [
+    "3300.780",
+    "3300.789",
+    "3300.794"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "contradiction",
+   "text": "The promise of multiplying paper 'to almost any extent' is tied to Law's Mississippi scheme, yet Smith says paper need not raise total currency because metal is withdrawn.",
+   "unit_ids": [
+    "3300.826",
+    "3300.845"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "connection",
+   "text": "Paper money's value lies in what it buys; the same pieces can serve repeated loans, so nominal multiplication is not real security.",
+   "unit_ids": [
+    "3300.760",
+    "3300.909"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "connection",
+   "text": "World 1 pairs 'multiplying' with money, paper, and illusion: Plutus's multiplying medicine, multiplying spawn, multiplying villainies.",
+   "unit_ids": [
+    "100.1324",
+    "100.5125",
+    "100.19789"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "connection",
+   "text": "Smith: monopoly price is the highest obtainable, free competition the lowest sustainable [3300.167]. A long-context 'requirement' is the highest claim; measured benefit should compare against the lowest sufficient context.",
+   "unit_ids": [
+    "3300.167"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "contradiction",
+   "text": "Smith: monopoly raises the rate of profit but hinders the sum of profit [3300.1534]. A long-context claim may lift a headline metric while adding no verified connections over short-context arms.",
+   "unit_ids": [
+    "3300.1534"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "connection",
+   "text": "Smith: colony trade is advantageous 'not by means of the monopoly, but in spite of' it [3300.1525]. Long-context reading may help in spite of the necessity claim, not because of it.",
+   "unit_ids": [
+    "3300.1525"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "connection",
+   "text": "World 1: Menenius claims all public benefit proceeds from the senators [100.4725], while the Fool jokes about a monopoly being shared [100.17487]. Claims of sole dependency can be self-serving.",
+   "unit_ids": [
+    "100.4725",
+    "100.17487"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "constraint",
+   "text": "Public-domain status is jurisdiction-dependent; redistributors must preserve attribution, and distribution decisions belong to the deployment project [CORPUS_RIGHTS.md:4]. Any claim change must respect that.",
+   "unit_ids": [
+    "CORPUS_RIGHTS.md:4"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "constraint",
+   "text": "The shelf is selected volumes, not complete bibliographies [docs/methods.md:2], and resolution is cached for byte-identical offline reruns [sources.py:2]. Scope long-context claims and keep changes reproducible.",
+   "unit_ids": [
+    "docs/methods.md:2",
+    "sources.py:2"
+   ]
+  }
+ ],
+ "map": {
+  "chronology": [
+   "Commit 19fd7a1 adds the Lantern project: 87 files and 46,043 insertions covering the web UI, results, scripts, and src/lantern modules.",
+   "Repository docs establish that the clean repository ships no corpus text; public-domain Gutenberg editions are fetched separately and must keep attribution.",
+   "Makefile and README describe offline tests, serving on port 8766, fetching digests, and re-measuring search reach.",
+   "Results report Dec 13 mining, exact-quote verification, reach ranks, and a targeted test.",
+   "Code separates Savant generation from Snap decisions and tribunal checks; collision, detours, explore, question mining, LLM client, catalog, and reading_store implement discovery, routing, API access, and durable readings.",
+   "Question typing routes from_text by intent or deterministic hints, falling back to open.",
+   "reading_store persists request and receipt in SQLite for 30 days and marks abandoned work interrupted after restart.",
+   "saved.py switches to honest saved reads when live reading is off, full, or billing fails.",
+   "The Tribunal computes six families as pure corpus functions; quotes are verified and conflicts remain model claims.",
+   "sources.py caches Gutenberg and local corpora and validates KJV verse sequences.",
+   "shelf.py curates cards from data files and merges reach data tolerantly.",
+   "Tests pin determinism, citation rejection, scoping, and fallback behavior."
+  ],
+  "constraints": [
+   {
+    "unit_id": "h/S/README.md:15",
+    "quote": "A quote passes only if it is an exact piece of the cited passage and the passages come from the works that were requested."
+   },
+   {
+    "unit_id": "h/S/README.md:31",
+    "quote": "The key is read only from the environment or from `.env`, on the server. It is never sent to the browser."
+   },
+   {
+    "unit_id": "h/S/README.md:32",
+    "quote": "The other 82 were edited by hand for the original shelf, so a fresh download does not match and is refused."
+   },
+   {
+    "unit_id": "h/S/CORPUS_RIGHTS.md:4",
+    "quote": "Anyone redistributing a downloaded edition must check the applicable law and preserve the source attribution."
+   },
+   {
+    "unit_id": "h/S/scripts/fetch_works.py:2",
+    "quote": "The result is accepted only if its SHA-256 matches the digest in index.tsv; a text that does not match is not kept."
+   },
+   {
+    "unit_id": "h/S/src/lantern/answer.py:2",
+    "quote": "Nothing renders as verified unless every quote exists exactly in the corpus and the computation was recomputed from the corpus by code."
+   },
+   {
+    "unit_id": "h/S/src/lantern/reading_store.py:5",
+    "quote": "RETENTION_SECONDS = 30 * 24 * 60 * 60"
+   },
+   {
+    "unit_id": "h/S/src/lantern/tribunal.py:2",
+    "quote": "Every family is a pure function of the corpus. Nothing here calls a model."
+   },
+   {
+    "unit_id": "h/S/src/lantern/questions.py:28",
+    "quote": "Anything untypeable runs open, with quotes verified and no computation."
+   },
+   {
+    "unit_id": "h/S/src/lantern/reading_store.py:9",
+    "quote": "Upsert a job snapshot without ever storing the client key in a response."
+   },
+   {
+    "unit_id": "h/S/src/lantern/shelf.py:16",
+    "quote": "Editorial rule (owner's decision, Dec 13): a rating flag alone does not hide a card."
+   },
+   {
+    "unit_id": "h/S/src/lantern/shelf.py:18",
+    "quote": "Ratings and hiding are curation inputs; they never leave the server."
+   },
+   {
+    "unit_id": "h/S/src/lantern/sources.py:2",
+    "quote": "Resolution is cached on disk so a second run is byte-identical"
+   },
+   {
+    "unit_id": "h/S/src/lantern/shelf.py:2",
+    "quote": "Reads files that already exist and never writes or completes any text."
+   },
+   {
+    "unit_id": "h/S/tests/conftest.py:6",
+    "quote": "`make fetch` rebuilds only the works whose digest it can reproduce, so on a fresh clone these are skipped."
+   }
+  ],
+  "open_threads": [
+   "Fresh downloads for the 82 hand-edited shelf works are refused until their digests are reproduced or curation is reconciled.",
+   "`make fetch` on a fresh clone skips works whose digest cannot be rebuilt.",
+   "Redistribution of downloaded Gutenberg editions still requires a legal check and preserved source attribution.",
+   "Tribunal conflicts remain model claims rather than corpus-verified facts.",
+   "Saved-read fallback covers live reading being off, capacity being full, or billing failure.",
+   "Readings are retained for 30 days, and abandoned jobs are marked interrupted after restart.",
+   "The API key must stay server-side and out of browser responses."
+  ]
+ },
+ "cards": [
+  {
+   "connection": "The README, Menenius and Smith each justify a whole by necessity: nothing else to search, all benefit from the senators, monopoly price versus competitive price.",
+   "decision": "Rewrite the README's long-context rationale to claim coherence and citation-bound answers, not discovery, and show the short-context arms beside the full read; treat questionless retrieval as an evaluated arm, not an absent case.",
+   "objection": "The coherence claim has no measured support: the only evaluation is one non-blind rater, and the targeted test used pre-written questions, so the README would replace one unverified rationale with another.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:3",
+    "source": "history-LA1",
+    "quote": "Retrieval starts from a query, and here there is none.",
+    "offset": 48
+   },
+   "world1_quote": {
+    "unit_id": "100.4725",
+    "source": "shakespeare",
+    "quote": "No public benefit which you receive But it proceeds or comes from them to you And no way from yourselves.",
+    "offset": 196
+   },
+   "world2_quote": {
+    "unit_id": "3300.167",
+    "source": "smith",
+    "quote": "The natural price, or the price of free competition, on the contrary, is the lowest which can be taken",
+    "offset": 75
+   },
+   "objection_quote": {
+    "unit_id": "h/S/README.md:22",
+    "source": "history-LA1",
+    "quote": "There is no reader study yet. Who this is for is our hypothesis.",
+    "offset": 549
+   }
+  }
+ ],
+ "returned": 2,
+ "reasons": {
+  "quote not in the passage": 1
+ },
+ "operational_failure": null,
+ "constraints": {
+  "LA1-c1": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "LA1-c2": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "LA1-c3": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "LA1-c4": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  }
+ },
+ "wall_seconds": 495.9
+}

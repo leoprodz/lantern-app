@@ -1,0 +1,17 @@
+{
+ "history": {
+  "chars": 120127,
+  "prompt_tokens": 34255,
+  "chars_per_token": 3.507
+ },
+ "shakespeare": {
+  "chars": 120377,
+  "prompt_tokens": 30927,
+  "chars_per_token": 3.892
+ },
+ "smith": {
+  "chars": 120463,
+  "prompt_tokens": 25855,
+  "chars_per_token": 4.659
+ }
+}

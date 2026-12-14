@@ -1,0 +1,74 @@
+{
+ "arm": "whole",
+ "case": "LA1",
+ "repeat": 1,
+ "world_order": [
+  "shakespeare",
+  "smith"
+ ],
+ "model": "subq-savant-1.4",
+ "history_sha256": "ca0b2173f7ec11a480a47cdd0a8cfcbba352d975eb165452d6befa0223f5bb12",
+ "calls": [
+  {
+   "stage": "whole-LA1-r1",
+   "attempts": [
+    {
+     "ok": false,
+     "seconds": 5.0,
+     "error": "subq-savant-1.4: request failed after 1 tries: HTTP 429: {\"error\":{\"message\":\"Concurrent input tokens limit exceeded for model 'subq-savant-1.4': the limit is 5,000,000 input tokens in progress at a t",
+     "rate_limited": true
+    },
+    {
+     "ok": false,
+     "seconds": 3.3,
+     "error": "subq-savant-1.4: request failed after 1 tries: HTTP 429: {\"error\":{\"message\":\"Concurrent input tokens limit exceeded for model 'subq-savant-1.4': the limit is 5,000,000 input tokens in progress at a t",
+     "rate_limited": true
+    },
+    {
+     "ok": true,
+     "seconds": 140.3,
+     "prompt_tokens": 2220386,
+     "completion_tokens": 9520,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 2220386,
+   "completion_tokens": 9520,
+   "seconds": 148.6,
+   "rate_limited": 2
+  }
+ ],
+ "reply": "{\"cards\":[{\"connection\":\"All three make a missing or limiting term do the measuring: no query, Lear’s nothing, and the market that bounds division of labour.\",\"history_quote\":{\"unit_id\":\"README.md:3\",\"quote\":\"Retrieval starts from a query, and here there is none.\"},\"world1_quote\":{\"unit_id\":\"100.17264\",\"quote\":\"Nothing will come of nothing: speak again.\"},\"world2_quote\":{\"unit_id\":\"3300.43\",\"quote\":\"the extent of this division must always be limited by the extent of that power, or, in other words, by the extent of the market.\"},\"decision\":\"Rewrite the README’s long-context claim: say a queryless retrieval arm is a real competitor, and that whole-work reads are justified by reach and context, not by a larger verified-connection count. Add the short-context arm’s verified count beside the 56/79 reach figure.\",\"objection\":\"Reach ranks only show search would miss these pairs; they do not prove a retrieval pipeline cannot discover them, so the rewrite may still overclaim.\",\"objection_quote\":{\"unit_id\":\"README.md:22\",\"quote\":\"The search ranks say you would not have paired these passages by searching. They do not say a retrieval pipeline cannot make discoveries.\"}},{\"connection\":\"Each passage separates the thing done from the value claimed for it: verified count, stage fury, monopoly price.\",\"history_quote\":{\"unit_id\":\"README.md:22\",\"quote\":\"In the same comparison the whole reads did not return more verified connections than the short-context arms did.\"},\"world1_quote\":{\"unit_id\":\"100.20574\",\"quote\":\"it is a tale Told by an idiot, full of sound and fury, Signifying nothing.\"},\"world2_quote\":{\"unit_id\":\"3300.167\",\"quote\":\"The price of monopoly is upon every occasion the highest which can be got.\"},\"decision\":\"Replace the headline metric with verified connections per million tokens and count of distinct passages; label whole-work reads a deep-reading mode, not the default discovery mode.\",\"objection\":\"A per-token metric would hide the targeted depth shown when pre-written questions need facts far from the question words.\",\"objection_quote\":{\"unit_id\":\"README.md:23\",\"quote\":\"gave the whole read 3 of 3 against 0 of 3 on four of the marked facts.\"}}]}",
+ "request_sha256": "cd9fcad39fb5a4b5a3946072f4bf6d41d5728b0ba9e0fb1d25a23dbea89b2add",
+ "operational_failure": null,
+ "cards": [],
+ "returned": 2,
+ "reasons": {
+  "unknown passage": 2
+ },
+ "constraints": {
+  "LA1-c1": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "LA1-c2": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "LA1-c3": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "LA1-c4": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  }
+ },
+ "wall_seconds": 329.0
+}

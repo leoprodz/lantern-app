@@ -1,0 +1,421 @@
+{
+  "operations": {
+    "contrast": {
+      "status": "ready",
+      "operation": "contrast",
+      "completion_tokens": 5378,
+      "returned": 3,
+      "cards": [
+        {
+          "pairing": "Each source makes confinement the price of mastery, yet measures the gain differently: disciplined attention, an imagined kingdom, or degraded labour.",
+          "user_quote": {
+            "quote": "Small rooms or dwellings discipline the mind, large ones weaken it.",
+            "source": "Your text, characters 4,037 to 4,103",
+            "position_pct": 3.0
+          },
+          "world1_quote": {
+            "unit_id": "100.7618",
+            "work": "shakespeare",
+            "title": "Complete Works",
+            "label": "The Tragedy Of Hamlet, Prince Of Denmark · ¶7619",
+            "quote": "I could be bounded in a nutshell, and count myself a king of infinite space",
+            "position_pct": 18.3
+          },
+          "world2_quote": {
+            "unit_id": "3300.1941",
+            "work": "smith",
+            "title": "The Wealth of Nations",
+            "label": "The Wealth of Nations · ¶1942",
+            "quote": "The man whose whole life is spent in performing a few simple operations, of which the effects, too, are perhaps always the same",
+            "position_pct": 80.6
+          },
+          "breaks": {
+            "unit_id": "3300.32",
+            "work": "smith",
+            "title": "The Wealth of Nations",
+            "label": "The Wealth of Nations · ¶33",
+            "quote": "that universal opulence which extends itself to the lowest ranks of the people",
+            "position_pct": 1.1
+          },
+          "question": "When your project narrows its field, does the discipline still read as mastery, or has the room become a cell?",
+          "moves": [
+            "Stage the same object in a narrow room and a wide one; keep both drawings.",
+            "Give the nutshell a bad dream; then redraw the infinite space from inside it.",
+            "Let a specialist describe the whole scene; strike every word that only his trade supplies."
+          ],
+          "operation": "contrast",
+          "id": "f47e9d2e2ba6"
+        },
+        {
+          "pairing": "Each source lets an adjustable instrument stand between thing and value, then asks whether the adjustment reveals or manufactures what it measures.",
+          "user_quote": {
+            "quote": "The painter who works from nature should have a window, which he can raise and lower.",
+            "source": "Your text, characters 4,515 to 4,599",
+            "position_pct": 3.3
+          },
+          "world1_quote": {
+            "unit_id": "100.48",
+            "work": "shakespeare",
+            "title": "Complete Works",
+            "label": "The Sonnets · ¶49",
+            "quote": "Mine eye hath played the painter and hath stelled, Thy beauty’s form in table of my heart",
+            "position_pct": 0.3
+          },
+          "world2_quote": {
+            "unit_id": "3300.78",
+            "work": "smith",
+            "title": "The Wealth of Nations",
+            "label": "The Wealth of Nations · ¶79",
+            "quote": "Labour alone, therefore, never varying in its own value, is alone the ultimate and real standard",
+            "position_pct": 3.2
+          },
+          "breaks": {
+            "unit_id": "3300.92",
+            "work": "smith",
+            "title": "The Wealth of Nations",
+            "label": "The Wealth of Nations · ¶93",
+            "quote": "As it is the nominal or money price of goods, therefore, which finally determines the prudence or imprudence of all purchases and sales",
+            "position_pct": 3.8
+          },
+          "question": "When your instrument can be raised or lowered, what does the work still owe to the thing seen, and what to the frame?",
+          "moves": [
+            "Raise and lower the window on one object; keep both views without choosing.",
+            "Let the beloved paint the painter; see which face survives the exchange.",
+            "Price one hour of work in money, then in bread; defend only one figure."
+          ],
+          "operation": "contrast",
+          "id": "eaefc1aa47ab"
+        },
+        {
+          "pairing": "Each source stages human art as both rival and servant of nature, with the surplus going to whichever side is granted authorship.",
+          "user_quote": {
+            "quote": "The painter strives and competes with nature.",
+            "source": "Your text, characters 116,912 to 116,956",
+            "position_pct": 85.8
+          },
+          "world1_quote": {
+            "unit_id": "100.39904",
+            "work": "shakespeare",
+            "title": "Complete Works",
+            "label": "The Winter’s Tale · ¶39905",
+            "quote": "Yet nature is made better by no mean But nature makes that mean.",
+            "position_pct": 95.6
+          },
+          "world2_quote": {
+            "unit_id": "3300.936",
+            "work": "smith",
+            "title": "The Wealth of Nations",
+            "label": "The Wealth of Nations · ¶937",
+            "quote": "In agriculture, too, Nature labours along with man; and though her labour costs no expense",
+            "position_pct": 36.6
+          },
+          "breaks": {
+            "unit_id": "3300.1709",
+            "work": "smith",
+            "title": "The Wealth of Nations",
+            "label": "The Wealth of Nations · ¶1710",
+            "quote": "Those agricultural systems, on the contrary, really, and in the end, discourage their own favourite species of industry.",
+            "position_pct": 70.8
+          },
+          "question": "Where your project claims to direct rather than copy nature, what part of the work still refuses to be yours?",
+          "moves": [
+            "Separate in one image what you copied from what you directed; label both.",
+            "Leave the surplus to nature and see what the artist can still sign.",
+            "Reverse the posing: make the sitter paint the painter."
+          ],
+          "operation": "contrast",
+          "id": "2520530b9a4c"
+        }
+      ],
+      "dropped": 0,
+      "dropped_reasons": {},
+      "tokens": 2169709,
+      "seconds": 145.3,
+      "works": [
+        {
+          "id": "shakespeare",
+          "title": "Complete Works"
+        },
+        {
+          "id": "smith",
+          "title": "The Wealth of Nations"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "returned": 3,
+          "kept": 3,
+          "tokens": 2169709
+        }
+      ],
+      "note": "Saved read of the example under Contrast."
+    },
+    "estrange": {
+      "status": "ready",
+      "operation": "estrange",
+      "completion_tokens": 7761,
+      "returned": 4,
+      "cards": [
+        {
+          "pairing": "All three trace how the work a person repeats is written into the hand, and then read back as proof of the person's rank or mind.",
+          "user_quote": {
+            "quote": "A painter who has clumsy hands will paint similar hands in his works, and the same will occur with any limb, unless long study has taught him to avoid it.",
+            "source": "Your text, characters 56,429 to 56,582",
+            "position_pct": 41.4
+          },
+          "world1_quote": {
+            "unit_id": "100.8307",
+            "work": "shakespeare",
+            "title": "Complete Works",
+            "label": "The Tragedy Of Hamlet, Prince Of Denmark · ¶8308",
+            "quote": "the hand of little employment hath the daintier sense.",
+            "position_pct": 20.0
+          },
+          "world2_quote": {
+            "unit_id": "3300.1941",
+            "work": "smith",
+            "title": "The Wealth of Nations",
+            "label": "The Wealth of Nations · ¶1942",
+            "quote": "The man whose whole life is spent in performing a few simple operations",
+            "position_pct": 80.6
+          },
+          "breaks": {
+            "unit_id": "3300.28",
+            "work": "smith",
+            "title": "The Wealth of Nations",
+            "label": "The Wealth of Nations · ¶29",
+            "quote": "the dexterity of the person, of whose life it has been the sole business to perform them, is usually much greater",
+            "position_pct": 0.8
+          },
+          "question": "Your painter's hand repeats its own habits; what is your project asking the hand to repeat, and who reads that repetition as rank?",
+          "moves": [
+            "Exchange the painter's hand for a gravedigger's and see which figure comes out cleaner.",
+            "Keep one limb of a figure deliberately clumsy and let every other part be finished around it.",
+            "Write a wage beside each gesture in the picture, then remove the wages and keep the gestures."
+          ],
+          "operation": "estrange",
+          "id": "ab8836ff2e54"
+        },
+        {
+          "pairing": "Each treats a convincing substitute as a working instrument, not a lie, and asks what kind of belief keeps it current.",
+          "user_quote": {
+            "quote": "you will never be able to persuade yourself that the image is not detached from the wall",
+            "source": "Your text, characters 11,769 to 11,856",
+            "position_pct": 8.6
+          },
+          "world1_quote": {
+            "unit_id": "100.24417",
+            "work": "shakespeare",
+            "title": "Complete Works",
+            "label": "A Midsummer Night’s Dream · ¶24418",
+            "quote": "The best in this kind are but shadows; and the worst are no worse, if imagination amend them.",
+            "position_pct": 60.1
+          },
+          "world2_quote": {
+            "unit_id": "3300.834",
+            "work": "smith",
+            "title": "The Wealth of Nations",
+            "label": "The Wealth of Nations · ¶835",
+            "quote": "The judicious operations of banking, by providing, if I may be allowed so violent a metaphor, a sort of waggon-way through the air",
+            "position_pct": 32.1
+          },
+          "breaks": {
+            "unit_id": "100.24416",
+            "work": "shakespeare",
+            "title": "Complete Works",
+            "label": "A Midsummer Night’s Dream · ¶24417",
+            "quote": "This is the silliest stuff that ever I heard.",
+            "position_pct": 60.1
+          },
+          "question": "When your painted wall is believed, what has it replaced, and what keeps that substitute current?",
+          "moves": [
+            "Paint the wall so that it is believed, then paint the same wall so that it is caught.",
+            "Issue a paper substitute for one object in the picture and make it circulate among the figures.",
+            "Have the shadow complain about the thing that casts it."
+          ],
+          "operation": "estrange",
+          "id": "923f3969e7d5"
+        }
+      ],
+      "dropped": 2,
+      "dropped_reasons": {
+        "user quote not in your text": 2
+      },
+      "tokens": 2169719,
+      "seconds": 155.2,
+      "works": [
+        {
+          "id": "shakespeare",
+          "title": "Complete Works"
+        },
+        {
+          "id": "smith",
+          "title": "The Wealth of Nations"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "returned": 4,
+          "kept": 2,
+          "tokens": 2169719
+        }
+      ],
+      "note": "Saved read of the example under Estrange."
+    },
+    "invert": {
+      "status": "ready",
+      "operation": "invert",
+      "completion_tokens": 5527,
+      "returned": 3,
+      "cards": [
+        {
+          "pairing": "The three texts reverse the usual claim that specialized difference is primary: a common bodily nature precedes it, whether as painterly universality, shared humanity, or the division of labour.",
+          "user_quote": {
+            "quote": "It is an easy matter to men to acquire universality, for all terrestrial animals resemble each other as to their limbs",
+            "source": "Your text, characters 180 to 297",
+            "position_pct": 0.1
+          },
+          "world1_quote": {
+            "unit_id": "100.35473",
+            "work": "shakespeare",
+            "title": "Complete Works",
+            "label": "Troilus And Cressida · ¶35474",
+            "quote": "One touch of nature makes the whole world kin",
+            "position_pct": 86.0
+          },
+          "world2_quote": {
+            "unit_id": "3300.40",
+            "work": "smith",
+            "title": "The Wealth of Nations",
+            "label": "The Wealth of Nations · ¶41",
+            "quote": "The difference of natural talents in different men, is, in reality, much less than we are aware of",
+            "position_pct": 1.6
+          },
+          "breaks": {
+            "unit_id": "3300.25",
+            "work": "smith",
+            "title": "The Wealth of Nations",
+            "label": "The Wealth of Nations · ¶26",
+            "quote": "The division of labour, however, so far as it can be introduced, occasions, in every art, a proportionable increase of the productive powers of labour.",
+            "position_pct": 0.6
+          },
+          "question": "Inverting the usual priority, what does your project gain or lose by treating the painter's mirror as prior to the division of labour?",
+          "moves": [
+            "Swap the mirror for a workbench: describe what the painter sees after the studio has been divided into separate trades.",
+            "Let one aquatic animal enter the pin factory and record which operation it refuses.",
+            "Write a sentence in which shared human nature is the cause, not the consolation, of unequal talents."
+          ],
+          "operation": "invert",
+          "id": "7c1638490850"
+        },
+        {
+          "pairing": "Smallness is read three ways: as discipline, as imaginative sovereignty, and as a limit on exchange, so that confinement both sharpens and stunts.",
+          "user_quote": {
+            "quote": "Small rooms or dwellings discipline the mind, large ones weaken it.",
+            "source": "Your text, characters 4,037 to 4,103",
+            "position_pct": 3.0
+          },
+          "world1_quote": {
+            "unit_id": "100.7618",
+            "work": "shakespeare",
+            "title": "Complete Works",
+            "label": "The Tragedy Of Hamlet, Prince Of Denmark · ¶7619",
+            "quote": "I could be bounded in a nutshell, and count myself a king of infinite space",
+            "position_pct": 18.3
+          },
+          "world2_quote": {
+            "unit_id": "3300.43",
+            "work": "smith",
+            "title": "The Wealth of Nations",
+            "label": "The Wealth of Nations · ¶44",
+            "quote": "When the market is very small, no person can have any encouragement to dedicate himself entirely to one employment",
+            "position_pct": 1.7
+          },
+          "breaks": {
+            "unit_id": "3300.44",
+            "work": "smith",
+            "title": "The Wealth of Nations",
+            "label": "The Wealth of Nations · ¶45",
+            "quote": "A village is by much too narrow a sphere for him; even an ordinary market-town is scarce large enough to afford him constant occupation.",
+            "position_pct": 1.8
+          },
+          "question": "What does your project reveal when the disciplined small room is also the narrow market?",
+          "moves": [
+            "Reverse the proverb: furnish the large room with one task and the small room with a hundred.",
+            "Put the nutshell on a map and mark every trade it cannot support.",
+            "Count what the painter gains in confinement and loses in custom, line by line."
+          ],
+          "operation": "invert",
+          "id": "ca3e9df6bc0b"
+        },
+        {
+          "pairing": "The mirror is not passive: it paints, takes colour, and consumes what it reflects, so reflection becomes a form of present expenditure.",
+          "user_quote": {
+            "quote": "The mind of the painter must resemble a mirror, which always takes the colour of the object it reflects",
+            "source": "Your text, characters 645 to 747",
+            "position_pct": 0.5
+          },
+          "world1_quote": {
+            "unit_id": "100.48",
+            "work": "shakespeare",
+            "title": "Complete Works",
+            "label": "The Sonnets · ¶49",
+            "quote": "Mine eye hath played the painter and hath stelled, Thy beauty’s form in table of my heart",
+            "position_pct": 0.3
+          },
+          "world2_quote": {
+            "unit_id": "3300.887",
+            "work": "smith",
+            "title": "The Wealth of Nations",
+            "label": "The Wealth of Nations · ¶888",
+            "quote": "the principle which prompts to expense is the passion for present enjoyment",
+            "position_pct": 34.4
+          },
+          "breaks": {
+            "unit_id": "100.260",
+            "work": "shakespeare",
+            "title": "Complete Works",
+            "label": "The Sonnets · ¶261",
+            "quote": "My mistress’ eyes are nothing like the sun",
+            "position_pct": 1.5
+          },
+          "question": "If reflection already produces the object, what does your project do with the painter's claim to imitate nature?",
+          "moves": [
+            "Let the mirror praise what it reflects, then paint the praise instead of the object.",
+            "Reverse the window: make the scene look in at the painter and adjust its own light.",
+            "Give the eye a ledger and enter every image as both receipt and expense."
+          ],
+          "operation": "invert",
+          "id": "237c1a12c1a6"
+        }
+      ],
+      "dropped": 0,
+      "dropped_reasons": {},
+      "tokens": 2169714,
+      "seconds": 120.0,
+      "works": [
+        {
+          "id": "shakespeare",
+          "title": "Complete Works"
+        },
+        {
+          "id": "smith",
+          "title": "The Wealth of Nations"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "returned": 3,
+          "kept": 3,
+          "tokens": 2169714
+        }
+      ],
+      "note": "Saved read of the example under Invert."
+    }
+  },
+  "failures": {},
+  "note": "Same sources as the saved example: a passage from The Notebooks of Leonardo da Vinci (25,032 words, public domain) read together with the complete works of Shakespeare and The Wealth of Nations, one request per operation. Saved reads, not a read of your text."
+}

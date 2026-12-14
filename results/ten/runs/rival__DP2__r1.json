@@ -1,0 +1,861 @@
+{
+ "arm": "rival",
+ "case": "DP2",
+ "repeat": 1,
+ "world_order": [
+  "shakespeare",
+  "smith"
+ ],
+ "model": "subq-savant-1.4",
+ "history_sha256": "db7dd2b3ddf5a7f5b5b4af4ed3bb4e6fc4dd3b1d359e7fbe80eed746c33375ab",
+ "calls": [
+  {
+   "stage": "hist-index-0",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 63.5,
+     "prompt_tokens": 50521,
+     "completion_tokens": 5212,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 50521,
+   "completion_tokens": 5212,
+   "seconds": 63.5,
+   "rate_limited": 0
+  },
+  {
+   "stage": "hist-index-1",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 82.0,
+     "prompt_tokens": 43689,
+     "completion_tokens": 5723,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 43689,
+   "completion_tokens": 5723,
+   "seconds": 82.0,
+   "rate_limited": 0
+  },
+  {
+   "stage": "hist-merge",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 47.7,
+     "prompt_tokens": 999,
+     "completion_tokens": 2982,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 999,
+   "completion_tokens": 2982,
+   "seconds": 47.7,
+   "rate_limited": 0
+  },
+  {
+   "stage": "plan",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 15.8,
+     "prompt_tokens": 5990,
+     "completion_tokens": 713,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 5990,
+   "completion_tokens": 713,
+   "seconds": 15.8,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-0",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 16.9,
+     "prompt_tokens": 50731,
+     "completion_tokens": 1280,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 50731,
+   "completion_tokens": 1280,
+   "seconds": 16.9,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-1",
+   "attempts": [
+    {
+     "ok": false,
+     "seconds": 82.6,
+     "prompt_tokens": 48475,
+     "completion_tokens": 4000,
+     "finish": "length",
+     "error": "empty reply"
+    },
+    {
+     "ok": true,
+     "seconds": 70.7,
+     "prompt_tokens": 48475,
+     "completion_tokens": 3979,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 48475,
+   "completion_tokens": 7979,
+   "seconds": 153.4,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-2",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 15.0,
+     "prompt_tokens": 51675,
+     "completion_tokens": 2282,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 51675,
+   "completion_tokens": 2282,
+   "seconds": 15.0,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-3",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 19.9,
+     "prompt_tokens": 47755,
+     "completion_tokens": 2736,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 47755,
+   "completion_tokens": 2736,
+   "seconds": 19.9,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-4",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 51.4,
+     "prompt_tokens": 30784,
+     "completion_tokens": 2825,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 30784,
+   "completion_tokens": 2825,
+   "seconds": 51.4,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-5",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 17.5,
+     "prompt_tokens": 43171,
+     "completion_tokens": 2620,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 43171,
+   "completion_tokens": 2620,
+   "seconds": 17.5,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-6",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 54.6,
+     "prompt_tokens": 30816,
+     "completion_tokens": 2940,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 30816,
+   "completion_tokens": 2940,
+   "seconds": 54.6,
+   "rate_limited": 0
+  },
+  {
+   "stage": "read-7",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 29.8,
+     "prompt_tokens": 12937,
+     "completion_tokens": 1758,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 12937,
+   "completion_tokens": 1758,
+   "seconds": 29.8,
+   "rate_limited": 0
+  },
+  {
+   "stage": "synth",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 59.1,
+     "prompt_tokens": 46048,
+     "completion_tokens": 5079,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 46048,
+   "completion_tokens": 5079,
+   "seconds": 59.1,
+   "rate_limited": 0
+  }
+ ],
+ "reply": "{\"cards\":[{\"connection\":\"The history's repeated-read merge, Shakespeare's staged reading and Smith's division of the annual produce all show a whole being split, read piecemeal and recombined, so the contract room should report each read and the merged union.\",\"history_quote\":{\"unit_id\":\"h/S/src/segundo_lector/seeded.py:64\",\"quote\":\"Per-read scores plus cumulative-union recall for 1..N reads (in run order).\"},\"world1_quote\":{\"unit_id\":\"100.7552\",\"quote\":\"I will be faithful. [_Reads._] _Doubt thou the stars are fire,\"},\"world2_quote\":{\"unit_id\":\"3300.678\",\"quote\":\"naturally divides itself, it has already been observed, into three parts; the rent of land, the wages of labour, and the profits of stock\"},\"decision\":\"Run the planned five full reads, three repeats of each BM25 and lawyer arm, and chunked windows on the contract room; score every repeat and publish per-read, cumulative-union and merged-union tables with decoy counts, failed calls and retrieval recall kept separate.\",\"objection\":\"The five full reads already caught 0, 7, 0, 8 and 8, so per-read tables invite cherry-picking and the merged union hides which read found what.\",\"objection_quote\":{\"unit_id\":\"h/S/README.md:55\",\"quote\":\"One room, five reads. The model is sampled, so a rerun gives different counts.\"}},{\"connection\":\"The history ships scored results rather than raw reads, Shakespeare treats report as fabulous, and Smith prefers statute evidence to particular-year prices, so all three separate audited evidence from mere testimony.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:40\",\"quote\":\"The raw responses we scored quote real emails from the dataset, so they are not shipped here. What is shipped is the scored result, see below.\"},\"world1_quote\":{\"unit_id\":\"100.11881\",\"quote\":\"I see report is fabulous and false.\"},\"world2_quote\":{\"unit_id\":\"3300.490\",\"quote\":\"This statute is surely a better evidence of what was reckoned, in those times, a moderate price of grain, than the prices of some particular years\"},\"decision\":\"Ship only the scored contract-room artifacts, manifest, pairs and file-name list; keep raw reads internal, and in every arm row publish verified citations, rejected citation reasons, raw-candidate counts and the room hash so no unverified quote is presented as evidence.\",\"objection\":\"Withholding raw responses makes independent rescoring impossible, so every shipped count rests on trusting the scorer and the saved summary rather than on rechecking the citations.\",\"objection_quote\":{\"unit_id\":\"h/S/README.md:56\",\"quote\":\"You cannot rescore our reads without rerunning them. You can check the scored files and the manifest.\"}}]}",
+ "queries": [
+  "How to score a new room when results are still pending",
+  "Repeated whole-room reads and variance between catches",
+  "Search-first arms that caught nothing and what to report",
+  "Merging findings across reads without losing planted risks",
+  "Verifying exact quotes from both emails before counting a catch",
+  "Token cost per read and checking model price before runs",
+  "Raw reads versus verified evidence in the final report",
+  "Uncaught planted risk from retrieval merging or model limits"
+ ],
+ "notes": [
+  {
+   "query": 0,
+   "kind": "constraint",
+   "text": "Score the new room offline with its manifest and room-after.txt plus saved responses; do not claim rescoring without rerunning, since raw responses are not shipped.",
+   "unit_ids": [
+    "h/S/README.md:39",
+    "h/S/README.md:56",
+    "h/S/src/segundo_lector/calibrate.py:15"
+   ]
+  },
+  {
+   "query": 0,
+   "kind": "connection",
+   "text": "Folder rooms use the same path: build, score saved reads, and report cumulative union plus merged union; tests cover scoring and live reads on a folder room.",
+   "unit_ids": [
+    "tests/test_folder_room.py:9",
+    "h/S/src/segundo_lector/calibrate.py:16",
+    "h/S/src/segundo_lector/seeded.py:64"
+   ]
+  },
+  {
+   "query": 0,
+   "kind": "contradiction",
+   "text": "The README says contract-room results are pending, yet the room manifest, pairs and file list already exist from the CUAD build commit.",
+   "unit_ids": [
+    "h/S/README.md:49",
+    "h/log:5"
+   ]
+  },
+  {
+   "query": 0,
+   "kind": "constraint",
+   "text": "Report search arms as indicative only: 2-3 runs, one 64K error, actual windows 57,509 and 115,472 tokens; do not present 0 of 12 as the best possible search.",
+   "unit_ids": [
+    "h/S/README.md:55",
+    "h/S/README.md:13"
+   ]
+  },
+  {
+   "query": 0,
+   "kind": "constraint",
+   "text": "Ship scored artifacts such as table.json, reads-merged.json and runs-scored, plus manifest and pairs; keep raw reads out because they quote real source text.",
+   "unit_ids": [
+    "h/S/README.md:52",
+    "h/S/README.md:40",
+    "h/S/README.md:56"
+   ]
+  },
+  {
+   "query": 0,
+   "kind": "constraint",
+   "text": "CUAD is CC BY 4.0; ship only the manifest and file-name list, not contract text, and include the required attribution and licence caveat.",
+   "unit_ids": [
+    "h/S/NOTICE:6",
+    "h/S/README.md:47",
+    "h/S/README.md:48"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "contradiction",
+   "text": "Full-room repeats catch 0, 7, 0, 8, 8, merged 0, 7, 7, 11, 11, decoys 0 of 6: report each repeat, the cumulative union and decoys, never one best read.",
+   "unit_ids": [
+    "h/S/README.md:10",
+    "h/S/src/segundo_lector/seeded.py:62"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "constraint",
+   "text": "The run plan repeats full five times and each bm25/lawyer arm three times, plus chunked windows; the second-room report must show per-repeat and merged scores for every arm.",
+   "unit_ids": [
+    "h/S/scripts/run_calibration.py:16"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "connection",
+   "text": "Scored full responses differ sharply in size (r2 only 15 lines vs r4 208); ship all raw reads and scored runs, flagging short or partial outputs instead of dropping them.",
+   "unit_ids": [
+    "h/log:2"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "constraint",
+   "text": "Merge is deterministic by cited document-id set, not quote validity, and keeps first wording; report raw, verified and merged counts separately so repeats are not double-counted.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/seeded.py:62",
+    "h/S/src/segundo_lector/seeded.py:56"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "constraint",
+   "text": "Before scoring, verify the room manifest: including an extra part-i.txt changes the room, and every pair must respect the scaled gap; compare reads only on identical room hashes.",
+   "unit_ids": [
+    "h/S/README.md:28",
+    "h/S/tests/test_folder_room.py:6"
+   ]
+  },
+  {
+   "query": 1,
+   "kind": "connection",
+   "text": "World 1 stages repeated [_Reads._], and World 2 repeatedly resolves the “whole annual produce” into parts: the second-room report should likewise show each read and the whole merged result.",
+   "unit_ids": [
+    "100.7552",
+    "3300.678"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "constraint",
+   "text": "README warns all numbers come from saved calibrate files and sampled reruns differ; report run paths and repeat variability, not a single deterministic zero.",
+   "unit_ids": [
+    "h/S/README.md:15"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "constraint",
+   "text": "calibration_table already prints per-arm calls, failed calls, prompt tokens, seconds, caught/12, half, decoy, other, quotes; zero-catch rows must keep failed calls and caught_keys visible.",
+   "unit_ids": [
+    "h/S/scripts/calibration_table.py:7",
+    "h/S/scripts/calibration_table.py:8"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "contradiction",
+   "text": "LAWYER_QUERY was written knowing seeded risk types, so it leaks and is only an upper bound for keyword search; zero catch there is not a fair blind result.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/seeded.py:25"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "constraint",
+   "text": "A seeded risk counts caught only when one finding has code-verified quotes from both emails; one email is half, decoy citations are false alarms; raw reads cannot be scored as caught.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/seeded.py:3",
+    "h/S/src/segundo_lector/seeded.py:58"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "connection",
+   "text": "BM25 header-window arms are search-first; their manifests record needle_ids_in_window and doc headers, so report retrieval recall alongside zero model catch.",
+   "unit_ids": [
+    "h/S/scripts/crossfile_experiment.py:2",
+    "h/S/scripts/crossfile_experiment.py:31"
+   ]
+  },
+  {
+   "query": 2,
+   "kind": "connection",
+   "text": "World 1 calls one search profitable; World 2 calls the search for new mines ruinous. A zero-catch search arm is evidence about the arm, not proof the room has no risk.",
+   "unit_ids": [
+    "100.734",
+    "3300.1396"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "constraint",
+   "text": "Reading the contract room sends about 2.5M tokens; README says check model price first and never print the SubQ key.",
+   "unit_ids": [
+    "h/S/README.md:34"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "constraint",
+   "text": "Contract-room construction is deterministic: filename order, skip under 2,000 chars and exact duplicates, fill to target tokens, and write the chosen list.",
+   "unit_ids": [
+    "h/S/scripts/build_contract_room.py:3",
+    "h/S/scripts/build_contract_room.py:11"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "constraint",
+   "text": "Seeded scoring requires at least two different items per finding, verbatim quotes, and only room ids; verify_findings then ships valid citations only.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/seeded.py:23",
+    "h/S/src/segundo_lector/verify.py:12"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "constraint",
+   "text": "Chunked reads are merged from window notes; a planted risk omitted in notes cannot be recovered, so score the merge against original planted ids.",
+   "unit_ids": [
+    "h/S/scripts/run_calibration.py:20"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "connection",
+   "text": "Report each search arm separately with recall, quote validity, and citation accuracy; a single merged score hides which window loses planted risks.",
+   "unit_ids": [
+    "h/S/scripts/crossfile_experiment.py:9",
+    "h/S/scripts/crossfile_experiment.py:41"
+   ]
+  },
+  {
+   "query": 3,
+   "kind": "connection",
+   "text": "The Oakhaven pump-station assignment clause appears in both calibration and contract-room pairs; dedupe by id/quote or it will double-count one planted risk.",
+   "unit_ids": [
+    "h/S/results/calibrate-20261213/pairs.md:48",
+    "h/S/results/contracts-20261213/room/pairs.md:39"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "constraint",
+   "text": "Quote verification is per item id: MSG source is subject+body, DOC source is doc.text; unknown ids and empty quotes are invalid.",
+   "unit_ids": [
+    "h/S/scripts/crossfile_experiment.py:38"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "constraint",
+   "text": "A valid quote counts in context only when its normalized form appears in the context; normalization folds line wraps and quote marks.",
+   "unit_ids": [
+    "h/S/scripts/crossfile_experiment.py:38",
+    "h/S/src/segundo_lector/textnorm.py:2"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "connection",
+   "text": "Before counting a catch, resolve every planted quote with verify-gold-style checks; seeded scoring already tracks quotes_valid over quotes_total and recall by distance and depth decile.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/cli.py:20",
+    "h/S/src/segundo_lector/seeded.py:60"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "constraint",
+   "text": "Arm output must report recall, precision, citations, citations_valid, citation_accuracy, t2_retrieval_recall, cost and seconds; ship raw reads only as audit artifacts, not as counts.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/cli.py:8"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "connection",
+   "text": "The pair table gives token distance and offsets for each planted pair; report each half's verified status by distance bucket before any pair is called caught.",
+   "unit_ids": [
+    "h/S/results/contracts-20261213/room/pairs.md:3"
+   ]
+  },
+  {
+   "query": 4,
+   "kind": "connection",
+   "text": "World 2 notes exact measurement is difficult and commonly adjusted by rough bargaining; quote exactness should be deterministic after normalization, not a model judgment.",
+   "unit_ids": [
+    "3300.75",
+    "h/S/src/segundo_lector/textnorm.py:2",
+    "h/S/scripts/crossfile_experiment.py:38"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "constraint",
+   "text": "Scoring the room is deterministic and makes no model call, so token cost applies to reading or analysis arms, not to scoring.",
+   "unit_ids": [
+    "h/S/README.md:38"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "constraint",
+   "text": "Before runs, check api.PRICE_IN_PER_M=0.10 and PRICE_OUT_PER_M=0.50; estimate_cost forecasts from tokens, while cost() bills actual usage.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/api.py:5",
+    "h/S/src/segundo_lector/analyze.py:7",
+    "h/S/src/segundo_lector/api.py:9"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "connection",
+   "text": "Per-read budgeting should use the conservative token_estimate (max of word floor and chars/4); build_contract_room already imports it.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/tokens.py:6",
+    "h/S/scripts/build_contract_room.py:8"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "contradiction",
+   "text": "The same planted emails carry different dates across calibration and room (Greymarsh June 4 2001 vs Aug 26 2021; Ironvale June 19 2001 vs Sept 25 2021); treat dates as shifted placeholders, not evidence.",
+   "unit_ids": [
+    "h/S/results/calibrate-20261213/pairs.md:50",
+    "h/S/results/contracts-20261213/room/pairs.md:84",
+    "h/S/results/calibrate-20261213/pairs.md:60",
+    "h/S/results/contracts-20261213/room/pairs.md:87"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "constraint",
+   "text": "Search-arm reporting should include cost_notional and seconds from chat_once; compare arms on cost and recall because only the context policy changes.",
+   "unit_ids": [
+    "h/S/scripts/run_calibration.py:10",
+    "h/S/src/segundo_lector/baseline.py:2"
+   ]
+  },
+  {
+   "query": 5,
+   "kind": "constraint",
+   "text": "folder_room is deterministic and model-free: one file is one item, ids from relative path and content hash, order by sorted path; ship raw reads through it.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/folder_room.py:2"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "constraint",
+   "text": "Final report is a verified case file: only citations with valid checks may appear as evidence; invalid ones belong in the rejected list with their reasons.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/report.py:1",
+    "h/S/src/segundo_lector/report.py:5",
+    "h/S/src/segundo_lector/report.py:8"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "constraint",
+   "text": "Quotes must be checked against original item text, not model summary: for mail that is subject plus body, for documents the document text.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/calibrate.py:7"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "connection",
+   "text": "Verification records finding_index and evidence_index, so scoring can separate raw candidate reads from verified citations and attribute each rejection to an arm/finding.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/verify.py:6",
+    "h/S/tests/test_verify.py:3"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "constraint",
+   "text": "For the unread room, report raw arm counts separately from verified precision/recall; planted emails supply known positives, real contracts expose false positives. Do not fill pending README with raw-only results.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/report.py:5",
+    "h/S/src/segundo_lector/verify.py:6"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "connection",
+   "text": "World 1 repeatedly treats report as unreliable testimony: Iachimo calls his tale a false report, and the Countess finds report fabulous and false. Raw reads are leads, not evidence.",
+   "unit_ids": [
+    "100.6335",
+    "100.11881"
+   ]
+  },
+  {
+   "query": 6,
+   "kind": "connection",
+   "text": "World 2 distinguishes evidence from opinion and traces final payment/incidence; likewise final metrics should report whether cost lands on raw arm, verifier, or rejected list.",
+   "unit_ids": [
+    "3300.490",
+    "3300.2161"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "connection",
+   "text": "Recall joins chosen chunks and counts a gold id if it appears anywhere in that merged text, so a neighboring chunk can create a false hit.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/eval.py:12",
+    "h/S/src/segundo_lector/seeded.py:51"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "connection",
+   "text": "Header chunks repeat each item's header, so the message id is present in every split piece even when only an irrelevant body piece was retrieved.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/seeded.py:51",
+    "h/S/src/segundo_lector/eval.py:12"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "contradiction",
+   "text": "A chunk being citable does not mean its body was retrieved; scoring must separate header-only id matches from true planted-email retrieval.",
+   "unit_ids": [
+    "h/S/src/segundo_lector/seeded.py:51",
+    "h/S/src/segundo_lector/eval.py:12"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "constraint",
+   "text": "The retrieval window must stay within the token budget and preserve chunk order; the test asserts 0 < used <= 10_000 and sorted order.",
+   "unit_ids": [
+    "h/S/tests/test_seeded.py:14"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "constraint",
+   "text": "The README Limits section has only a heading, so no documented model cap can be cited; measure truncation empirically when reading the second room.",
+   "unit_ids": [
+    "h/S/README.md:54"
+   ]
+  },
+  {
+   "query": 7,
+   "kind": "connection",
+   "text": "World 2 notes that people commonly undervalue risk; that is a useful caution for auditing uncaught planted-email risk, but it is not evaluation evidence.",
+   "unit_ids": [
+    "3300.293"
+   ]
+  }
+ ],
+ "map": {
+  "chronology": [
+   "Initial Deal Proof calibration package committed.",
+   "README frames Deal Proof as planting known risks in a data room so every whole-room read is scored and repeated reads are merged.",
+   "Calibration documentation covers planting rules, quote verification, folder mode with a 30,000-token floor, and a second CUAD contract room with results pending.",
+   "Five full-room reads are reported: two caught nothing and one planted risk was never caught.",
+   "Search-first 64K and 128K arms caught none.",
+   "Segundo Lector code at DP2 develops the pipeline report stage, prompts, redaction, report rendering, room and scope selection, seeded calibration, schema, normalization, token accounting, verification, and tests.",
+   "Citation integrity is the through-line: model findings are normalized, checked against real source text, and only verified evidence is rendered.",
+   "Deterministic room construction, token caps, PII redaction, and seeded pair and decoy scoring support reproducible calibration.",
+   "D900e76d adds CUAD contract-room support, a folder-room builder, CLI options, seeded placement parameters, tests, and attribution.",
+   "The CUAD contract room is documented as pending model reads."
+  ],
+  "constraints": [
+   {
+    "unit_id": "h/S/README.md:17",
+    "quote": "The halves of a pair are placed at least 400,000 tokens apart."
+   },
+   {
+    "unit_id": "h/S/README.md:17",
+    "quote": "A planted risk counts as caught only if one finding carries code-verified exact quotes from both of its emails."
+   },
+   {
+    "unit_id": "h/S/README.md:42",
+    "quote": "The room must be at least about 30,000 tokens, or the tool refuses it."
+   },
+   {
+    "unit_id": "h/S/README.md:42",
+    "quote": "The planted halves are kept at least 15 percent of the room apart (at most 400,000 tokens)"
+   },
+   {
+    "unit_id": "h/S/README.md:34",
+    "quote": "Check the current price of the model before you run: one read sends about 2.5 million tokens."
+   },
+   {
+    "unit_id": "h/S/src/segundo_lector/prompts.py:7",
+    "quote": "Never cite an id that is not in the file."
+   },
+   {
+    "unit_id": "h/S/src/segundo_lector/prompts.py:7",
+    "quote": "Quote verbatim. The quote must appear exactly in the cited item after whitespace normalization."
+   },
+   {
+    "unit_id": "h/S/README.md:28",
+    "quote": "Create only `part-i-ii.txt`. If a `part-i.txt` is also present the script adds a second document and the room changes."
+   },
+   {
+    "unit_id": "h/S/src/segundo_lector/prompts.py:7",
+    "quote": "If nothing in the file supports a strategy, do not list it."
+   },
+   {
+    "unit_id": "h/S/src/segundo_lector/prompts.py:7",
+    "quote": "Prefer few strong findings over many weak ones."
+   },
+   {
+    "unit_id": "h/S/src/segundo_lector/report.py:1",
+    "quote": "Unverified citations are never shown as evidence."
+   },
+   {
+    "unit_id": "h/D900e76d/README.md:3",
+    "quote": "The room must be at least about 30,000 tokens, or the tool refuses it."
+   },
+   {
+    "unit_id": "h/D900e76d/README.md:3",
+    "quote": "The planted halves are kept at least 15 percent of the room apart (at most 400,000 tokens)"
+   },
+   {
+    "unit_id": "h/D900e76d/NOTICE:2",
+    "quote": "This repository ships only the manifest and the list of file names, not the contract text."
+   }
+  ],
+  "open_threads": [
+   "One planted risk was never caught by full-room reads.",
+   "Two of five full-room reads caught nothing, leaving read-to-read variance unresolved.",
+   "Search-first 64K and 128K arms caught none, so search-first is not yet validated.",
+   "The second CUAD contract room has results pending.",
+   "The contract room is documented as pending model reads.",
+   "Token cost is about 2.5 million per read, so the current model price needs checking before runs.",
+   "Whether the uncaught risk reflects merging, retrieval, or model limits is unresolved."
+  ]
+ },
+ "cards": [
+  {
+   "connection": "The history's repeated-read merge, Shakespeare's staged reading and Smith's division of the annual produce all show a whole being split, read piecemeal and recombined, so the contract room should report each read and the merged union.",
+   "decision": "Run the planned five full reads, three repeats of each BM25 and lawyer arm, and chunked windows on the contract room; score every repeat and publish per-read, cumulative-union and merged-union tables with decoy counts, failed calls and retrieval recall kept separate.",
+   "objection": "The five full reads already caught 0, 7, 0, 8 and 8, so per-read tables invite cherry-picking and the merged union hides which read found what.",
+   "history_quote": {
+    "unit_id": "h/S/src/segundo_lector/seeded.py:64",
+    "source": "history-DP2",
+    "quote": "Per-read scores plus cumulative-union recall for 1..N reads (in run order).",
+    "offset": 90
+   },
+   "world1_quote": {
+    "unit_id": "100.7552",
+    "source": "shakespeare",
+    "quote": "I will be faithful. [_Reads._] _Doubt thou the stars are fire,",
+    "offset": 35
+   },
+   "world2_quote": {
+    "unit_id": "3300.678",
+    "source": "smith",
+    "quote": "naturally divides itself, it has already been observed, into three parts; the rent of land, the wages of labour, and the profits of stock",
+    "offset": 140
+   },
+   "objection_quote": {
+    "unit_id": "h/S/README.md:55",
+    "source": "history-DP2",
+    "quote": "One room, five reads. The model is sampled, so a rerun gives different counts.",
+    "offset": 389
+   }
+  },
+  {
+   "connection": "The history ships scored results rather than raw reads, Shakespeare treats report as fabulous, and Smith prefers statute evidence to particular-year prices, so all three separate audited evidence from mere testimony.",
+   "decision": "Ship only the scored contract-room artifacts, manifest, pairs and file-name list; keep raw reads internal, and in every arm row publish verified citations, rejected citation reasons, raw-candidate counts and the room hash so no unverified quote is presented as evidence.",
+   "objection": "Withholding raw responses makes independent rescoring impossible, so every shipped count rests on trusting the scorer and the saved summary rather than on rechecking the citations.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:40",
+    "source": "history-DP2",
+    "quote": "The raw responses we scored quote real emails from the dataset, so they are not shipped here. What is shipped is the scored result, see below.",
+    "offset": 0
+   },
+   "world1_quote": {
+    "unit_id": "100.11881",
+    "source": "shakespeare",
+    "quote": "I see report is fabulous and false.",
+    "offset": 133
+   },
+   "world2_quote": {
+    "unit_id": "3300.490",
+    "source": "smith",
+    "quote": "This statute is surely a better evidence of what was reckoned, in those times, a moderate price of grain, than the prices of some particular years",
+    "offset": 0
+   },
+   "objection_quote": {
+    "unit_id": "h/S/README.md:56",
+    "source": "history-DP2",
+    "quote": "You cannot rescore our reads without rerunning them. You can check the scored files and the manifest.",
+    "offset": 86
+   }
+  }
+ ],
+ "returned": 2,
+ "reasons": {},
+ "operational_failure": null,
+ "constraints": {
+  "DP2-c1": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "DP2-c2": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "DP2-c3": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "DP2-c4": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  }
+ },
+ "wall_seconds": 634.5
+}

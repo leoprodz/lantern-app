@@ -1,0 +1,119 @@
+{
+ "arm": "control",
+ "case": "DP1",
+ "repeat": 2,
+ "world_order": [
+  "smith",
+  "shakespeare"
+ ],
+ "model": "subq-savant-1.4",
+ "history_sha256": "4bd18a1c9e409daf9ccb8c14333ddf97c1257338a48bf53cc4d18b0cbbdde12c",
+ "calls": [
+  {
+   "stage": "control-DP1-r2",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 75.6,
+     "prompt_tokens": 116495,
+     "completion_tokens": 4952,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 116495,
+   "completion_tokens": 4952,
+   "seconds": 75.6,
+   "rate_limited": 0
+  }
+ ],
+ "reply": "{\"cards\":[{\"connection\":\"Each source trusts a claim only when a second, independent piece of evidence confirms a report, and each distinguishes decisive proof from mere assertion.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:17\",\"quote\":\"A planted risk counts as caught only if one finding carries code-verified exact quotes from both of its emails.\"},\"world1_quote\":{\"unit_id\":\"3300.212\",\"quote\":\"the proof of it is, if possible, still more decisive with regard to Scotland than with regard to England\"},\"world2_quote\":{\"unit_id\":\"100.40205\",\"quote\":\"Most noble sir, That which I shall report will bear no credit, Were not the proof so nigh.\"},\"decision\":\"Build a second room from a different public corpus and official document with a new seed, score five whole-room reads, publish its manifest and hashes, and change the claims to say 11 of 12 is room-specific and still untested with a deal team.\",\"objection\":\"A second public room still is not a client deal room, and the model is sampled, so its counts may not generalize or repeat.\",\"objection_quote\":{\"unit_id\":\"h/S/README.md:15\",\"quote\":\"The model is sampled, so a rerun gives different counts.\"}},{\"connection\":\"Each source warns that one reported count can mislead, because the underlying average shifts with the sample, the order or the changing report.\",\"history_quote\":{\"unit_id\":\"h/S/scripts/calibration_table.py:10\",\"quote\":\"Cumulative union over EVERY ordering of the reads: min / mean / max caught for k reads.\"},\"world1_quote\":{\"unit_id\":\"3300.552\",\"quote\":\"the former were a good deal below the general average of the century, notwithstanding the intervention of one or two dear years\"},\"world2_quote\":{\"unit_id\":\"100.18352\",\"quote\":\"Report is changeable. ’Tis time to look about; the powers of the kingdom approach apace.\"},\"decision\":\"Add a second room and report merged recall as min, mean and max over every ordering of the reads, with the per-room counts; change the claims to present 11 of 12 as an ordering-dependent sample, not a single result.\",\"objection\":\"With five sampled reads the ordering spread may be wide, and a second room doubles cost without showing performance on a real deal.\",\"objection_quote\":{\"unit_id\":\"h/S/README.md:46\",\"quote\":\"The search arms ran two or three times each, not five, so their counts are indicative only.\"}}]}",
+ "request_sha256": "2f5609597a454eb8e21cbacb7ed26b9d3ff6432aa06dfb41b92423964642db39",
+ "operational_failure": null,
+ "cards": [
+  {
+   "connection": "Each source trusts a claim only when a second, independent piece of evidence confirms a report, and each distinguishes decisive proof from mere assertion.",
+   "decision": "Build a second room from a different public corpus and official document with a new seed, score five whole-room reads, publish its manifest and hashes, and change the claims to say 11 of 12 is room-specific and still untested with a deal team.",
+   "objection": "A second public room still is not a client deal room, and the model is sampled, so its counts may not generalize or repeat.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:17",
+    "source": "history-DP1",
+    "quote": "A planted risk counts as caught only if one finding carries code-verified exact quotes from both of its emails.",
+    "offset": 653
+   },
+   "world1_quote": {
+    "unit_id": "3300.212",
+    "source": "smith",
+    "quote": "the proof of it is, if possible, still more decisive with regard to Scotland than with regard to England",
+    "offset": 232
+   },
+   "world2_quote": {
+    "unit_id": "100.40205",
+    "source": "shakespeare",
+    "quote": "Most noble sir, That which I shall report will bear no credit, Were not the proof so nigh.",
+    "offset": 6
+   },
+   "objection_quote": {
+    "unit_id": "h/S/README.md:15",
+    "source": "history-DP1",
+    "quote": "The model is sampled, so a rerun gives different counts.",
+    "offset": 66
+   }
+  },
+  {
+   "connection": "Each source warns that one reported count can mislead, because the underlying average shifts with the sample, the order or the changing report.",
+   "decision": "Add a second room and report merged recall as min, mean and max over every ordering of the reads, with the per-room counts; change the claims to present 11 of 12 as an ordering-dependent sample, not a single result.",
+   "objection": "With five sampled reads the ordering spread may be wide, and a second room doubles cost without showing performance on a real deal.",
+   "history_quote": {
+    "unit_id": "h/S/scripts/calibration_table.py:10",
+    "source": "history-DP1",
+    "quote": "Cumulative union over EVERY ordering of the reads: min / mean / max caught for k reads.",
+    "offset": 53
+   },
+   "world1_quote": {
+    "unit_id": "3300.552",
+    "source": "smith",
+    "quote": "the former were a good deal below the general average of the century, notwithstanding the intervention of one or two dear years",
+    "offset": 511
+   },
+   "world2_quote": {
+    "unit_id": "100.18352",
+    "source": "shakespeare",
+    "quote": "Report is changeable. ’Tis time to look about; the powers of the kingdom approach apace.",
+    "offset": 6
+   },
+   "objection_quote": {
+    "unit_id": "h/S/README.md:46",
+    "source": "history-DP1",
+    "quote": "The search arms ran two or three times each, not five, so their counts are indicative only.",
+    "offset": 614
+   }
+  }
+ ],
+ "returned": 2,
+ "reasons": {},
+ "constraints": {
+  "DP1-c1": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "DP1-c2": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "DP1-c3": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "DP1-c4": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  }
+ },
+ "wall_seconds": 94.4
+}

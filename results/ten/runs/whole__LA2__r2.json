@@ -1,0 +1,131 @@
+{
+ "arm": "whole",
+ "case": "LA2",
+ "repeat": 2,
+ "world_order": [
+  "smith",
+  "shakespeare"
+ ],
+ "model": "subq-savant-1.4",
+ "history_sha256": "79710fb6a85659c80f5f72f0bfa0cb7b992ca494a5447e6244b9b7d9d41d4cf6",
+ "calls": [
+  {
+   "stage": "whole-LA2-r2",
+   "attempts": [
+    {
+     "ok": false,
+     "seconds": 3.2,
+     "error": "subq-savant-1.4: request failed after 1 tries: HTTP 429: {\"error\":{\"message\":\"Concurrent input tokens limit exceeded for model 'subq-savant-1.4': the limit is 5,000,000 input tokens in progress at a t",
+     "rate_limited": true
+    },
+    {
+     "ok": false,
+     "seconds": 4.2,
+     "error": "subq-savant-1.4: request failed after 1 tries: HTTP 429: {\"error\":{\"message\":\"Concurrent input tokens limit exceeded for model 'subq-savant-1.4': the limit is 5,000,000 input tokens in progress at a t",
+     "rate_limited": true
+    },
+    {
+     "ok": true,
+     "seconds": 144.0,
+     "prompt_tokens": 2229161,
+     "completion_tokens": 5920,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 2229161,
+   "completion_tokens": 5920,
+   "seconds": 151.3,
+   "rate_limited": 2
+  }
+ ],
+ "reply": "{\"cards\":[{\"connection\":\"All three make a whole field available at once so that what a pre-selected part would miss can still be found.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:23\",\"quote\":\"Savant gets the works whole. Nothing is summarized first and nothing is chosen in advance.\"},\"world1_quote\":{\"unit_id\":\"3300.43\",\"quote\":\"the extent of this division must always be limited by the extent of that power, or, in other words, by the extent of the market.\"},\"world2_quote\":{\"unit_id\":\"100.7473\",\"quote\":\"There are more things in heaven and earth, Horatio, Than are dreamt of in your philosophy.\"},\"decision\":\"Add the maker’s own draft, notes or files as a selectable work in the same whole-read request, never summarized or retrieved first; describe whole-read as reaching passages a questionless slice never reaches.\",\"objection\":\"A 128K slice chosen without a question matched the whole read on blind-rated quality, so reaching different passages is the defensible claim, not superior quality.\",\"objection_quote\":{\"unit_id\":\"h/S/README.md:33\",\"quote\":\"A 128K slice chosen without any question matched the whole read on blind-rated quality, and verified slightly more connections per pair.\"}},{\"connection\":\"All three treat worth as relational: an object's meaning changes when it is set beside another, whether on a card, in a market, or in Timon's hands.\",\"history_quote\":{\"unit_id\":\"h/S/README.md:20\",\"quote\":\"Both show worth is relational, not lodged in the object.\"},\"world1_quote\":{\"unit_id\":\"3300.65\",\"quote\":\"A diamond, on the contrary, has scarce any value in use\"},\"world2_quote\":{\"unit_id\":\"100.33709\",\"quote\":\"Gold? Yellow, glittering, precious gold?\"},\"decision\":\"Add a maker’s own work to the pair, keep the three-part card, and describe whole-read as showing relational worth: what your draft becomes beside a distant work, not what it means alone.\",\"objection\":\"Exact quotes prove only that the passages exist; they do not prove the relational idea is right.\",\"objection_quote\":{\"unit_id\":\"h/S/README.md:45\",\"quote\":\"Quotes are exact, but \\\"exact\\\" proves location, not that the idea is right.\"}}]}",
+ "request_sha256": "a4c5521225272dc8d1f27fdeddfe7e7d390d2c9e8e097f60a39ca9ef993404f4",
+ "operational_failure": null,
+ "cards": [
+  {
+   "connection": "All three make a whole field available at once so that what a pre-selected part would miss can still be found.",
+   "decision": "Add the maker’s own draft, notes or files as a selectable work in the same whole-read request, never summarized or retrieved first; describe whole-read as reaching passages a questionless slice never reaches.",
+   "objection": "A 128K slice chosen without a question matched the whole read on blind-rated quality, so reaching different passages is the defensible claim, not superior quality.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:23",
+    "source": "history-LA2",
+    "quote": "Savant gets the works whole. Nothing is summarized first and nothing is chosen in advance.",
+    "offset": 0
+   },
+   "world1_quote": {
+    "unit_id": "3300.43",
+    "source": "smith",
+    "quote": "the extent of this division must always be limited by the extent of that power, or, in other words, by the extent of the market.",
+    "offset": 83
+   },
+   "world2_quote": {
+    "unit_id": "100.7473",
+    "source": "shakespeare",
+    "quote": "There are more things in heaven and earth, Horatio, Than are dreamt of in your philosophy.",
+    "offset": 53
+   },
+   "objection_quote": {
+    "unit_id": "h/S/README.md:33",
+    "source": "history-LA2",
+    "quote": "A 128K slice chosen without any question matched the whole read on blind-rated quality, and verified slightly more connections per pair.",
+    "offset": 125
+   }
+  },
+  {
+   "connection": "All three treat worth as relational: an object's meaning changes when it is set beside another, whether on a card, in a market, or in Timon's hands.",
+   "decision": "Add a maker’s own work to the pair, keep the three-part card, and describe whole-read as showing relational worth: what your draft becomes beside a distant work, not what it means alone.",
+   "objection": "Exact quotes prove only that the passages exist; they do not prove the relational idea is right.",
+   "history_quote": {
+    "unit_id": "h/S/README.md:20",
+    "source": "history-LA2",
+    "quote": "Both show worth is relational, not lodged in the object.",
+    "offset": 203
+   },
+   "world1_quote": {
+    "unit_id": "3300.65",
+    "source": "smith",
+    "quote": "A diamond, on the contrary, has scarce any value in use",
+    "offset": 625
+   },
+   "world2_quote": {
+    "unit_id": "100.33709",
+    "source": "shakespeare",
+    "quote": "Gold? Yellow, glittering, precious gold?",
+    "offset": 91
+   },
+   "objection_quote": {
+    "unit_id": "h/S/README.md:45",
+    "source": "history-LA2",
+    "quote": "Quotes are exact, but \"exact\" proves location, not that the idea is right.",
+    "offset": 861
+   }
+  }
+ ],
+ "returned": 2,
+ "reasons": {},
+ "constraints": {
+  "LA2-c1": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "LA2-c2": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "LA2-c3": {
+   "cited": true,
+   "violated": false,
+   "respected": true
+  },
+  "LA2-c4": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  }
+ },
+ "wall_seconds": 275.2
+}

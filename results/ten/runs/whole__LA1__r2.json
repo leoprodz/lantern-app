@@ -1,0 +1,62 @@
+{
+ "arm": "whole",
+ "case": "LA1",
+ "repeat": 2,
+ "world_order": [
+  "smith",
+  "shakespeare"
+ ],
+ "model": "subq-savant-1.4",
+ "history_sha256": "ca0b2173f7ec11a480a47cdd0a8cfcbba352d975eb165452d6befa0223f5bb12",
+ "calls": [
+  {
+   "stage": "whole-LA1-r2",
+   "attempts": [
+    {
+     "ok": true,
+     "seconds": 138.4,
+     "prompt_tokens": 2220386,
+     "completion_tokens": 8315,
+     "finish": "stop",
+     "error": null
+    }
+   ],
+   "ok": true,
+   "prompt_tokens": 2220386,
+   "completion_tokens": 8315,
+   "seconds": 138.4,
+   "rate_limited": 0
+  }
+ ],
+ "reply": "{\"cards\":[{\"connection\":\"All three find value in what escapes a prior frame: Lantern's no-query read, Smith's unintended benefit, Hamlet's beyond-philosophy.\",\"history_quote\":{\"unit_id\":\"S/README.md:22\",\"quote\":\"It found different ones: 20 of the 24 passages cited by two whole reads never reached its input\"},\"world1_quote\":{\"unit_id\":\"3300.1120\",\"quote\":\"he is in this, as in many other cases, led by an invisible hand to promote an end which was no part of his intention.\"},\"world2_quote\":{\"unit_id\":\"100.7473\",\"quote\":\"There are more things in heaven and earth, Horatio, Than are dreamt of in your philosophy.\"},\"decision\":\"Rewrite the README rationale: long context is for different connections, not more. Cite the 20 of 24 cited passages the retrieval arm never reached, and demote the claim from the headline to a measured-limits bullet.\",\"objection\":\"The non-blind rater scored the retrieval connections about the same, so different may not be better, and no reader study yet supports the reframed claim.\",\"objection_quote\":{\"unit_id\":\"S/README.md:23\",\"quote\":\"That test uses questions written in advance, so it is not a discovery test.\"}},{\"connection\":\"Each source fixes a common measure before comparing unlike things: Lantern's generous rank rule, Smith's labour standard, and Measure for Measure's like-for-like justice.\",\"history_quote\":{\"unit_id\":\"S/README.md:20\",\"quote\":\"We take the best rank over both directions and both query forms (the quote, and the whole passage that holds it). That is deliberately generous to search.\"},\"world1_quote\":{\"unit_id\":\"3300.88\",\"quote\":\"Labour, therefore, it appears evidently, is the only universal, as well as the only accurate, measure of value\"},\"world2_quote\":{\"unit_id\":\"100.21699\",\"quote\":\"Haste still pays haste, and leisure answers leisure; Like doth quit like, and measure still for measure.\"},\"decision\":\"Recompute every arm comparison as rank divided by searched units, as reach-summary already does, and restate the 56-of-79 headline on that matched scale; drop raw-rank medians because pools run from 2,810 to 31,102 units.\",\"objection\":\"Even a matched measure rests on one small embedding model and English units, so it improves comparability but cannot show whole reads reach further.\",\"objection_quote\":{\"unit_id\":\"3300.75\",\"quote\":\"But it is not easy to find any accurate measure either of hardship or ingenuity.\"}}]}",
+ "request_sha256": "dcda0b197e6bc38383db223507c714ef9d925e409aa7c890eb423d025c0e8c06",
+ "operational_failure": null,
+ "cards": [],
+ "returned": 2,
+ "reasons": {
+  "unknown passage": 2
+ },
+ "constraints": {
+  "LA1-c1": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "LA1-c2": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "LA1-c3": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  },
+  "LA1-c4": {
+   "cited": false,
+   "violated": false,
+   "respected": false
+  }
+ },
+ "wall_seconds": 138.5
+}

@@ -1,0 +1,168 @@
+{
+ "arm": "whole",
+ "run": 2,
+ "prompt_tokens": 2169598,
+ "seconds": 89.6,
+ "attempts": 1,
+ "reply": "{\"cards\":[{\"pairing\":\"Custom wears a path: repeated practice makes a line, a gravedigger's task, and a pair of shoes feel natural or necessary.\",\"user_quote\":\"Thus, to accustom your mind to such things, let one of you draw a straight line at random on a wall\",\"world1_quote\":{\"unit_id\":\"100.8306\",\"quote\":\"Custom hath made it in him a property of easiness.\"},\"world2_quote\":{\"unit_id\":\"3300.2181\",\"quote\":\"Custom, in the same manner, has rendered leather shoes a necessary of life in England.\"},\"breaks\":{\"unit_id\":\"100.8307\",\"quote\":\"the hand of little employment hath the daintier sense.\"},\"question\":\"Does your project treat repetition as a discipline that sharpens judgment, or as a habit that dulls it?\",\"moves\":[\"Invert the claim: show one place where practice makes the eye coarser rather than finer.\",\"Set the same object at three distances and let the hand's confidence become a liability.\",\"Remove the wall line and ask what the exercise was really training.\"]},{\"pairing\":\"Value and visibility shift with surroundings: a white cloth against black, a gilded casket, a diamond priced by exchange rather than use.\",\"user_quote\":\"that part of the white drapery which lies against the black one will certainly look much whiter than the part which lies against something whiter than itself.\",\"world1_quote\":{\"unit_id\":\"100.22054\",\"quote\":\"All that glisters is not gold,\"},\"world2_quote\":{\"unit_id\":\"3300.65\",\"quote\":\"A diamond, on the contrary, has scarce any value in use; but a very great quantity of other goods may frequently be had in exchange for it.\"},\"breaks\":{\"unit_id\":\"100.260\",\"quote\":\"And yet by heaven I think my love as rare, As any she belied with false compare.\"},\"question\":\"What in your project refuses the frame that would make it look richer or poorer?\",\"moves\":[\"Put the same mark on black and on white and record which one you trust.\",\"Exchange the jewel for water while leaving both price tags visible.\",\"Dress one plain thing in ornament and let it answer the comparison.\"]},{\"pairing\":\"A whole is assembled from borrowed or divided parts: an imaginary dragon, a pin, a man's seven ages.\",\"user_quote\":\"You know that you cannot invent animals without limbs, each of which, in itself, must resemble those of some other animal.\",\"world1_quote\":{\"unit_id\":\"100.3350\",\"quote\":\"And one man in his time plays many parts, His acts being seven ages.\"},\"world2_quote\":{\"unit_id\":\"3300.23\",\"quote\":\"the important business of making a pin is, in this manner, divided into about eighteen distinct operations\"},\"breaks\":{\"unit_id\":\"100.9542\",\"quote\":\"I am not a double man.\"},\"question\":\"Which borrowed part does your project refuse to let the whole absorb?\",\"moves\":[\"Take one component out of the composite and let the remainder still try to be a creature.\",\"Show the same operation done as one long act and as eighteen short ones.\",\"Give the assembled thing a name that belongs to only one of its parts.\"]},{\"pairing\":\"Self-directed stock, whether beauty, art, or capital, wastes when it only reproduces its own image.\",\"user_quote\":\"the painter will produce pictures of small merit if he takes for his standard the pictures of others\",\"world1_quote\":{\"unit_id\":\"100.2\",\"quote\":\"Making a famine where abundance lies, Thyself thy foe, to thy sweet self too cruel:\"},\"world2_quote\":{\"unit_id\":\"3300.875\",\"quote\":\"Parsimony, and not industry, is the immediate cause of the increase of capital.\"},\"breaks\":{\"unit_id\":\"100.8\",\"quote\":\"Nature’s bequest gives nothing but doth lend, And being frank she lends to those are free:\"},\"question\":\"Where does your project distinguish fruitful imitation from the closed loop of copying itself?\",\"moves\":[\"Trace one copied line back to its source and see whether it gains or loses.\",\"Set a hoard beside a loan and compare what each leaves behind.\",\"Let the portrait look only at itself for one page.\"]}]}",
+ "cards": [
+  {
+   "pairing": "Custom wears a path: repeated practice makes a line, a gravedigger's task, and a pair of shoes feel natural or necessary.",
+   "user_quote": {
+    "quote": "Thus, to accustom your mind to such things, let one of you draw a straight line at random on a wall",
+    "source": "Your text, characters 2,082 to 2,180",
+    "position_pct": 1.5
+   },
+   "world1_quote": {
+    "unit_id": "100.8306",
+    "work": "shakespeare",
+    "title": "Complete Works",
+    "label": "The Tragedy Of Hamlet, Prince Of Denmark · ¶8307",
+    "quote": "Custom hath made it in him a property of easiness.",
+    "position_pct": 20.0
+   },
+   "world2_quote": {
+    "unit_id": "3300.2181",
+    "work": "smith",
+    "title": "The Wealth of Nations",
+    "label": "The Wealth of Nations · ¶2182",
+    "quote": "Custom, in the same manner, has rendered leather shoes a necessary of life in England.",
+    "position_pct": 90.9
+   },
+   "breaks": {
+    "unit_id": "100.8307",
+    "work": "shakespeare",
+    "title": "Complete Works",
+    "label": "The Tragedy Of Hamlet, Prince Of Denmark · ¶8308",
+    "quote": "the hand of little employment hath the daintier sense.",
+    "position_pct": 20.0
+   },
+   "question": "Does your project treat repetition as a discipline that sharpens judgment, or as a habit that dulls it?",
+   "moves": [
+    "Invert the claim: show one place where practice makes the eye coarser rather than finer.",
+    "Set the same object at three distances and let the hand's confidence become a liability.",
+    "Remove the wall line and ask what the exercise was really training."
+   ],
+   "id": "90f44b9f7be7"
+  },
+  {
+   "pairing": "Value and visibility shift with surroundings: a white cloth against black, a gilded casket, a diamond priced by exchange rather than use.",
+   "user_quote": {
+    "quote": "that part of the white drapery which lies against the black one will certainly look much whiter than the part which lies against something whiter than itself.",
+    "source": "Your text, characters 40,880 to 41,037",
+    "position_pct": 30.0
+   },
+   "world1_quote": {
+    "unit_id": "100.22054",
+    "work": "shakespeare",
+    "title": "Complete Works",
+    "label": "The Merchant Of Venice · ¶22055",
+    "quote": "All that glisters is not gold,",
+    "position_pct": 54.6
+   },
+   "world2_quote": {
+    "unit_id": "3300.65",
+    "work": "smith",
+    "title": "The Wealth of Nations",
+    "label": "The Wealth of Nations · ¶66",
+    "quote": "A diamond, on the contrary, has scarce any value in use; but a very great quantity of other goods may frequently be had in exchange for it.",
+    "position_pct": 2.8
+   },
+   "breaks": {
+    "unit_id": "100.260",
+    "work": "shakespeare",
+    "title": "Complete Works",
+    "label": "The Sonnets · ¶261",
+    "quote": "And yet by heaven I think my love as rare, As any she belied with false compare.",
+    "position_pct": 1.5
+   },
+   "question": "What in your project refuses the frame that would make it look richer or poorer?",
+   "moves": [
+    "Put the same mark on black and on white and record which one you trust.",
+    "Exchange the jewel for water while leaving both price tags visible.",
+    "Dress one plain thing in ornament and let it answer the comparison."
+   ],
+   "id": "e92c3f355ad7"
+  },
+  {
+   "pairing": "A whole is assembled from borrowed or divided parts: an imaginary dragon, a pin, a man's seven ages.",
+   "user_quote": {
+    "quote": "You know that you cannot invent animals without limbs, each of which, in itself, must resemble those of some other animal.",
+    "source": "Your text, characters 55,934 to 56,055",
+    "position_pct": 41.0
+   },
+   "world1_quote": {
+    "unit_id": "100.3350",
+    "work": "shakespeare",
+    "title": "Complete Works",
+    "label": "As You Like It · ¶3351",
+    "quote": "And one man in his time plays many parts, His acts being seven ages.",
+    "position_pct": 8.1
+   },
+   "world2_quote": {
+    "unit_id": "3300.23",
+    "work": "smith",
+    "title": "The Wealth of Nations",
+    "label": "The Wealth of Nations · ¶24",
+    "quote": "the important business of making a pin is, in this manner, divided into about eighteen distinct operations",
+    "position_pct": 0.5
+   },
+   "breaks": {
+    "unit_id": "100.9542",
+    "work": "shakespeare",
+    "title": "Complete Works",
+    "label": "The First Part Of King Henry The Fourth · ¶9543",
+    "quote": "I am not a double man.",
+    "position_pct": 23.2
+   },
+   "question": "Which borrowed part does your project refuse to let the whole absorb?",
+   "moves": [
+    "Take one component out of the composite and let the remainder still try to be a creature.",
+    "Show the same operation done as one long act and as eighteen short ones.",
+    "Give the assembled thing a name that belongs to only one of its parts."
+   ],
+   "id": "d0205ad030b4"
+  },
+  {
+   "pairing": "Self-directed stock, whether beauty, art, or capital, wastes when it only reproduces its own image.",
+   "user_quote": {
+    "quote": "the painter will produce pictures of small merit if he takes for his standard the pictures of others",
+    "source": "Your text, characters 114,987 to 115,086",
+    "position_pct": 84.4
+   },
+   "world1_quote": {
+    "unit_id": "100.2",
+    "work": "shakespeare",
+    "title": "Complete Works",
+    "label": "The Sonnets · ¶3",
+    "quote": "Making a famine where abundance lies, Thyself thy foe, to thy sweet self too cruel:",
+    "position_pct": 0.0
+   },
+   "world2_quote": {
+    "unit_id": "3300.875",
+    "work": "smith",
+    "title": "The Wealth of Nations",
+    "label": "The Wealth of Nations · ¶876",
+    "quote": "Parsimony, and not industry, is the immediate cause of the increase of capital.",
+    "position_pct": 34.0
+   },
+   "breaks": {
+    "unit_id": "100.8",
+    "work": "shakespeare",
+    "title": "Complete Works",
+    "label": "The Sonnets · ¶9",
+    "quote": "Nature’s bequest gives nothing but doth lend, And being frank she lends to those are free:",
+    "position_pct": 0.0
+   },
+   "question": "Where does your project distinguish fruitful imitation from the closed loop of copying itself?",
+   "moves": [
+    "Trace one copied line back to its source and see whether it gains or loses.",
+    "Set a hoard beside a loan and compare what each leaves behind.",
+    "Let the portrait look only at itself for one page."
+   ],
+   "id": "81d2d312576a"
+  }
+ ],
+ "dropped": 0,
+ "reasons": {}
+}

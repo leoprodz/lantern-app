@@ -1,7 +1,7 @@
 # Lantern
 **Ideas you didn't know to look for.**
 
-Lantern reads whole works from different fields in a single pass, millions of words at once, and brings back the places where they unexpectedly meet. Every line is quoted exactly, so you can check it, argue with it and follow it.
+Lantern reads whole works from different fields in a single pass, millions of words at once, and brings back the places where they unexpectedly meet. Every line is quoted exactly, so you can check it, argue with it and follow it. Size is counted in tokens, which are smaller than words: the saved Worktable example is 2,169,598 tokens, which is 1,369,348 words by a count of the texts.
 
 ![A worktable with a notebook and two distant books joined by a thread of light](docs/hero-lantern-creatives.jpg)
 
@@ -9,17 +9,19 @@ A chatbot answers the question you bring. Lantern is for the question you don't 
 
 ## Why cross two worlds?
 
+This section is the argument for why we built Lantern. It is not a measurement, and no result below tests it.
+
 You make things with the same tools as everyone else, and those tools are built to return the most probable answer. Ask a chatbot and you get the one it gives everybody. So the work drifts toward the same middle and starts to look like everyone's. What you need is material for an idea nobody else would have.
 
-Ideas do not come from nowhere. They come from montage: put two unrelated things side by side and a third meaning appears that neither holds alone. Film editors know it: the same face reads as grief or as hunger depending on the shot next to it. Darwin found the mechanism of natural selection after reading an economist, Malthus, on population.
+Our premise, which we did not test: ideas often come from montage, two unrelated things side by side with a third meaning appearing that neither holds alone. Two familiar illustrations are the film editor, for whom the same face reads as grief or as hunger depending on the shot next to it, and the story that Darwin reached natural selection after reading Malthus on population. They illustrate the premise. They are not evidence that Lantern gives this benefit.
 
-Your edge is the pairings only you would make. But you can only pair what you have read and still remember. That is the limit Lantern removes: it reads whole works side by side and brings you the pairing, where it breaks, and the question that follows.
+Your edge is the pairings only you would make. But you can only pair what you have read and still remember. Lantern is built to put passages from works you have not read in front of you: it reads whole works side by side and brings you the pairing, where it breaks, and the question that follows. We have not measured whether that helps your work.
 
 Lantern is the worktable. Every card has three parts: the connection, where it breaks, and the question that follows. It does not give you the idea. The thinking is yours.
 
-**Who it is for.** People who make things: writers, designers, filmmakers, musicians, strategists, anyone who publishes. You need ideas that are your own when everyone has the same AI. Lantern is a worktable, not a ghostwriter. The AI is a sparring partner that brings the pairing, and you are the author.
+**Who it is for (our hypothesis; there is no reader study yet).** People who make things: writers, designers, filmmakers, musicians, strategists, anyone who publishes, who want ideas that are their own while others use the same AI tools. Lantern is a worktable, not a ghostwriter. The AI is a sparring partner that brings the pairing, and you are the author.
 
-**What reading everything at once gives, measured.** Lantern sends complete works together to Savant, SubQ's long-context model, about 1 to 3.5 million tokens per request, with nothing chosen in advance. For the Worktable the reason is stricter: your text and both works must be in view at the same moment, and nobody knows in advance which page of each will meet, so nothing can be cut beforehand. We measured what that buys, including two results that did not favor the whole read. See "What reading everything at once gives you, measured" below. On the search side: for 56 of 79 connections the partner passage is outside the top 10 of both a keyword search (BM25) and one small embedding model (bge-small-en-v1.5).
+**What reading everything at once gives, measured.** Lantern sends complete works together to Savant, SubQ's long-context model, about 1 to 3.5 million tokens per request, with nothing chosen in advance. For the Worktable the reason is stricter: your text and both works must be in view at the same moment, and we do not know in advance which page of each will meet, so a retrieval step would have to guess what to keep. That is a design reason, not a measured need: we measured what the whole read buys, including two results that did not favor it. See "What reading everything at once gives you, measured" below. On the search side: for 56 of 79 connections the partner passage is outside the top 10 of both a keyword search (BM25) and one small embedding model (bge-small-en-v1.5).
 
 **What a chat window would not give you.** Code checks every quote against the source text and drops what fails: 54 of 74 passed in the last run. Each card shows how a keyword search (BM25) and one small embedding model ranked its two passages. And you browse a map of connections. You do not have to think of a question first.
 
@@ -31,7 +33,7 @@ Live app: https://lantern-production-61d8abac.up.railway.app/
 
 The Worktable reads three parts together in one request: your object (your own notes, draft or manuscript), World 1 and World 2 (two complete, distant works). Each card is a three-way pairing with one exact quote from each of the three, checked by code. Then it shows where the pairing breaks, the question it leaves you, and three moves to push it further. The AI is a sparring partner. You stay the author.
 
-Why this needs a very long context: a three-way pairing needs your text and both works in view at the same moment. Nobody knows in advance which page of each will meet, so nothing can be cut beforehand without deciding the answer.
+Why this needs a very long context: a three-way pairing needs your text and both works in view at the same moment. We do not know in advance which page of each will meet, so a retrieval step would have to guess which passages to keep. Whether that guess costs anything is what the comparisons in this README test, and so far they do not show that it does.
 
 **Example, card one.** 25,032 words of Leonardo da Vinci's notebooks as your object, read with the complete works of Shakespeare and The Wealth of Nations: 2,169,598 prompt tokens in one request, 141.7 seconds, 3 cards, all quotes verified.
 
@@ -43,11 +45,15 @@ Why this needs a very long context: a three-way pairing needs your text and both
 
 **Control.** The same object with only the first 60,000 tokens of each world (151,594 tokens) also returned 3 verified cards. So a short read still makes cards, but only from the opening pages it was given. The whole read drew on passages 19.0%, 45.3%, 46.1% and 60.1% of the way into the works (Hamlet, the invisible hand, King Lear, A Midsummer Night's Dream), which the short read never saw. This is not "better": the whole shelf is in play, not the first pages. One example, one run each.
 
+**Whole read against a short retrieval baseline, same task.** We ran the same object, works, prompt and quote check through a retrieval arm of about 109K to 112K tokens: BM25 ranked paragraphs from each work using your text as the query, the model returned cards, then named what to look for next, we retrieved again and it returned final cards. Two runs each. The whole read returned 3 and 4 verified cards; the retrieval arm returned 4 and 4 in its first round and 2 and 4 in its final round, none dropped. The two arms used different passages (none shared), and most of the passages the whole read used were never in the retrieval context. So this experiment does not show that the whole read is needed to get verified cards, and there are no quality ratings, so it does not say whose cards are better. One example, BM25 only. Details: `results/worktable-arms.md`.
+
 **How to run it.** Hosted demo (shows a saved example; live reads need your own key locally): https://lantern-production-61d8abac.up.railway.app/worktable . Locally, set `SUBQ_API_KEY` (see "Run it" below), run `make fetch` and `make run`, then open `/worktable`. Paste your text (200 to 1,500,000 characters), pick two complete works far from each other (or press "Surprise me"), and Lantern reads all three together. Code drops any card whose quote fails the check; the page shows how many were dropped, how many tokens were read, and how deep into each source every quote sits. Your text is sent to the SubQ model API with your key for that one request, and the server stores nothing. The saved example is `web/data/worktable-example.json`; rebuild it with `scripts/make_worktable_example.py`.
+
+**Bring your own two worlds (command line).** `lantern worktable --object FILE --world1 DIR --world2 DIR` reads your object (a question or draft, 200 to 1,500,000 characters) and two folders of `.txt` or `.md` files, taken in sorted order and cut into paragraphs. Each passage is cited as `world1/<file>:<paragraph>`, so cards name the file they quote. It prints a token estimate first (`--dry-run` stops there and sends nothing), then sends one request through the same client and the same exact-quote check as above, and prints the cards that passed (`--json` for the full result). It needs your own `SUBQ_API_KEY`, and the two folders together must fit the 4M-token context. It is covered by an offline test with a stubbed client. It has not been run on a real lab's material.
 
 ## What you see
 
-The first screen is a map of ideas. Each work is a dot on a ring. Each line is one connection found by reading two or more whole works together in one request. A brighter line means the pairing sits further out of reach of search. Below the map is the shelf: 34 saved discoveries. Pick a line or a card.
+The first screen is a map of ideas. Each work is a dot on a ring. Each line is one connection found by reading two or more whole works together in one request. A brighter line means the pairing sits further out of reach of search. Below the map is the shelf: 34 saved discoveries. The search-reach figures further down use a larger measured set of 79 connections, not the 34 on the shelf. Pick a line or a card.
 
 ![The map of ideas](docs/map.png)
 
@@ -93,18 +99,18 @@ These are different sets, not one set counted three ways.
 We compared the whole read with three other ways of giving Savant the same works. Same model, same prompt, same 18 pairs of classic works, same quote check. A rater from a different model family scored the connections without knowing which way produced them. Details: `results/fair-comparison.md`.
 
 - Without the texts, from titles only, 3 of 35 connections had every quote verified. With the whole works it was 49 of 65.
-- A 128K slice chosen without any question matched the whole read on blind-rated quality, and verified slightly more connections per pair. So the whole read is not better on rated quality.
-- What differs is where they go. 32 of 44 whole-read connections join passages that both never reached the slice. The whole read reaches other places, in one request, with no pipeline and nothing chosen in advance.
+- A 128K slice chosen without any question matched the whole read on blind-rated quality. Counted over all 18 attempted pairs, the lexical slice verified 2.83 connections per pair and the embedding slice 2.44, against 2.72 for the whole read: one slice above, one below. So the whole read is not better on rated quality.
+- What differs is where they go. 32 of 44 whole-read connections join passages that both never reached the slice. The whole read reaches other places, in one request, with no retrieval step before the read and nothing chosen in advance.
 - On 71 recent papers the whole read (907,718 tokens) returned 6 verified cross-field connections in 3 runs. Abstracts only returned 12 and slices returned 13, with similar ratings. There the whole read had no advantage.
 
 ### Blind comparison
 
-| Arm | pairs with a result | returned | verified | verified per pair | item pass rate | real idea (mean) | surprise (mean) | support (mean) |
-|---|---|---|---|---|---|---|---|---|
-| Whole read | 18 of 18 | 65 | 49 | 2.72 | 75% | 2.76 | 2.98 | 2.67 |
-| 128K slice, lexical | 16 of 18 | 63 | 51 | 3.19 | 81% | 2.78 | 3.16 | 2.71 |
-| 128K slice, embedding | 13 of 18 | 54 | 44 | 3.38 | 82% | 2.73 | 2.91 | 2.82 |
-| Titles only | 16 of 18 | 35 | 3 | 0.19 | 9% | 2.33 | 2.00 | 2.00 |
+| Arm | pairs with a result | returned | verified | verified per pair with a result | verified per attempted pair (of 18) | item pass rate | real idea (mean) | surprise (mean) | support (mean) |
+|---|---|---|---|---|---|---|---|---|---|
+| Whole read | 18 of 18 | 65 | 49 | 2.72 | 2.72 | 75% | 2.76 | 2.98 | 2.67 |
+| 128K slice, lexical | 16 of 18 | 63 | 51 | 3.19 | 2.83 | 81% | 2.78 | 3.16 | 2.71 |
+| 128K slice, embedding | 13 of 18 | 54 | 44 | 3.38 | 2.44 | 82% | 2.73 | 2.91 | 2.82 |
+| Titles only | 16 of 18 | 35 | 3 | 0.19 | 0.17 | 9% | 2.33 | 2.00 | 2.00 |
 
 Scores run from 1 to 5. The same rater scored identical items 0.3 to 0.4 points apart, so gaps of 0.1 to 0.2 are noise. One run per pair, one rater.
 

@@ -153,3 +153,40 @@ def test_surprise_is_deterministic_and_avoids_the_usual():
 def test_worktable_page_serves_and_front_page_links_to_it():
     assert "Read them together" in explore.worktable_page()
     assert "Bring your own material" in explore.shelf_page()
+
+
+def test_own_worlds_cli(tmp_path, monkeypatch, capsys):
+    """Bring your own two worlds: folders in, cards out, quotes cite file names. Stubbed client."""
+    from lantern import cli
+
+    w1, w2 = tmp_path / "lab", tmp_path / "other"
+    (w1 / "notes").mkdir(parents=True)
+    w2.mkdir()
+    (w1 / "notes" / "b.md").write_text("Second file.\n\nThe tablet of the debt shall be read before the elders.", encoding="utf-8")
+    (w1 / "a.txt").write_text("First file opens here.", encoding="utf-8")
+    (w1 / "skip.pdf").write_text("ignored", encoding="utf-8")
+    (w2 / "c.md").write_text("The merchant weighed every coin twice and spoke the sum aloud to the whole market.", encoding="utf-8")
+    obj = tmp_path / "q.txt"
+    obj.write_text(USER, encoding="utf-8")
+    seen = {}
+
+    def fake_chat(model, messages, **kw):
+        seen["prompt"] = messages[1]["content"]
+        body = json.dumps(dict(cards=[card(
+            world1_quote=dict(unit_id="world1/notes/b.md:2", quote="tablet of the debt shall be read before the elders"),
+            world2_quote=dict(unit_id="world2/c.md:1", quote="spoke the sum aloud to the whole market"),
+            breaks=dict(unit_id="world1/a.txt:1", quote="First file opens here."),
+        )]))
+        return SimpleNamespace(text=body, usage=SimpleNamespace(prompt_tokens=123, latency_s=0.1))
+
+    monkeypatch.setattr(llm, "chat", fake_chat)
+    code = cli.main(["worktable", "--object", str(obj), "--world1", str(w1), "--world2", str(w2), "--json"])
+    assert code == 0
+    out = capsys.readouterr().out
+    assert "about" in out and "tokens" in out
+    result = json.loads(out[out.index("{"):])
+    assert len(result["cards"]) == 1, result["dropped_reasons"]
+    assert result["cards"][0]["world1_quote"]["label"] == "notes/b.md paragraph 2"
+    assert seen["prompt"].index("[world1/a.txt:1]") < seen["prompt"].index("[world1/notes/b.md:1]")
+    assert "ignored" not in seen["prompt"]
+    assert cli.main(["worktable", "--object", str(obj), "--world1", str(w1), "--world2", str(w2), "--dry-run"]) == 0

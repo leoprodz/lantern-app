@@ -41,7 +41,44 @@ def main(argv: list[str] | None = None) -> int:
     group.add_argument("--id", help="id from the last saved deck (q001...)")
     ask_cmd.add_argument("--json", action="store_true")
 
+    wt = sub.add_parser("worktable", help="your own object and two folders of your own text, read together in one request")
+    wt.add_argument("--object", required=True, help="file with the question or draft you are stuck on")
+    wt.add_argument("--world1", required=True, help="folder of .txt/.md files (World 1)")
+    wt.add_argument("--world2", required=True, help="folder of .txt/.md files (World 2)")
+    wt.add_argument("--json", action="store_true")
+    wt.add_argument("--dry-run", action="store_true", help="report the token estimate and stop; sends nothing")
+
     args = parser.parse_args(argv)
+
+    if args.command == "worktable":
+        from pathlib import Path
+
+        from . import worktable
+        from .ownworlds import OwnWorldError, load_folder
+
+        try:
+            text = worktable.check_input(Path(args.object).read_text(encoding="utf-8"))
+            works = [load_folder(args.world1, "world1"), load_folder(args.world2, "world2")]
+        except (OSError, ValueError) as error:
+            raise SystemExit(str(error))
+        estimate = (len(text) + sum(len(worktable.render(w)) for w in works) + len(worktable.PROMPT)) // worktable.CHARS_PER_TOKEN
+        print(f"object {len(text):,} characters; world1 {len(works[0].units)} passages; world2 {len(works[1].units)} passages; about {estimate:,} tokens", flush=True)
+        if estimate > worktable.CONTEXT_LIMIT_TOKENS:
+            raise SystemExit(f"About {estimate:,} tokens is over the {worktable.CONTEXT_LIMIT_TOKENS:,} token limit.")
+        if args.dry_run:
+            return 0
+        result = worktable.run(text, works)
+        if args.json:
+            print(json.dumps(result, indent=2, ensure_ascii=False))
+        else:
+            print(f"{len(result['cards'])} cards kept, {result['dropped']} dropped, {result['tokens']:,} tokens read")
+            for card in result["cards"]:
+                print(f"\n{card['pairing']}")
+                print(f"  you: {card['user_quote']['quote']}")
+                for key in ("world1_quote", "world2_quote", "breaks"):
+                    print(f"  {key}: [{card[key]['unit_id']}] {card[key]['quote']}")
+                print(f"  question: {card['question']}")
+        return 0
 
     if args.command == "menu":
         court = Tribunal(store.load(args.corpus))

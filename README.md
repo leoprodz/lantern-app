@@ -1,7 +1,7 @@
 # Lantern
 **Ideas you didn't know to look for.**
 
-*For people who make things.* Everyone has the same AI, so ideas come out the same: that is our argument, not a measurement.
+*For people who make things (writers, designers, filmmakers, musicians, strategists) who want pairings from works they have not read.* Everyone has the same AI, so ideas come out the same: that is our argument, not a measurement.
 
 Lantern is a discovery worktable. Each card is an insight found across massive amounts of information: a pairing across whole bodies of work, with exact quotes checked by code, where it breaks, and the question it opens. You put your own notes, draft or manuscript beside two whole worlds, two complete works from distant fields, and Lantern returns insights. Each card pairs one exact quote from each of the three, checked by code against the source, then says where the pairing breaks and the question it opens. Eight operations (contrast, invert, estrange, and five more) re-read the same three sources to open a different question. On the saved example, Contrast and Invert each returned 3 verified cards; Estrange returned 4 and code dropped 2 whose quote from your text was not exact (see "Operations on the Worktable").
 
@@ -9,7 +9,7 @@ Lantern is a discovery worktable. Each card is an insight found across massive a
 
 A chatbot answers the question you bring. Lantern is for the question you don't have yet.
 
-**Why one request.** It is the simplest way to have your text and both whole works in view at the same moment, with nothing chosen beforehand. In our tests, reading in small pieces did as well or better on the measures we could score by code. Every comparison, including the one the whole read lost, is under "What we measured, including what went against us" below.
+**Why one request.** Nobody can say in advance which page of one work will meet which page of the other, so Lantern reads your notes and both whole works in one request, with no search step choosing passages first. That is a choice with a cost: in our tests, a reader working in small pieces did as well or better on what code could score. Every comparison, including the one the whole read lost, is under "What we measured, including what went against us" below.
 
 Size is counted in tokens, which are smaller than words: the saved Worktable example is 2,169,598 tokens, which is 1,369,348 words by a count of the texts.
 

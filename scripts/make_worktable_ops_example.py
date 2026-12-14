@@ -20,18 +20,10 @@ WORKS = ["shakespeare", "smith"]
 TARGET_WORDS = 25000
 BUDGET = 16384
 RETRIES = 2
-VAULT = Path.home() / ".vault" / ".env.master"
-
-
 def load_key():
     if os.environ.get("SUBQ_SNAP_API_KEY") or os.environ.get("SUBQ_API_KEY"):
         return
-    for line in VAULT.read_text(encoding="utf-8").splitlines():
-        name, _, value = line.partition("=")
-        if name.strip() == "SUBQ_SNAP_API_KEY" and value.strip():
-            os.environ["SUBQ_SNAP_API_KEY"] = value.strip().strip("\"'")
-            return
-    raise SystemExit("no key available")
+    raise SystemExit("no key available: set SUBQ_API_KEY in the environment")
 
 
 def example_text(index):
